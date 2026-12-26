@@ -1,0 +1,7 @@
+0x4000  # el jp de 0xD9E3
+0x4913  # la tabla de las cinco pruebas, 0x40E1: 0x40A2 mete la direccion en la pila y salta con el ret. Los regates
+0x6326  # la tabla de 0x40E1: el control de balon o el pase, segun el orden
+0x552B  # la tabla de 0x40E1
+0x5FFD  # la tabla de 0x40E1
+0x67D7  # la tabla de 0x40E1: los penaltis
+0x42F1  # 0x42D6 llega aqui con jr z

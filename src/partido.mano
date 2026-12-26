@@ -1,0 +1,609 @@
+# El partido (cara A): el programa compilado, los menus y el juego. "xxxx =nombre titulo" pone nombre; "xxxx == texto", cabecera;
+# "xxxx texto" comenta esa instruccion. Lo demas de los comentarios lo saca tools/compilado.py releyendo el programa.
+6d64 == ===== MICHEL FUTBOL MASTER: LOS MENUS Y EL CAMPEONATO =====
+6d64 == Esta parte (0x6D64-0x8E99) y la del partido (0x8EC6-0xB776) no estan escritas a mano: las saco un compilador. Cada orden del
+6d64 == programa original sale siempre con la misma ristra de instrucciones; tools/compilado.py las relee y de ahi salen casi todos los
+6d64 == comentarios, que dicen la orden entera en su primera instruccion. Las variables son de dos bytes y van desde 0xE204 (src/variables_a.txt).
+6d64 =v_principal Tabla de saltos de esta mitad
+6d67 =v_pinta_fuerza
+6d6a =v_vacia_fuerza
+6d6d =v_lee_mandos
+6d70 =v_coloca_saque
+6d73 =v_repinta_campo
+6d76 =principal Aqui se vuelve al abandonar un partido o al acabar el campeonato
+6d8a =menu
+6d8d todas las variables de aqui, a cero
+6dc5 el dibujo del titulo: dos bytes de medidas y los puntos
+6dc8 fila 14 y columna 32
+6de7 =diferencias_a_cero 100 es empezar igualado: los goles a favor suman y los que encaja restan
+6e11 =grupos_en_orden El sorteo es fijo: los cuatro primeros paises en el grupo 1 y los demas en el 2
+6e2f el reloj, a cero
+6e39 y parado
+6f33 la @ es el dibujo del simbolo de copyright
+6f4d =mira_menu Las teclas 0 a 4. Si nadie toca nada en 65.536 vueltas, la demostracion
+6f4d campeonato
+6f5c amistoso de un jugador
+6f70 amistoso de dos
+6f84 redefinir
+6f96 demostracion
+6fa8 =nadie_toca
+6fbd =demostracion Italia contra Espania, los dos del ordenador, con dificultad 4
+6fcf Italia
+6fd5 Espania
+6fdb las teclas del teclado 1 y del 2
+6fbd un pitido
+6ff0 =amistoso Pais y control del primero; del segundo, el pais, y el control solo si hay dos jugadores
+7038 =pide_dificultad Contra el ordenador: del 1 al 7
+708e =a_jugar
+7094 =elige_de_lista Con el espacio pasa al siguiente y con RETURN se queda. Sirve para numeros y para nombres. Sale con el puesto en i
+70a5 =espera_eleccion
+70ac solo en la lista de controles
+70b9 ese ya lo tiene el otro
+70c7 el espacio
+70d6 RETURN
+70e5 =siguiente_de_lista De uno en uno; en las listas largas (el tiempo de juego), de dos en dos hasta 10 y luego de diez en diez
+7116 =da_la_vuelta
+7127 =escribe_elegido
+7147 =escribe_su_nombre
+7166 =espera_soltar
+7175 =redefinir Las teclas de cada teclado, o todas, con la pausa y la velocidad
+7185 =quita_banderas Pone la pieza 19, vacia, en los ocho huecos de las banderas del recuadro
+7246 =cual_redefine
+724f las cinco primeras
+726c las cinco segundas
+728d pausa y velocidad, a cero
+7297 las diez, y luego estas dos
+72bd =pide_teclas teclas_nuevas dice donde van; i, cuantas son
+72e1 =pide_una_tecla
+7309 =es_de_las_dos_ultimas
+731f =dice_cual_pide
+7357 =suelta_antes
+7365 =tecla_pedida
+7379 mira si ya esta puesta en algun sitio
+7390 =busca_repetida
+73ae =siguiente_repetida
+73e6 =campeonato
+7435 cuantos juegan, hasta ocho
+7453 =pide_jugador
+7467 =borra_nombre
+74f2 =una_sola_bandera
+7604 =pregunta_correcto
+760d la N: suelta el pais y otra vez
+761f la S
+762b y tambien la Y
+7637 =sigue_preguntando
+763a =jugador_correcto
+7658 =recuadro_con_dos_banderas
+7665 =quita_las_ocho
+76c3 =repone_banderas Los ocho huecos, con las ocho banderas
+76d0 =repone_una
+7704 =pide_control
+774d una comparacion entre dos numeros fijos: 3 no es 2, asi que el tope se queda en 4. Con la condicion al reves habria un control mas
+7772 =jornada_siguiente
+7781 =partidos_de_la_jornada Los cuatro. Puntos: 2 por ganar y 1 por empatar
+7794 0xB993: que equipos juegan
+7821 =empate
+7847 =gana_el_segundo
+7853 =apunta_resultado
+788e =ensenia_resultados
+78ae =bandera_del_partido
+7902 =resultado_de_un_partido
+79f0 =ordena_los_grupos
+7a03 =ordena_un_grupo
+7a10 =pasada
+7a1d =compara_dos Primero los puntos y luego la diferencia de goles
+7a57 =puntos_iguales
+7a88 =cambialos
+7aa6 =ya_estan
+7ae3 =clasificacion
+7af3 =bandera_de_clasificacion
+7b47 =escribe_puntos_grupo
+7c15 =es_la_definitiva
+7c3e =rotulos_de_grupo
+7c79 =semifinales El primero de un grupo contra el segundo del otro
+7d16 =tapa_hueco Donde iran los finalistas, un hueco vacio
+7d70 =primera_semifinal
+7dc3 =segunda_semifinal
+7e58 =final El ganador, arriba
+7f1c =rotulos_segunda
+7f37 =rotulos_primera
+7f98 =juega_o_sortea Si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+7fb4 a uno de los dos, dos goles de mas
+7fc3 de 0 a 3 para cada uno
+8019 =ninguno_juega
+8025 desde las semifinales se ve aunque nadie juegue
+8028 =solo_el_sorteo
+8029 =alguien_juega
+803e =y_el_segundo
+804e =dificultad_de_eliminatoria
+8055 contra el ordenador en semifinales: 5
+8061 la segunda, 6
+8066 =dificultad_de_la_final
+806d la final, 7
+8072 =presenta_partido
+8118 =escribe_controles
+815a =espera_empezar
+817b los dos ordenadores no; los dos el mismo mando, tampoco
+8195 =controles_buenos
+819c la demostracion no espera
+81b8 =ofrece_empezar
+81ce la S
+81da o RETURN
+81e6 =mira_a La A cambia el control del primero
+81f9 =mira_b Y la B el del segundo
+820c =sigue_esperando
+820f =cambia_control_a
+822a =apunta_control_a
+8240 =cambia_control_b
+825b =apunta_control_b
+826e =suelta_la_tecla
+827c =vuelve_a_ofrecer
+827f =partido_automatico Los dos del ordenador: se puede ver o no
+82d1 =suelta_primero
+82df =ver_o_no
+82e8 la S: se ve
+82f4 la Y
+82f7 =y_la_n
+8300 =nada_aun
+8303 =no_se_ve Se queda con el resultado del sorteo
+8306 =empieza Con los dos controles en ordenador, pregunta si se quiere ver
+8315 =pone_teclas_1 Copia las cinco teclas del control elegido
+8339 =si_es_ordenador_1
+834a =pone_teclas_2
+836e =si_es_ordenador_2
+837f =reparte_camisetas Si los dos la llevan igual, el segundo se pone la otra
+83dc =banderas_y_colores Las piezas del marcador
+84a6 =pantalla_del_partido
+84cf los parametros
+8523 las variables del partido, a cero
+8530 y las diez fichas
+8554 =partido_acabado En una eliminatoria empatada gana el primero: pasa cuando se ha sorteado
+8574 =partido_finalizado
+8649 =espera_y_vuelve
+864f =pinta_fuerza p1 = el equipo, p3 = cuanta. La barra del lado izquierdo
+8659 =barra_llena
+8663 la del equipo que juega abajo al descanso
+8686 =alto_de_la_barra
+86b1 =vacia_fuerza
+86c3 =barra_en_su_sitio
+86d3 la del segundo, mas abajo
+86dd =tablas_de_piezas
+86f2 =pinta_pantalla La de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+871b =siguiente_de_la_lista
+8759 =cuantas_veces El bit 7 dice hacia donde se repite
+8778 =ya_esta_repite
+8798 =va_suelta
+879b =otra_de_la_lista
+87a8 =repite_pieza
+87b5 =otra_vez
+87c5 a la derecha: su ancho
+87d0 otra comparacion fija que siempre se cumple: el ancho va en caracteres de ocho puntos y la columna de cuatro en cuatro
+87e4 =o_hacia_abajo
+87fc =cuenta_repeticion
+880e =pinta_pieza
+8813 =pinta_o_borra Con se_pinta a 0, la borra
+8883 =la_pinta
+8887 =lee_mandos p1 = donde estan sus cinco teclas. Vuelve con la accion en p1 y las direcciones en p2
+8887 un 255 de primera tecla quiere decir otro mando:
+8892 lee el puerto 0xDF y sus cinco bits, que es donde el Spectrum tiene el joystick Kempston. En el MSX no hay nada ahi y ningun control empieza por 255
+88ae =lee_cinco_teclas
+8902 =mira_arriba
+8915 =mira_abajo
+8928 =mira_izquierda
+893b =mira_derecha
+894e =ya_leidas
+894f =coloca_saque p6 = que saque. Pone a los diez en su sitio (0x4000: 32 bytes por saque) y dice donde va el balon
+8992 =coloca_equipo
+899f =coloca_jugador
+89b6 el que no saca se mueve un poco al azar
+89d8 =en_su_sitio
+8a6e =sin_accion
+8aad =corner_del_otro
+8abf =quien_saca Los 14 primeros saques son del equipo 2; los otros 14, del 1
+8adc =que_clase_de_saque
+8af5 =es_penalti_o_no
+8b0e =es_banda_o_no
+8b34 =pone_al_que_saca El balon, a los pies del que saca
+8b3c =busca_al_que_saca
+8b64 =apunta_al_que_saca
+8b91 =repinta_campo Borra el texto que hubiera en medio, de fuera adentro
+8bb2 =borra_dos_filas
+8c2f =pitido_de_eleccion
+8c3e =elige_pais El espacio pasa de bandera y RETURN la coge. num = el jugador
+8c8e =mueve_y_mira
+8cac =pisca_cursor
+8cb9 =mira_return
+8d00 =parpadea
+8d11 =anda_el_cursor Va solo hasta la bandera marcada, de cuatro en cuatro puntos
+8d25 =a_la_derecha
+8d39 =a_la_izquierda
+8d4d =hacia_arriba
+8d61 =ha_llegado
+8d6e =sobre_cual_esta
+8dad =no_es_esta
+8dbe =esta_cogido Si ya es de otro jugador, pasa a la siguiente
+8ddd =escribe_pais
+8e0f =fin_del_cursor
+8e10 =pais_que_sigue
+8e28 =donde_esta_su_bandera
+8e4f =pinta_cursor Cuatro esquinas: piezas 25 a 28
+8ec6 == ===== EL PARTIDO =====
+8ec6 == Seis contra seis: cinco jugadores por equipo, mas el portero, que se mueve solo por su linea. El campo mide 480 lineas por 190 pasos
+8ec6 == de dos puntos y se ve a trozos. El equipo 1 ataca hacia arriba (la porteria de la linea 30) y el 2 hacia abajo (la de la 450).
+8ec6 == A cada jugador le toca una ficha de 16 bytes en 0xE164 (el 1) o 0xE1B4 (el 2): linea, columna, dibujo, camiseta, mando, giro,
+8ec6 == cuadro, fuerza, accion y velocidad.
+8ec6 =partido
+8ec6 los parametros pasan a sus variables
+8f0e y los comunes, a cero
+8f57 el mapa del campo y las fichas de 16 x 16
+8f63 23 fichas de ancho
+8f70 =empieza_parte Saca siempre el equipo 1, el que ataca hacia arriba: en la segunda parte es el otro
+8f70 el saque 15: de centro, el equipo 1
+8f85 los minutos elegidos
+8f8d =coloca_el_balon
+8f8d un segundo de propina
+8fa5 =prepara_saque Tras un gol, una falta o un balon fuera
+8fc6 la formacion dice a quien se maneja en cada equipo
+9045 el reloj anda
+905a gol del equipo 1
+9063 =o_del_otro
+9076 =gol_de_oro En la prorroga, el primero que marca gana
+908b =escribe_marcador
+90a6 en la segunda parte los equipos han cambiado de sitio y el marcador no
+90b2 =pone_los_goles
+90db fin del tiempo: se cambia de campo
+90fe =sigue_la_parte
+9111 =espera_un_poco
+912d =cambia_de_campo Los goles, los equipos, las camisetas y los mandos, del uno al otro
+918b y quien lleva cada uno
+9194 =y_la_otra_parte
+91a1 =fin_de_los_90
+91b7 =hay_empate
+91cc =a_la_prorroga Sin reloj: hasta que alguien marque
+91de =limpia_paradas
+91f0 =acaba_el_partido
+91f7 =cuadro_de_juego El bucle del partido
+9204 la pausa
+9218 =suelta_pausa
+922f de 1 a 2 y al reves
+926c =suelta_velocidad
+9279 =esta_en_pausa Con la pausa se puede mirar el campo: los mandos mueven la camara
+928e =si_se_saca
+9298 el que saca lleva el balon
+92ae =balon_suelto
+92b8 =mueve_al_1
+92cf hacia arriba
+9319 =mueve_al_2
+9378 =quien_lo_lleva Su nombre va abajo a la derecha
+93b1 =escribe_nombre_y_reloj
+93bd =compone El campo, los porteros, los jugadores y el balon, en el bufer; y el bufer, a la pantalla
+93ca =y_los_jugadores
+9427 =la_porteria_de_arriba La red tapa a los jugadores
+944f =la_porteria_de_abajo
+9477 =vuelca
+9490 se avisa una vez
+949d =se_acabo_el_tiempo Mientras hay saque o penalti, no acaba
+94a9 ni en la prorroga
+94bf =hay_que_sacar Diez cuadros y se prepara
+94df =otro_cuadro
+94e2 =pinta_jugadores Primero el equipo que lleva el balon, para que quede debajo
+9504 =los_dos_equipos
+9514 =uno_a_uno
+951e =pinta_uno
+9554 los que no se ven: una flecha en el borde
+9583 =por_abajo
+95bb =por_la_izquierda
+95e9 =por_la_derecha
+9617 =pintalo
+9648 =marca_donde_cae Una cruz donde va a caer el balon
+967b =pinta_cruz
+967e =dibujo_por_giro Segun el mando que lleva; 255 es el de antes. El bit 7 lo pone del reves
+969a =giro_bueno
+96be =pinta_de_tabla El numero dibujo de la tabla 0x55E8
+96d5 =pinta_balon
+96e9 =dentro_a_lo_ancho
+96f7 =esta_en_el_aire
+9704 =con_sombra Alto, el balon se separa de su sombra
+974d =el_balon
+9769 =vuela_el_balon Un cuadro del chut: la altura sale de la lista de 0xB8E8
+9780 =sigue_volando
+979e =cuanto_avanza Raso o muy alto, cuatro lineas y dos pasos; a media altura, ocho; por encima de 6, dieciseis
+97c9 =va_alto
+97de =primer_cuadro
+97f8 =si_cae_fuera_frena
+982a =y_a_lo_ancho
+9856 =cae_dentro
+988c =en_corner
+9899 =en_penalti
+98ac =lo_mueve
+98e0 =y_de_lado
+9909 =mira_si_sale
+990c =rebota_en_la_red Con un gol, el balon se queda dentro de la porteria
+9928 =y_en_los_lados
+993e =fin_del_rebote
+993f =lleva_el_balon Va por delante de los pies del que lo tiene
+9953 =a_los_pies_del_jugador
+9964 =limpia_marcas
+997c =que_lado
+99b0 =sitio_segun_giro
+99cf =segun_la_accion
+9a02 =pone_el_balon
+9a45 da un botecito
+9a56 =mira_fuera
+9a63 =nadie_lo_saca
+9a70 =sigue_en_juego
+9a90 =si_no_hay_saque
+9a98 =linea_de_gol La 22 y la 457
+9ab1 =linea_de_banda Las columnas 11 y 165
+9ac4 FUERA
+9ad0 =recuerda_donde
+9add =de_banda
+9af4 =de_que_lado
+9b07 =saca_de_banda
+9b0a =por_el_fondo
+9b20 =a_la_altura_de_la_porteria
+9b41 =es_gol Entra si en el cuadro de antes venia por entre los palos
+9b5a G O O O L
+9b73 el rugido
+9b8b se para en la red
+9b94 =fin_del_gol
+9b95 =da_en_el_poste Vuelve hacia atras
+9ba0 al que lo ha tirado se le quita el susto
+9bb3 =rebota
+9bd3 con dificultad 5 o mas, los tiros del ordenador al palo entran un poco mas hacia dentro
+9c0d =suena_el_poste
+9c1d =corner_o_puerta Segun quien lo haya tocado el ultimo
+9c37 =arriba_igual
+9c51 =a_puerta
+9c54 =pita_falta
+9c64 =en_el_centro Cerca de la porteria propia y centrada: penalti
+9c7e =o_en_la_otra
+9c98 =es_falta F A L T A
+9cbf =es_penalti P E N A L T Y
+9cd3 el reloj se para
+9ce1 =saque_de_puerta F U E R A
+9cf5 =lado_del_saque
+9d08 =y_es_de_quien
+9d0b =es_corner C O R N E R
+9d2c =corner_para_el_1
+9d3f =fin_del_corner
+9d40 =para_el_1 Si lo ha tocado el 2 el ultimo, saca el 1: el saque, 14 mas alla. En los suyos, los dos corners van antes que los dos de puerta
+9d53 =fin_del_saque
+9d54 =mueve_equipo Los cinco jugadores y el portero
+9d6a =mueve_jugador
+9d72 en la demostracion, el espacio vuelve al menu
+9d7e =mira_abandonar Con 0 y RETURN a la vez
+9da9 =mira_pausa
+9dbc =suelta_la_pausa
+9dc9 =saca_su_ficha
+9e5f =no_saca
+9e6d =es_el_que_saca
+9e83 =saca_con_la_mano
+9e93 =ya_se_sabe
+9e96 =menu_abandonar
+9ed1 =espera_a_o_c
+9eda A: al menu principal
+9edd =mira_c
+9eea =ninguna_de_las_dos
+9eed =prepara_paso Anda 4 lineas y 2 pasos por cuadro con velocidad 1, y el doble con la 2
+9f28 =si_no_juega
+9f37 =segun_lo_que_hace
+9f44 =saca_el_otro Quieto mientras saca el contrario
+9f5c =esperan_al_saque
+9f76 =corre
+9f97 =se_ha_parado
+9fa6 =quieto
+9fcb =vuelve_a_su_sitio Tras un gol o con el balon en manos de un portero, todos hacia su campo
+9fdf =a_medio_camino
+a031 =decide_jugador Que mando lleva, segun quien ha tocado el balon el ultimo
+a03e =de_que_equipo
+a04f =ataca_su_equipo
+a052 =una_de_ocho El ordenador aprieta el boton una de cada ocho veces
+a07a =prueba_a_chutar
+a08e =suelta_el_boton
+a09f =mando_a_velocidades
+a0af =se_para El dibujo de pararse dura tres cuadros
+a0bc =aun_se_mueve
+a0cd =o_el_mas_cercano
+a0db =sigue_andando
+a115 =dibujo_parado
+a136 =lo_puede_parar Si el balon va suelto y le pasa cerca, lo controla
+a160 =alcance_normal
+a16c =lo_intenta
+a183 =no_llega
+a186 =chuta_o_controla Cuatro cuadros
+a193 =dibujo_de_chut
+a1ad =sigue_en_ello
+a1b0 =entra_al_suelo
+a1bd =la_entrada Avanza el doble y, si toca el balon, se lo queda
+a1cb =hasta_donde_llega Un jugador, 10 menos la dificultad; el ordenador, la mitad de 7 mas la dificultad
+a1fc =con_el_balon_parado
+a219 =ha_tocado
+a25a =resbala
+a27d el ordenador se levanta si se sale del campo
+a2a7 =dibujo_de_entrada
+a2c1 =sigue_en_el_suelo
+a2c4 =mira_la_falta Por detras o de frente, falta; de lado, no
+a2f8 =de_frente
+a30f =la_pita Con el ordenador, cuanta mas dificultad menos faltas hace: se queda sin el balon y ya esta
+a338 =cae_el_rival
+a352 =de_cabeza
+a35f =salta
+a36e con el balon alto y cerca, lo remata
+a384 hacia la porteria
+a38c =dibujo_del_salto En la mitad izquierda del campo, el salto hacia un lado; en la derecha, el mismo en un espejo
+a3ad =cuadro_del_salto
+a3e8 =hacia_donde_salta
+a407 =fin_del_salto
+a40a =en_el_suelo Diez cuadros para levantarse
+a417 =dibujo_del_caido
+a44f =sigue_caido
+a452 =saca_corner_o_falta
+a45f =apunta_con_el_mando
+a475 =apunta_el_2
+a488 =hacia_dentro
+a49b =o_al_reves
+a4ae =dibujo_del_que_saca
+a4bc =saca_en_largo
+a4c9 =solo_a_los_lados
+a4e8 =saca_de_banda_ya
+a4f5 =con_las_manos
+a514 =la_ha_lanzado
+a554 =y_se_queda
+a557 =espera_al_que_saca El ordenador, 20 cuadros; un jugador, hasta que quiera, pero a los 60 sale solo
+a570 =lee_al_que_saca
+a57f =se_acabo_la_espera
+a593 =todavia_no
+a594 =elige_dibujo
+a5ce =si_no_se_mueve
+a5db =guarda_ficha
+a5e4 con el boton apretado
+a5f6 la fuerza sube de dos en dos y da la vuelta al llegar a 15
+a617 =suelta_y_chuta
+a628 ha sacado de banda
+a64b =no_se_sale
+a65e =ni_de_lado
+a66d =a_su_ficha
+a6b9 =el_que_se_maneja
+a6c7 =lleva_el_balon_o_no
+a6d8 =conduce_el_balon
+a6f0 =siguiente_jugador
+a705 =y_el_portero
+a744 =suelta_al_portero
+a75b =marca_al_portero
+a76e =fin_del_equipo
+a76f =marca_que_parpadea
+a780 =pinta_marca Los dos triangulos del que se maneja
+a7bc =piensa_atacando
+a7c6 el mas cercano va adonde va a caer
+a807 =va_por_el_balon
+a82b =los_demas
+a839 =remata Balon alto, boton apretado y a menos de 20 de lado y 40 de largo: accion 4
+a8a4 =se_coloca Cada uno tiene su sitio segun donde este el balon
+a8ac =el_2
+a8f3 =el_3
+a914 =el_4 Arriba, a la altura del ultimo rival
+a93b =el_1_y_el_5
+a965 =lo_lleva_un_jugador
+a985 con dificultad 3 o menos, el ordenador que lleva el balon va a la mitad cada dos cuadros
+a996 =quien_manda
+a9a5 =manda_el_ordenador
+a9a8 =piensa_defendiendo
+a9c2 =presiona
+a9dc =ayuda
+aa0f =el_1_se_coloca
+aa1c =y_el_5
+aa29 =marca_a_su_par El 2 marca al 4, el 3 al 3 y el 4 al 2
+aa8b =mueve_portero
+aa93 =portero_en_juego
+aa9d =si_la_tiene
+aaab =no_en_un_saque
+aab3 =sigue_el_balon De lado: 3 pasos por cuadro el de un jugador; el del ordenador, los de la dificultad, de 1 a 4
+aad2 =segun_la_dificultad
+ab11 =en_el_penalti
+ab20 =a_la_derecha_portero
+ab54 =a_la_izquierda_portero
+ab85 =la_para Si el balon le pasa a 5 de lado y 8 de largo
+abc5 y ya la tiene
+abef =fin_del_portero
+abf0 =se_tira En el penalti va a un lado u otro: el del ordenador, segun los segundos del reloj
+ac21 =hacia_un_lado
+ac30 =o_al_otro
+ac3f =fin_se_tira
+ac40 =la_ha_parado Once cuadros en el suelo
+ac68 =se_levanta
+ac8e =sigue_levantandose
+ac8f =saca_el_portero A los 60 cuadros, sin preguntar
+acaf =carga_fuerza
+acdc =y_la_suelta
+ad08 =fin_saca_portero
+ad09 =prueba_el_balon Mira si llega al balon y que hace con el
+ad16 =si_va_suelto
+ad39 =si_va_bajo
+ad99 =presiona_y_roba El ordenador roba mas cuanto mayor es la dificultad
+ade9 =nada_que_hacer
+adea =llega_al_balon Con el boton apretado, chuta sin pararlo; si no, lo controla
+ae12 =lo_controla
+ae2f =fin_del_control
+ae30 =al_primer_toque
+ae3f =con_que_fuerza 14; de cabeza, 6
+ae73 =fin_primer_toque
+ae74 =alcance_segun_quien El del equipo que lo acaba de chutar llega menos
+ae95 =saltando_llega_mas
+aeaa =mira_si_llega
+af0a =fin_mira
+af0b =ultimo_defensa La linea del rival mas adelantado, para no pasarse
+af27 =recorre_rivales
+af31 =uno_de_ellos
+af58 =cual_es_del_1
+af75 =siguiente_rival
+af8b =busca_el_cercano El jugador mas cerca del balon, o de donde va a caer
+afab =desde_cero
+afcb =mide_uno Distancia: lo que hay de largo mas lo que hay de lado
+b012 =si_es_mas_corta
+b027 =el_activo_no_cuenta
+b041 =ni_el_que_lo_lleva
+b05a =va_por_delante
+b083 =o_por_delante_el_2
+b0a6 =lo_apunta_desmarcado
+b0ac =el_mejor_de_momento
+b0bd =mide_el_siguiente
+b0eb =fin_busca
+b0ec =chuta Suelta el boton: con el balon, chuta o pasa; sin el, entra al suelo
+b0f4 =cambia_de_jugador Si hay otro mas cerca, pasa a manejarse ese
+b12e =entra_o_chuta
+b14c la entrada dura mas cuanta mas fuerza
+b168 =lo_golpea
+b183 =que_golpe_suena
+b1a0 =golpe_normal
+b1ae =cuatro_potencias La fuerza partida por cuatro: raso, medio, alto y muy alto (0xB8A7)
+b1f6 =ya_ha_chutado
+b205 =mas_despacio_en_penalti
+b217 =calcula_donde_cae
+b250 =lee_sus_teclas
+b266 =ve_hacia El mando que acerca a meta_y, p8. Primero por donde queda mas lejos
+b2b5 =cerca_ya
+b2e5 =si_lo_lleva_alguien
+b312 =primero_de_largo
+b329 =o_de_lado
+b354 =lo_mismo_al_reves
+b375 =pone_el_mando
+b3ae =y_abajo
+b3ce =a_su_izquierda
+b3eb =y_a_su_derecha
+b406 =fin_ve_hacia
+b407 =velocidad_del_mando
+b42a =baja
+b43f =izquierda_o
+b453 =derecha_y
+b468 =fin_velocidad
+b469 =mueve_camara Sigue al balon, un cuarto de lo que le falta por cuadro. En la pausa la mueven los mandos de los dos
+b473 =la_sigue_o_no
+b4a3 =en_pausa
+b4bb =sigue_al_balon
+b4f9 =tope_de_lado
+b513 =tope_derecho
+b526 =y_de_largo
+b544 =tope_de_abajo
+b557 =compone_el_campo
+b563 =monta_el_fondo
+b567 =manda_la_maquina Con el balon: adonde va, y cuando tira o pasa
+b572 sin el, a por el
+b581 =con_el_balon
+b58b =espera_un_cuadro
+b596 =va_a_la_banda Primero corre por su lado; desde los 242 de la porteria, hacia el centro
+b5b1 =lo_que_falta
+b5e0 =ya_cerca
+b609 =esta_para_tirar Entre 38 y 72 de la porteria y centrado
+b632 =muy_cerca
+b65f =pasa_a_veces La dificultad de cada 32
+b676 =sigue_corriendo
+b679 =tira_a_puerta
+b685 en un corner
+b6a7 =elige_lado El que deja libre el portero
+b6c1 =a_veces_se_equivoca Contra un jugador: cuanta menos dificultad, mas tiros al lado malo
+b6fa =y_chuta
+b70e =pasa_el_balon A uno que este por delante, o al mas cercano
+b71b =hacia_el
+b769 =si_es_el_portero
+b776 =fin_del_pase

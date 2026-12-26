@@ -1,0 +1,83 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0xc3e8 muda_primera_mitad
+L 0xc422 ranura_de_pagina A = la ranura de la pagina B, como la quiere la BIOS
+L 0xc44f busca_ram_en Carry si no hay
+L 0xc4a8 hay_ram Escribe la palabra DinaMiC y mira si se queda
+L 0xc4e4 espera A veces cuatro mil vueltas
+L 0xc4f1 copia_juego De 0x83E8 a 0x4000
+B 0xc3e8 BUSCAR RAM Y MUDAR LA PRIMERA MITAD
+B 0xc3e8 "mich1" se carga en 0x83E8, encima del BASIC. Este trozo del final busca RAM en la pagina 1, donde el BASIC
+B 0xc3e8 tiene su ROM, copia alli los 16 KB del juego, deja la ROM como estaba y vuelve: el cargador sigue con "mich2".
+C 0xc3e8 con la pagina cambiada, nada de interrupciones
+C 0xc3e9 apaga el aviso del VDP
+C 0xc3eb la pagina de 0x4000
+C 0xc3ed que ranura tiene
+C 0xc3f0 la guarda
+C 0xc3f3 la pagina donde se busca
+C 0xc3f5 para despues
+C 0xc3f8 RAM en ella
+C 0xc3fb no hay
+C 0xc3fd donde la ha encontrado
+C 0xc400 y la apunta
+C 0xc403 copia el juego
+C 0xc406 la ROM del BASIC, a su sitio
+C 0xc409 la pagina 1
+C 0xc40b y de vuelta por la BIOS
+C 0xc40e no hay RAM: DinaMiC Insuficiente RAM!
+C 0xc411 letra a letra
+C 0xc412 el final del texto
+C 0xc416 con la BIOS
+C 0xc41c un buen rato
+C 0xc421 y reinicia
+C 0xc422 las cuatro ranuras
+C 0xc424 una mas, para restarla enseguida
+C 0xc426 dos bits por pagina
+C 0xc429 la pagina siguiente
+C 0xc42d la primaria
+C 0xc432 tiene subranuras?
+C 0xc437 su aviso de subranuras
+C 0xc438 el bit 7 lo dice
+C 0xc43a junta las dos cosas
+C 0xc440 la secundaria
+C 0xc442 dos bits por pagina
+C 0xc445 la pagina siguiente
+C 0xc44b a los bits 2 y 3
+C 0xc44d subranura y ranura
+C 0xc44f desde la ranura 0
+C 0xc450 la que se prueba
+C 0xc45a con subranuras?
+C 0xc462 la que se prueba
+C 0xc465 y la apunta
+C 0xc468 la pone
+C 0xc46b hay RAM?
+C 0xc470 encontrada
+C 0xc472 la siguiente
+C 0xc476 cuatro
+C 0xc47a ninguna
+C 0xc47c desde la subranura 0
+C 0xc47d la que se prueba
+C 0xc482 a los bits 2 y 3
+C 0xc484 con subranura
+C 0xc48a con su primaria
+C 0xc491 y la apunta
+C 0xc494 la pone
+C 0xc497 hay RAM?
+C 0xc49c encontrada
+C 0xc49e la siguiente
+C 0xc4a2 cuatro
+C 0xc4a8 la pagina
+C 0xc4ae las siete letras
+C 0xc4b6 las copia
+C 0xc4ba y las compara
+C 0xc4bc lo que hay contra lo que se puso
+C 0xc4bd no es RAM
+C 0xc4e4 si es 0, 256
+C 0xc4e6 cuatro mil
+C 0xc4eb hasta cero
+C 0xc4f1 donde se ha cargado
+C 0xc4f4 donde se ejecuta casi todo
+C 0xc4f7 16 KB
+C 0xc4fa y vuelve con el ret de detras
+D 0xc4c4 0xc4ca variables Ranura de antes, ranura buena y las que se van probando
+D 0xc4ca 0xc4e4 texto_dinamic La palabra de la prueba y lo que se escribe si no hay RAM
+F 0xc4ca 26

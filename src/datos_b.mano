@@ -1,0 +1,163 @@
+# Los datos de las pruebas (cara B), 0x4000-0x87CF
+D 40e1 40eb tabla_pruebas Las cinco rutinas, en el orden en que se juegan: regates, control de balon, pase largo, remates y penaltis
+F 40e1 w5
+D 412d 412e con_teclado 0, teclado; 1, joystick
+D 412e 4130 de_donde_se_leen Las seis teclas que se miran: 0x4900 o 0x4906
+F 412e w1
+D 4130 4131 prueba_actual De 0 a 4
+D 4131 4132 nivel_escrito
+D 4132 4134 lo_que_se_espera
+F 4132 w1
+D 4134 4135 marco_pintado 1 si el marco ya esta en la pantalla
+D 4135 4137 puntuacion
+F 4135 w1
+D 4137 4139 el_record 8.000 de salida, como el primero de la lista
+F 4137 w1
+D 4139 419d records Los diez: puntos y nombre de ocho letras. En la cinta, FAFULA 8.000, OSCAR 7.500, SERGIO 7.000, IGNACIO 6.500... JOSE 1.000
+F 4139 10
+D 4253 4255 su_sitio_en_la_lista
+F 4253 w1
+D 4255 4256 su_puesto
+D 42e0 42e1 letras_acertadas
+D 42e1 42f1 palabra_del_truco FAFULIN FAFULON
+D 4347 435d texto_nivel NIVEL y SKILL, con su sitio y sus colores
+F 4347 11
+D 435d 4361 sitio_numero_skill
+D 4361 436f texto_score SCORE
+D 436f 437f texto_hiscore HISCORE
+D 437f 4389 tabla_nombres El texto de cada prueba
+F 437f w5
+D 4389 4397 texto_dribbling DRIBBLING
+D 4397 43a7 texto_pase PASE  LARGO
+D 43a7 43b3 texto_remates REMATES
+D 43b3 43cb texto_control CONTROL y DE  BALON
+D 43cb 43d9 texto_penalties PENALTIES
+D 4449 4457 texto_records HISCORES
+D 4457 4459 linea_de_record Fila y columna de la que toca
+D 44bf 44cf texto_puntuacion PUNTUACION
+D 44cf 44d1 lo_que_vale
+F 44cf w1
+D 44d1 44e0 puntos_por_acierto Lo que vale cada acierto, por dificultad: regates, control, pase, remates y penaltis. 35, 25, 60, 40 y 75; 50, 40, 75, 55 y 100; 65, 55, 100, 75 y 125
+F 44d1 5
+D 4582 4584 angulo_apuntado
+F 4582 w1
+D 4584 4586 angulo_de_antes
+F 4584 w1
+D 4586 458d vector La pose, el coseno y el seno (hasta 256) y sus signos
+F 4586 1,w2,2
+D 45f4 45f6 tamanio_dibujo
+D 45f6 45f8 colores_dibujo
+F 45f6 w1
+D 45f8 4602 tabla_colores_avisos Los colores de cada uno de los cinco dibujos de los lados
+F 45f8 w5
+D 4602 4612 color_apagado
+D 4612 4622 color_del_balon El aviso de tocar el balon
+F 4612 4
+D 4622 4632 color_del_angulo El del angulo
+F 4622 4
+D 4632 463a color_del_reloj El reloj de arena
+F 4632 2
+D 463a 4642 color_flechas Las dos flechas
+F 463a 2
+D 4706 4727 texto_fin GAME OVER y FINAL SCORE. Los codigos: 31 y dos bytes, sitio; 2, letra doble; 0, el final
+D 4727 4738 texto_nuevo_record NUEVO RECORD
+D 4738 4740 texto_corazon Letra doble en la fila 1
+D 4740 47c9 texto_menu Las opciones y los creditos: PROGRAMA: JAVIER FAFULA, GRAFICOS: SNATCHO y DINAMIC 1989. En 0x4746 y 0x4758, el color y la flecha del mando elegido
+F 4740 19,18,17,14,29,22,18
+D 488b 488c cual_se_pide
+D 488c 488d la_pulsada
+D 488d 489e texto_redefinicion REDEFINICION
+D 489e 48aa tabla_nombres_teclas
+F 489e w6
+D 48aa 4900 nombres_teclas ARRIBA, ABAJO, IZQUIERDA, DERECHA, ACCION y PAUSA
+F 48aa 14,13,17,15,14,13
+D 4900 4906 teclas_teclado Q, A, O, P, espacio y H
+D 4906 490c teclas_joystick Los cinco del joystick 1 y la H
+D 490c 4913 resto_490c Siete bytes. El de 0x4912 lo lee 0x564E: un 0, para esperar 30 en vez de 25
+D 4c8a 4c92 estado_regates Direccion, si anda, pasos sin tocar el balon, si se va, el aviso, el golpe y si ha tirado un cono
+F 4c8a w1,1
+D 4cfb 4cfc distancia_al_jugador
+D 4f83 4f8b colores_spectrum Los ocho colores del Spectrum en la paleta del MSX
+D 4f90 4f91 aviso_encendido
+D 4f91 4f94 cono_ultimo Su numero y donde esta su ficha
+F 4f91 1,w1
+D 4f94 4fa0 texto_balon "BALON": no lo escribe nadie
+D 506d 506f mandos_del_jugador Un bit por tecla, de arriba a pausa
+D 5081 5091 mandos_a_direccion De los cuatro mandos a la direccion, de 0 a 8
+D 5091 5092 direccion_que_lleva
+D 5117 5127 dibujos_por_mando El primer dibujo de cada mando; con el bit 7, del reves
+D 5127 512b pasos_al_andar
+D 514d 5156 tamanio_8 Otra entrada con fichas de 8 bytes: no la llama nadie
+D 521c 521f ultimo_a_la_vista
+D 5257 5259 lo_leido
+D 52a8 52a9 estado_del_balon
+D 52a9 52ab camara_arriba
+F 52a9 w1
+D 52ab 52ad camara_de_lado
+F 52ab w1
+D 52ad 52af de_donde_sale
+F 52ad w1
+D 52af 52b0 rebote_del_balon
+D 52b0 52c5 resto_52b0 Guarda y repone el gancho de la interrupcion del MSX y salta a 0xA413, donde ahora hay un dibujo: un resto. No lo llama nadie
+F 52b0 2,19
+D 5351 5353 lineas_corridas
+D 53ad 53b3 marcha_del_juego Dificultad, vidas, intentos, jugada, superados y pasos del final
+D 5529 552b lo_que_hace_falta Aciertos y cuadros por tramo
+D 5783 5787 sin_llamar_fallo Poner la fase 1 y acabar como un pase malo. No llega nadie
+D 584c 5851 estado_del_vuelo Fuerza, y lo que falta
+D 58b5 58d5 mandos_a_angulo Cada mando, en grados
+F 58b5 w8
+D 58d5 58d6 bote_del_balon
+D 590c 590e mandos_al_apuntar
+D 5958 595c sitio_de_antes
+F 5958 w2
+D 5a5d 5a6e sin_llamar_marca Pintar el sitio donde cae. No lo llama nadie
+D 5be3 5be4 cuadro_de_vuelo_que_va
+D 5c50 5c52 distancia_a_la_marca
+F 5c50 w1
+D 5d12 5d1c pasos_del_que_corre Diferencias, pasos y mandos
+D 5dd1 5dd2 pasos_del_tramo
+D 5ec3 5ed6 estado_del_pase Alcance de la flecha, altura, fuerza, si llega y lo que anda cada paso
+F 5ec3 w5,1
+D 5f34 5f3d estado_del_camino Puntos, los que se escriben, el camino, por donde va, los que quedan y la fase
+F 5f34 3,w2,1
+D 5fee 5fef aciertos_que_lleva
+D 6226 6227 ya_ha_pasado
+D 62dd 62df angulo_de_la_jugada
+F 62dd w1
+D 6500 6504 marcha_de_los_toques
+D 6597 659d estado_de_la_pose
+D 666f 6677 estado_del_toque
+D 66a2 66a3 lado_encendido
+D 674b 674e pose_actual
+D 68bd 68c0 sin_llamar_68bd Un salto que no usa nadie
+D 6a74 6a78 marcha_del_tiro Lado del portero, si es gol y si sale
+D 6ad9 6ada lado_elegido De 0, izquierda, a 4, derecha
+D 6b6d 6b6f ritmo_del_portero
+D 6c02 6c0e dibujos_del_balon Del 32 al 29: cada vez mas pequenio, cuadro a cuadro
+D 6c0e 6c28 sombra_del_balon Dibujo y linea de la sombra en cada cuadro del tiro; y detras, la pose del portero y el cuadro
+F 6c0e 2
+D 6c3d 6c40 tiempo_del_tiro Lo que queda, con lo que empieza y los cuadros
+D 6c69 6c6d aguja La potencia, la de antes y lo que anda
+D 6d1b 6d2b jugadas_de_pase Los ocho caminos del pase largo
+F 6d1b w8
+D 6d2b 6d3b jugadas_de_remate Y los ocho de los remates
+F 6d2b w8
+D 6d3b 6f77 caminos_de_pase Cada uno: cuantos puntos, con cuantos por andar se acaba el tiempo, dos palabras sin uso aqui, y los puntos: linea y columna
+F 6d3b 2,w14
+D 6f77 70a3 caminos_de_remate Puntos, 0, el angulo y la fuerza del pase, y los puntos por donde corre el que lo da
+F 6f77 2,w14
+D 70a3 70c5 texto_potencia Las letras de colores de los penaltis: POTENCIA esta en el dibujo del marco
+D 70c5 70e2 texto_angulo Lo mismo en los pases
+D 70e2 710a tabla_jugador Donde empieza cada dibujo del jugador de los regates. Solo hay 15 dibujos: los cinco ultimos caen fuera
+F 70e2 w10
+D 710a 7998 dibujos_jugador Los quince dibujos: lineas, bytes (dibujo y mascara) y los puntos
+F 710a 16
+D 7998 79ac tabla_regates Los del balon, los conos, sus sombras y las marcas del suelo. Son nueve; el decimo numero sobra
+F 7998 w10
+D 79ac 7c3e dibujos_regates 0 a 3, el balon; 4, el cono; 5, el cono tirado; 6 y 7, las sombras; 8, la marca
+F 79ac 16
+D 7c3e 7ca4 tabla_campo_grande Los 51 dibujos de los pases, los remates y los penaltis
+F 7c3e w8
+D 7ca4 87d0 dibujos_campo_grande_1 0 a 14, los jugadores; 15, el portero visto desde arriba; 16, la cruz de apuntar; 17 a 19, balon y sombra; 20, la porteria; 21, la marca; 29 a 32, el balon de los penaltis; 33 a 45, el portero de los penaltis; 46 a 49, su sombra; 50, la porteria grande. El 39 se corta aqui: los 48 bytes que siguen (el final del 39 y el principio del 40) no estan en la cinta
+F 7ca4 16

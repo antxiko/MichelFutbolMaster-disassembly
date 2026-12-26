@@ -1,0 +1,4 @@
+# El ultimo byte de mich2
+d804 == ===== UN BYTE DE MAS =====
+d804 == mich2 se grabo hasta 0xD804, uno mas de lo que se copia a 0x8000-0x83E7 (0xBF0B). No lo lee nadie.
+D d804 d805 byte_de_mas

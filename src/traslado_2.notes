@@ -1,0 +1,17 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0xdb47 trae_skil1
+B 0xdb47 ===== TRAER SKIL1 Y ARRANCAR =====
+B 0xdb47 Con todo cargado, los 2.000 bytes de debajo de la BIOS vuelven a 0x8000-0x87CF. Ya se puede: el BASIC no hace falta mas.
+B 0xdb47 Pero su pila sigue ahi, por debajo de 0x83E7 (el CLEAR 20,33767 del cargador), y el ei de 0xDB63 deja entrar a la interrupcion que
+B 0xdb47 esperaba antes de que el juego ponga la suya: lo que guarda en la pila cae encima de los dibujos recien copiados.
+B 0xdb47 Despues, el call de 0xD9DF deja otros dos bytes. En total, de 0x8199 a 0x81B2: el portero que se balancea (dibujo 34).
+C 0xdb47 sin la BIOS no se puede interrumpir
+C 0xdb48 RAM en la pagina 0
+C 0xdb4e la ranura primaria
+C 0xdb53 donde esperaban
+C 0xdb56 su sitio, encima del programa en BASIC y de la pila
+C 0xdb59 2.000 bytes
+C 0xdb5e la BIOS otra vez
+C 0xdb63 AQUI: entra la interrupcion pendiente, con la pila encima de los dibujos
+C 0xdb64 al juego: 0xD9DF pone su pila y salta a 0x4000
+D 0xdb67 0xdb68 resto_db67 Un byte de mas

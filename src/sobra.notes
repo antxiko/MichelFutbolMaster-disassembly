@@ -1,0 +1,4 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xd804 ===== UN BYTE DE MAS =====
+B 0xd804 mich2 se grabo hasta 0xD804, uno mas de lo que se copia a 0x8000-0x83E7 (0xBF0B). No lo lee nadie.
+D 0xd804 0xd805 byte_de_mas

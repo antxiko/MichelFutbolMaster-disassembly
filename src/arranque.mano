@@ -1,0 +1,83 @@
+# Notas a mano del programa que muda la primera mitad
+c3e8 == BUSCAR RAM Y MUDAR LA PRIMERA MITAD
+c3e8 == "mich1" se carga en 0x83E8, encima del BASIC. Este trozo del final busca RAM en la pagina 1, donde el BASIC
+c3e8 == tiene su ROM, copia alli los 16 KB del juego, deja la ROM como estaba y vuelve: el cargador sigue con "mich2".
+c3e8 =muda_primera_mitad
+c3e8 con la pagina cambiada, nada de interrupciones
+c3e9 apaga el aviso del VDP
+c3eb la pagina de 0x4000
+c3ed que ranura tiene
+c3f0 la guarda
+c3f3 la pagina donde se busca
+c3f8 RAM en ella
+c3fb no hay
+c3fd donde la ha encontrado
+c403 copia el juego
+c406 la ROM del BASIC, a su sitio
+c40b y de vuelta por la BIOS
+c40e no hay RAM: DinaMiC Insuficiente RAM!
+c411 letra a letra
+c416 con la BIOS
+c41c un buen rato
+c421 y reinicia
+c422 =ranura_de_pagina A = la ranura de la pagina B, como la quiere la BIOS
+c422 las cuatro ranuras
+c426 dos bits por pagina
+c42d la primaria
+c432 tiene subranuras?
+c438 el bit 7 lo dice
+c440 la secundaria
+c442 dos bits por pagina
+c44b a los bits 2 y 3
+c44f =busca_ram_en Carry si no hay
+c44f desde la ranura 0
+c45a con subranuras?
+c462 la que se prueba
+c468 la pone
+c46b hay RAM?
+c472 la siguiente
+c47a ninguna
+c47c desde la subranura 0
+c482 a los bits 2 y 3
+c484 con subranura
+c494 la pone
+c497 hay RAM?
+c49e la siguiente
+c4a8 =hay_ram Escribe la palabra DinaMiC y mira si se queda
+c4ae las siete letras
+c4b6 las copia
+c4ba y las compara
+c4bd no es RAM
+D c4c4 c4ca variables Ranura de antes, ranura buena y las que se van probando
+D c4ca c4e4 texto_dinamic La palabra de la prueba y lo que se escribe si no hay RAM
+F c4ca 26
+c4e4 =espera A veces cuatro mil vueltas
+c4e6 cuatro mil
+c4f1 =copia_juego De 0x83E8 a 0x4000
+c4f1 donde se ha cargado
+c4f4 donde se ejecuta casi todo
+c4f7 16 KB
+c3f5 para despues
+c400 y la apunta
+c409 la pagina 1
+c412 el final del texto
+c424 una mas, para restarla enseguida
+c429 la pagina siguiente
+c437 su aviso de subranuras
+c43a junta las dos cosas
+c445 la pagina siguiente
+c44d subranura y ranura
+c450 la que se prueba
+c465 y la apunta
+c470 encontrada
+c476 cuatro
+c47d la que se prueba
+c48a con su primaria
+c491 y la apunta
+c49c encontrada
+c4a2 cuatro
+c4a8 la pagina
+c4bc lo que hay contra lo que se puso
+c4e4 si es 0, 256
+c4eb hasta cero
+c4fa y vuelve con el ret de detras

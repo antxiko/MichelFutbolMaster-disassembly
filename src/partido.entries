@@ -1,0 +1,10 @@
+0xB79E  # mich1 se carga antes y BLOAD"cas:" sin ,R trae mich2: el cargador llama aqui con USR(47006)
+!skip 0xC6C3 0z  # escribe el texto que va pegado detras del call, hasta el cero, y sigue por el jp (hl) de 0xC6CE
+!skip 0xB7DD 0z  # la entrada de la tabla de saltos que acaba en 0xC6C3
+0xC2DC  # la interrupcion: 0xC205 pone jp 0xC2DC en 0xFDFD, que es adonde lleva la tabla de IM 2 (0xFE00, llena de 0xFD)
+0xC85E  # el sonido de cada interrupcion: 0xC817 escribe esta direccion en el call de 0xC2F7
+0xCE3D  # 0xCD12 escribe aqui o en 0xCE39 el jp de 0xCE36: dibujo del derecho o del reves
+0xCE39  # el otro destino
+0xCE41  # 0xCCDD escribe aqui o en 0xCE31 el jp de 0xCE2E: con el dibujo corrido 1, 2 o 3 puntos
+0xCE54  # 0xCD15 escribe aqui o en 0xCE58 el jp de 0xCE51
+0xCC1B  # 0xCC10 escribe 0 o 4 en el jr de 0xCC19: con 0 cae aqui, con 4 se salta estas dos instrucciones

@@ -1,0 +1,1190 @@
+# Mas comentarios de las pruebas, de corrido: "= direccion a|b||c", un trozo por instruccion
+400c la pila, la RAM y la interrupcion
+402c sin interrupciones: el teclado se lee aqui mismo
+4036 una vuelta menos
+403a a cero?
+403f las filas del teclado
+404e 0: teclado
+4058 1: joystick
+4071 el bit 4 es el boton
+408c la primera
+4097 dos bytes por prueba
+409e la direccion
+40a2 se la deja a la pila, y el ret salta alli
+40a9 la pila y la pantalla, como al principio
+40bd la siguiente
+40ee lo marca en el menu
+40f1 y repinta el texto
+410b el del joystick
+4115 HL = el texto que se marca
+411c la letra de su pausa
+419e el primer puesto
+41a4 los que quedan
+41a5 los puntos de ahora
+41a9 los del puesto
+41af sin acarreo, para restar
+41b2 este si tiene menos
+41b7 el puesto de abajo
+41cd se guardan mientras suena
+41d0 GAME OVER
+41d6 NUEVO RECORD
+41e2 si es el decimo
+41e9 cuantos bytes hay hasta el final
+41f3 tantos bytes
+41f4 y uno
+41f5 adonde
+41f8 desde donde, de atras adelante
+4200 sus puntos
+420d ocho puntos en el sitio del nombre
+4211 se apunta donde va
+4221 columna 9
+4224 donde se teclea
+4230 lo tecleado
+4238 salta los puntos
+423b una letra
+4242 ni lo que hay detras de la Z
+4247 a la lista
+425c los puntos, al final
+4263 ninguna letra buena aun
+426a mientras haya algo pulsado
+426f NIVEL, SKILL y el nombre
+4272 la flecha de la izquierda del nombre
+4274 linea 56, columna 16
+427a la derecha
+4282 dos cuadros
+428b si: a ver cual es
+4297 linea 56, columna 42
+429d y otros dos cuadros
+42a3 nada pulsado
+42a6 sigue parpadeando
+42a8 las que lleva
+42b3 la que toca ahora
+42b5 la pulsada
+42b9 otra cualquiera: a jugar
+42bb buena
+42c4 cualquier otra: a jugar
+42c6 una mas
+42d4 la que viene
+42dd y a por la que viene
+42f2 cuatro vidas
+42fc como si la hubiera hecho
+42ff NIVEL y SKILL
+4305 el nivel
+4311 la prueba, de 1 a 5
+431f dos bytes por nombre
+432a lo escribe
+432e SCORE
+4334 los puntos
+433a HISCORE
+4340 el record
+43d9 pantalla limpia
+43dc la lista
+43e5 alguna tecla?
+43e9 si: al titulo
+43eb lo que queda
+43f6 se acabo
+43f9 vuelve al titulo
+43fc HISCORES
+441c dos filas mas abajo, para el siguiente
+4422 salta los puntos
+4426 su letra
+442f espacio
+4432 otro
+4437 y los puntos
+4440 diez bytes por puesto
+4448 fin de la lista
+445e pantalla limpia
+4467 y el nombre de la prueba
+4470 dificultad 2
+447c la columna es la prueba
+448a lo que vale cada uno
+448f los puntos
+4492 lo que vale
+4496 DE = los puntos nuevos
+449b el record
+449e si no lo pasa
+44af los escribe
+44b2 el siguiente
+44b5 un segundo y medio de espera
+44e2 el angulo
+44f3 otro cuadrante
+44f9 y otro
+44fd si es justo 270, 2: abajo
+4501 y si no, 10: abajo a la derecha
+4507 el seno, negativo
+450d de 180 a 270
+450f si es justo 180
+4511 4: a la izquierda
+4513 6: abajo a la izquierda
+451b los dos negativos
+451e de 90 a 180
+4524 5: arriba a la izquierda
+452a el coseno, negativo
+4532 8: a la derecha
+4536 9: arriba a la derecha
+453e la pose
+4541 lo que va de lado
+4545 y lo que va de largo
+4548 y los signos
+454f la pose se guarda
+4550 los grados dentro del cuadrante
+4552 si son 0
+4558 al ld de 0x4562
+455c el complementario
+4562 al ld de 0x456D
+4568 un 0 quiere decir 256
+456d el otro
+4573 lo mismo
+45ba dos bytes por dibujo
+45bb la tabla de colores
+45c2 los del dibujo
+45c6 y otra vez para la forma
+45d2 los dibujos
+45d6 lineas
+45d9 p5
+45e4 bytes de ancho
+45e6 p6
+45f0 los puntos
+4642 la dificultad
+466e al ld de 0x5DFB
+4672 al de 0x5E05
+4676 los cuadros por tramo
+467c al de 0x60F9... la espera
+4680 los aciertos
+4684 la dificultad
+46b0 al ld de 0x5DFB
+46b4 al de 0x5E05
+46c8 el silbato
+46cb D no lo mira nadie: quien manda es A
+46d0 y espera
+46d8 el rugido
+46db D no lo mira nadie
+46e0 dos segundos y medio
+46e8 el pitido corto
+46f1 el golpe
+47ca que suelte la 3
+47cf pantalla limpia
+47e0 la que toca, de 0 a 5
+47e8 su texto
+47f7 donde ha quedado
+47fd la letra se escribe siempre ahi
+4816 las filas
+4823 se guarda
+482a cuantas hay ya
+482c la primera no se repite
+4831 contra cada una de las de antes
+4860 espera una tecla
+487d de los numeros...
+4881 ...a la Z
+4913 la pila y la interrupcion
+491f cuenta de pasos del final, a cero
+4933 p5: los dos bits bajos del mapa
+4953 los puntos
+495f 28 bytes
+4970 el marco y los aciertos
+4973 p1 = la linea
+4979 p2 = la columna
+497f monta el campo entero
+498b sale detras del ultimo cono
+4991 jugador y balon
+499b no lo ha perdido
+49a0 el balon, en los pies
+49a3 el campo
+49a6 los que se ven
+49a9 pinta todo
+49ac el marco
+49b2 a la pantalla
+49be ni perdido
+49c1 ni pasos
+49c6 en los pies
+49df si: suena
+49e8 un cuadro por paso
+49f8 se ha salido
+49ff si: al ultimo cono
+4a09 aun no
+4a0d va por los catorce
+4a0f los que hacen falta
+4a17 le faltan
+4a1a el rugido
+4a24 a que altura esta
+4a2c muy arriba: cuatro lineas
+4a33 de la 128 abajo: una
+4a3a de la 90 a la 127: dos
+4a3c y si no, tres
+4a45 la camara sube
+4a48 aun queda campo
+4a56 una vida
+4a60 sin vidas
+4a63 el rugido
+4a6e los que se veian
+4a72 la ficha del ultimo
+4a79 una mas alla, para empezar restando
+4a7c ocho bytes atras
+4a81 uno menos
+4a86 no queda ninguno
+4ab4 una linea mas abajo
+4aba los que se ven
+4ac5 sin dibujo del reves
+4ac9 sin mandos
+4ad1 ocho veces
+4ad2 el campo
+4ad5 las marcas
+4ad8 las sombras
+4adb los conos
+4ade el balon
+4ae1 a la pantalla
+4ae4 otra vez el campo
+4ae7 las marcas
+4aea las sombras
+4aed los conos
+4af0 el balon
+4af3 y ahora si, el jugador
+4af6 a la pantalla
+4b0f 64 lineas mas abajo
+4b16 la linea del jugador
+4b19 32 mas arriba
+4b1e la del balon
+4b21 y las columnas
+4b3e hacia donde anda
+4b41 el balon
+4b44 que conos se ven
+4b47 cuales tira
+4b4a cuales pasa
+4b5a en los pies
+4b67 se le va
+4b71 todavia no avisa
+4b73 si, avisa
+4b7a sin girar
+4b7d sin rebote
+4b83 anda?
+4b89 si: el balon gira
+4b8c los mandos
+4b8f si no lo aprieta
+4b91 sin boton
+4b97 ha sonado un golpe
+4b98 ha sonado un golpe
+4b9b la direccion x 4
+4bb2 la linea
+4bc0 la columna
+4bc8 entre dos: los pasos son de dos puntos
+4bd8 tres cuadros con ese impulso
+4bf7 la direccion x 4
+4c07 la linea
+4c18 y la columna
+4c29 esta suelto o en los pies
+4c2a cero pasos
+4c32 a menos de ocho: lo tiene
+4c37 en los pies: nada
+4c39 queda rebote?
+4c55 de largo
+4c5c de lado
+4c66 otra vez en los pies
+4c80 cuatro dibujos
+4c92 el balon
+4c96 el jugador
+4c99 ocho mas abajo
+4ca2 cambia de signo
+4cac mas de 255: lejos
+4caf al cuadrado
+4cba cuatro a la derecha
+4cc0 la diferencia
+4cd4 la suma
+4cd8 si pasa de 4095, lejos
+4d0b el primero
+4d12 quitado
+4d18 no se ve
+4d1e a que distancia
+4d28 tirado
+4d3a la suya
+4d46 el centro de la otra: mas lo que mide
+4d5b lejos
+4d6a y de lado
+4d7e x 2: los pasos son de dos puntos
+4d83 el mayor de los dos
+4d9d quitado
+4da3 no se ve
+4db0 cuatro lineas antes del balon
+4db8 la del cono
+4dc1 ya lo ha pasado
+4dd7 los de la izquierda
+4de0 por la izquierda del todo: no vale
+4e0b no hay que tocar
+4e0f el balon: hay que tocarlo ya
+4e1e se apunta para el cuadro siguiente
+4e25 el primer cuadro, en la fila 2 y la columna 26
+4e29 nueve filas
+4e2c cuantos pasados
+4e2f dos por fila
+4e35 tirado?
+4e37 rojo
+4e3b celeste
+4e41 por pasar
+4e43 verde
+4e45 y uno mas
+4e4a los colores van 0x2000 mas alla
+4e4f su color
+4e57 el cuadro
+4e61 y el de la derecha
+4e91 la fila de abajo
+4ea7 la direccion
+4ead bit 6: para escribir
+4eb9 una letra
+4ebb fila y columna
+4ebf letra normal
+4ec3 doble
+4ec7 tinta
+4ecb papel
+4ecf brillo
+4ed3 parpadeo
+4ed7 el color entero
+4edc el de siempre
+4ee1 el final
+4ee4 una letra cualquiera
+4ee7 y la siguiente
+4ee9 al acabar, el color de siempre
+4f07 el color
+4f08 a la paleta del MSX
+4f0f el papel es la mitad baja
+4f1a el color
+4f1b a la paleta del MSX
+4f1f la tinta, la mitad alta
+4f70 solo del 0 al 7
+4f7a su color
+4fa0 la linea de arriba, con ocho de margen
+4fad el jugador
+4fb2 por encima
+4fb4 144 lineas mas abajo
+4fb9 por debajo
+4fbb el balon
+4fd2 por la izquierda
+4fd4 de la 48 a la 120
+4fdb y la del balon
+4fed a la vista
+4ffb donde esta
+5005 ya ha llegado
+500a si esta quitado, no se mira
+5015 en los pies
+501a ni un paso
+502d un paso mas del final
+5040 de lado
+5044 izquierda o derecha
+5048 tres pasos a la izquierda
+5059 arriba o abajo
+505e cuatro lineas arriba
+5072 parado: la de antes
+507c su numero
+5096 los mandos
+509b parado: el mismo dibujo
+50a1 el paso siguiente
+50a4 de 0 a 3
+50aa lo que suma ese paso
+50b8 el primer dibujo de ese mando
+50b9 del derecho
+50bc el bit 7: del reves
+50cb y el dibujo
+50d2 su linea en la pantalla
+50e1 p1
+50fb dos bytes por dibujo
+5106 su direccion
+512b uno
+512d el balon
+5131 a la vista
+5137 cuales se ven
+513a 18
+513c sus sombras
+5142 cuales se ven
+5145 tres
+5156 18
+5164 no se ve
+516a su linea en la pantalla
+5177 p1
+517a su columna
+5180 p2
+5186 dos bytes por dibujo
+5195 p3
+519b p4: siempre del derecho
+51ae 18
+51b7 la ultima que se ve
+51d3 de momento, no se ve
+51db las quitadas no cuentan
+51e0 desde 32 lineas mas arriba
+51e9 176 lineas
+51f9 lo que hay desde alli
+51fc mas arriba
+5201 despues
+5203 se ve
+5209 que numero hace
+521f los ocho
+5223 arriba y abajo
+5229 fuera los dos
+522d izquierda y derecha
+5233 fuera los dos
+5238 ninguno
+523b ocho
+523d deja sitio al bit
+5245 la siguiente tecla
+524d pulsada
+525d 18
+525f las sombras
+5264 de pie
+5268 sin marcas
+526c de que lado esta
+5275 los de la izquierda, ocho pasos a la izquierda
+5277 y los otros, a la derecha
+5283 el dibujo
+528c 11 lineas mas arriba
+52c5 del bufer...
+52c8 ...a la copia
+52cb 64 lineas
+52d1 las lineas que toca correr
+52d4 donde se compone
+52da las que quedan de la primera copia
+52dd y lo que falte, otra vez desde el principio
+52e2 justas
+52e6 faltan mas de una copia
+52e8 las 16 ultimas
+5337 la linea
+533a dentro de las 64
+5359 21 bytes, una linea
+5383 mientras queden
+5389 x 16
+5391 seis cifras del resultado
+5393 dos bits mas
+53b3 segun la dificultad
+53d2 a los dos sumandos
+53de la primera, en la linea 240
+53e1 18 vueltas
+53e8 de pie, sin marcas
+53f0 su linea
+53f6 su columna
+5405 el siguiente
+540f lo mismo, del otro lado
+5441 mas 60
+5484 256 vueltas
+548d apaga el dibujo
+5490 cinco veces
+5495 el pitido
+549d una flecha
+54a2 linea 3, columna 16
+54a8 doble
+54af un 0 delante
+54b5 las vidas
+54bb fuera la flecha
+54cb dos espacios encima
+54dd apaga el dibujo
+54e0 tres veces
+54e5 el pitido
+54ed linea 2, columna 16
+54f8 los intentos
+54ff un 0 delante
+5518 dos espacios encima
+4209 salta los dos bytes de los puntos
+420a ocho letras
+5542 una de las ocho jugadas
+5546 ningun acierto
+554f el campo desde el principio
+5555 lo que calcule pasos_hacia va a los mandos del companiero
+5558 parado
+555d el balon en su sitio
+5568 sin bote
+556b la flecha, cerca
+5574 la fase 0: correr
+5584 el silbato
+5587 el reloj de arena
+558f sin salirse de su zona
+5592 la linea de la camara
+5598 y la columna
+559e el campo
+55a1 un paso del companiero
+55a4 el balon, en los pies del que pasa
+55a7 pinta todo
+55aa a la pantalla
+55b6 el boton
+55bf ya esta quieto: se acabo andar
+55c4 el dibujo del angulo
+55c9 los grados
+55cc que suelte el boton
+55d7 parado
+55e7 el angulo se guarda para ver si cambia
+55ed izquierda y derecha lo giran
+55ff la flecha en su sitio
+5608 los grados
+5615 ha cambiado: suena
+561b el boton
+5626 apaga el dibujo
+562a la fuerza, a cero
+562e una mas
+5632 32 es lo mas
+5636 y vuelta a empezar
+563a el tono baja cuanto mas fuerte
+5641 la barra
+5651 a 0, treinta
+565d lee los mandos
+5663 mientras lo apriete, sigue subiendo
+5669 todavia no llega
+566e el companiero se queda parado
+5680 la fuerza son los cuadros que vuela
+5686 y uno mas
+5688 la mitad: la subida
+5692 una pausa por cuadro
+5699 un golpe
+56a1 los que faltan
+56a6 para saber en cual va
+56b8 el balon un cuadro mas alla
+56bb y todo lo demas
+56c4 el cuadro siguiente
+56e2 el companiero, donde el balon
+56ee lo golpea
+56f1 anda hacia arriba
+56f6 a que altura esta
+56fc muy arriba ya
+56ff lo que se calcule, a los mandos de apuntar: no importa
+5705 cinco pasos hasta alli
+570a adonde
+570e desde donde
+5715 cinco cuadros
+5739 linea 144
+5741 no pasa de ahi
+5746 la raya, roja
+574c 16 lineas de una vez
+5751 un cuadro
+5754 y 32 en otros cuatro
+575c a la pantalla
+575f y tira a puerta
+5773 la VRAM
+5778 32 bytes
+578e los intentos
+579b los que hacen falta
+57a0 llega
+57a3 una vida menos
+57aa otros seis
+57b0 el rugido
+57b6 el companiero, quieto
+57ba ocho veces
+57cc sin la marca
+57e1 y con ella
+57e4 en la fase 1, el balon donde estaba
+57ec el que pasa
+57f3 en la 0, tambien el companiero
+57ff y medio segundo
+5807 la camara sube
+5814 diez fichas
+5817 y la suya sube lo mismo
+5826 14 bytes por ficha
+583e el balon
+5854 donde estaba, por si se sale
+5863 los mandos
+586f izquierda o derecha
+5873 un paso a la izquierda
+587a o a la derecha
+5885 arriba o abajo
+5889 una linea arriba
+5890 o abajo
+5897 el angulo segun el mando
+589c dos bytes por mando
+58ab la sombra cambia un cuadro si y otro no
+58d9 los mandos
+58e0 el angulo
+58e4 izquierda o derecha
+58e8 de cinco en cinco
+58eb a la izquierda, cinco mas
+58f2 360
+58fe a la derecha, cinco menos
+5904 de 0 pasa a 355
+5912 su linea
+5919 de la 301...
+5920 ...a la 422
+5927 su columna
+592d de la 7...
+5935 ...a la 70
+593c dentro
+595c letra doble
+5961 linea 16, columna 1
+5967 el angulo
+596b con menos de tres cifras, un espacio
+597a y con una, dos
+5987 el numero
+598f letra doble
+5994 linea 8, columna 26
+59a1 una cifra: un espacio delante
+59a9 el numero
+59b0 el principio de la barra
+59b8 dieciseis trozos
+59bb cuantos van llenos
+59c5 encendido por un lado...
+59c7 ...y por el otro
+59c9 su sitio
+59cd la columna izquierda
+59d1 ocho bytes mas alla
+59d7 y la derecha
+59da el trozo siguiente
+59e5 IX lleva la cuenta: menos 0x5A03 y entre dos
+59f2 de ahi salen la fila y la linea
+59fd 0x00D0: columna 26
+5a04 el balon
+5a07 el que pasa
+5a0a la porteria
+5a0d el companiero
+5a11 el balon
+5a14 la flecha
+5a17 el que pasa, mirando hacia donde apunta
+5a1b la pose que dio el angulo
+5a24 la porteria
+5a2b la marca
+5a2e el balon
+5a31 el que pasa
+5a34 el companiero
+5a37 y la porteria encima
+5a3b una
+5a41 a la vista
+5a45 el dibujo 21
+5a56 el dibujo 16
+5a74 a la vista
+5a78 la sombra, dibujo 19
+5a85 a la vista
+5a89 el balon, 17 o 18
+5a94 sus mandos dicen el dibujo
+5aa4 el portero, dibujo 15
+5ab5 y la porteria, dibujo 20
+5ac0 el portero, a lo suyo
+5ac3 hacia donde apunta
+5ac6 el balon en los pies
+5ac9 la flecha va a 15
+5acf de lado son la mitad: los pasos son de dos puntos
+5ad9 su columna
+5ae2 y su linea
+5ae6 a que distancia
+5aed la mitad
+5af7 la columna del balon
+5afa mas lo alto que vaya
+5aff la columna de la sombra
+5b02 la linea del jugador
+5b08 la del balon
+5b0b y la de la sombra
+5b10 el seno
+5b13 por la distancia
+5b16 y entre 256
+5b19 su signo
+5b21 cambiado
+5b28 el coseno
+5b31 su signo
+5b39 cambiado
+5b42 lo que va a volar
+5b46 lo que falta
+5b4a la altura de cada cuadro
+5b4f la mitad
+5b54 en la segunda mitad, al reves
+5b59 dos bytes por cuadro
+5b60 la altura
+5b68 y si es el balon grande
+5b72 el ultimo cuadro: el sitio exacto
+5b82 dos mas alla en cada cuadro
+5b8f llega adonde hay que ir?
+5b95 desde la mitad, el companiero va hacia el balon
+5baa los cuadros
+5bb4 su linea
+5bbf y su columna
+5bcb donde cae
+5bd8 mientras tanto, sigue su camino
+5be7 el balon con el
+5c07 la fuerza por dos
+5c0e mas cinco
+5c14 en esa direccion
+5c17 la mitad de lado
+5c1b desde el que pasa
+5c24 y de largo
+5c2e el delantero
+5c34 la marca
+5c38 donde cae
+5c3f lo que los separa
+5c43 ocho
+5c4a llega
+5c52 los cuadros que quedan
+5c68 adonde
+5c6e desde donde
+5c78 los mandos que salgan
+5c7c a cero
+5c84 lo que hay de largo
+5c8d arriba
+5c94 entre los pasos que quedan
+5c9f y cambia el signo
+5caa abajo
+5cbc y de lado
+5cd7 izquierda
+5ce9 y cambia el signo
+5cf4 derecha
+5d04 si no se mueve nada
+5d0d ningun mando
+5d1c el del balon
+5d1f el portero
+5d2b la columna 44 es el tope
+5d32 un paso
+5d3d la 33 es el otro
+5d44 un paso
+5d4d le quedan pasos de este tramo?
+5d5b adonde va
+5d5f el companiero
+5d63 cuanto anda cada vez
+5d66 su linea
+5d71 y su columna
+5d7d los pasos de cada tramo, segun la dificultad
+5d83 el punto de ahora
+5d8d ahi esta
+5d9a y el siguiente
+5da0 es adonde va
+5dac un punto mas
+5db5 con cuantos por andar se acaba el tiempo
+5db9 uno menos
+5dc3 fase 1
+5dca y al llegar al ultimo
+5dcb fase 2
+5dd2 quieto
+5de2 el campo
+5de8 los puntos
+5df0 que se vean salir de uno en uno
+5df8 la pausa de prueba
+5dfe se queda un rato
+5e07 sin parpadeos en la dificultad 3
+5e0f pita
+5e2c un cuadro si y otro no
+5e33 sin la marca
+5e3a un rato por cuadro
+5e46 el punto
+5e4d el ultimo es la marca
+5e51 menos la camara
+5e5b su columna
+5e7d de uno en uno?
+5e83 a la pantalla
+5e8e cuatro bytes por punto
+5eb4 la marca va un paso a la izquierda
+5ed9 los que quedan
+5ede ninguno
+5ee0 letra doble
+5ee5 linea 16, columna 3
+5eec una cifra: un espacio
+5ef7 el numero
+5eff la siguiente
+5f03 de ocho
+5f08 la tabla
+5f17 cuantos puntos
+5f20 con cuantos por andar acaba
+5f26 detras van los puntos
+5f3d el mapa
+5f43 las fichas
+5f49 diez de ancho
+5f56 los dibujos, en las rutinas que los usan
+5f6e la camara
+5f7a mirando a la derecha: 90 grados
+5f80 el que pasa, abajo
+5f8b y en medio
+5f9b el portero y la porteria, en su sitio
+5fa6 el marco
+5fb8 el portero y la porteria
+5fc6 a la pantalla
+5fca los aciertos
+5fcd linea 13, columna 29
+5fd7 letra doble
+5fdb una cifra
+5fe0 un espacio delante
+5fef la 6
+5ff5 la 9
+6004 los ajustes de esta dificultad
+6019 una de las ocho jugadas
+601f ningun acierto
+6022 el campo
+6025 las vidas
+6028 el campo otra vez
+602b lo que calcule pasos_hacia va a los mandos del que pasa
+6031 parado
+6041 sin bote
+604e corre
+605a su linea
+6062 y su columna
+606d aun no ha pasado
+6073 los intentos
+6076 el silbato
+6079 el delantero, con los mandos
+607c dentro de su zona
+6085 la columna
+608b el campo
+608e el que pasa y el balon
+6091 pinta todo
+6094 a la pantalla
+609a ha llegado el balon?
+60a5 donde cae
+60af fallado
+60b4 ensenia donde caia
+60b7 los intentos
+60c1 los que hacen falta
+60cc una vida menos
+60d3 otros diez
+60d9 el rugido
+60eb el campo
+60ee el balon
+60f4 enciende el balon: hay que chutar
+60fd los mandos
+6103 el boton
+6107 la pausa la escribe 0x467C
+610d una vuelta menos
+6113 apaga el boton
+611a apaga el boton
+611e lo golpea
+6121 y hacia la porteria, como en los pases
+6127 donde estaba, por si se sale
+6133 los mandos
+6141 anda?
+6149 un paso a la izquierda
+6150 o a la derecha
+615f una linea arriba
+6166 o abajo
+616e el que pasa
+6171 el portero
+6174 y el balon
+6178 ya ha pasado
+617d le quedan pasos de este tramo?
+618b adonde va
+618f el que pasa
+6196 su linea
+61a1 y su columna
+61ac hacia donde mira
+61b0 los pasos de cada tramo
+61b6 el punto de ahora
+61c0 ahi esta
+61d3 y adonde va
+61df un punto mas
+61f8 fase 1
+6200 el angulo de esta jugada
+6206 la distancia hasta el balon
+620c donde va a caer
+6215 los cuadros que vuela
+6222 el que ha pasado se queda quieto
+622e los cuadros
+6232 por donde va
+6240 la altura de cada cuadro
+6244 la mitad
+624a la otra mitad, al reves
+6256 la altura
+625e y si es el balon grande
+6264 el ultimo: el sitio exacto
+6278 dos mas alla
+6286 fase 2
+628c mientras no pasa, lo lleva delante
+6296 la mitad de lado
+629a la columna
+62a3 mas la altura
+62ab y la linea
+62b8 los mandos que lleva
+62c1 su angulo
+62cc la sombra cambia
+62d6 el delantero
+62df la siguiente
+62e3 de ocho
+62e8 la tabla de los remates
+62f7 cuantos puntos
+6306 el angulo del pase
+630f y su fuerza
+631a detras van los puntos
+6329 los ajustes de esta dificultad
+6330 ningun toque
+6333 balon sin girar
+6339 el campo y el jugador
+6347 desde el suelo
+634d sin flechas
+6353 las vidas
+6356 el silbato
+6359 el ritmo
+6362 mira lo que ha dejado el cp de antes, no la variable: la primera vez suma y las demas resta
+6367 con el acarreo del cp: cuatro menos cada toque
+6379 las flechas del lado al que va
+637c los toques
+6386 desde el principio del recorrido
+638b de dos en dos bytes
+638e el balon
+6391 el mando
+639d el campo
+63a3 el jugador en su pose
+63a6 y el balon encima
+63a9 a la pantalla
+63ac lo que dure cada cuadro
+63b2 once cuadros por toque
+63b9 la tecla 16 (fila 2, bit 0 del teclado): salta a la prueba siguiente. Un resto de cuando la hacian, sin anunciar
+63c5 la pose no dura
+63cc esta en ella?
+63d0 no: se cae
+63dc ya hay uno
+63e7 en la rodilla de un extremo, al otro lado
+63ef y en el otro, igual
+6400 cuatro cuadros sin mirar el mando
+6406 el lado que se enciende
+640d adonde iba
+6411 al suelo
+6424 cuanto mas alto, mas tarda
+6440 por donde empieza a caer
+6448 23 cuadros menos eso
+644d el balon
+645c el campo
+6474 si: suena
+6480 y vuelta a empezar
+649e otra vez desde cero
+64a4 los que hacen falta
+64a8 uno mas
+64b0 aun no
+64b6 la pose de celebrarlo
+64d0 el rugido
+64d7 al azar
+64da de 1 a 3
+64de de -1 a 1
+64e6 el sitio de al lado
+64e7 el 4 es la cabeza
+64f1 al azar otra vez
+6504 acaba de tocar?
+6511 lo que habia antes
+6517 los mandos
+6529 nada pulsado
+6532 lo mismo que antes: no cuenta otra vez
+6535 en que mano va
+653b la pose de ese mando
+6544 abajo: segun donde haga falta
+654b la 12
+6550 o la 13
+655b la 7 solo hacia un lado
+6567 la 3, o la 2 del otro
+657a cuadros que dura
+6580 aun la aguanta?
+6587 de pie
+6591 un cuadro menos
+659d gira solo si no va cayendo
+65a7 tres dibujos
+65af adonde va
+65b6 que pose hara falta
+65bf de donde viene
+65c6 ocho sitios por fila
+65cb la tabla
+65d5 adelante o atras
+65dc a los ld de abajo
+65e8 la linea y la columna
+65ef fin de este trozo
+65f7 un 0: la columna se queda o vuelve al medio
+660d el bit 7: del otro lado
+661a la linea
+6625 y la columna
+662c un cuadro mas
+6631 del otro lado se resta de 70
+6641 255: se acabo
+6645 0: hacia atras
+6649 200: del otro lado
+664f dos atras cada vez
+6677 -1, 0 o 1
+6680 a la derecha
+6686 a la izquierda
+668c la flecha de la izquierda
+6694 y la de la derecha
+669d apagada
+66a6 la pose
+66b8 cuantos trozos
+66bb detras van los trozos
+66c5 la sombra, en la columna del balon
+66cb alto, la sombra en la linea 128
+66d5 bajo, en la 132
+66db la sombra
+66e4 el balon
+66eb uno de los tres dibujos
+66f6 se ve?
+66fc su linea
+6706 mas la del jugador
+6710 su columna
+6720 su dibujo
+6735 del derecho
+6742 ocho bytes por trozo
+674e el mapa
+6754 las fichas
+675a diez de ancho
+6767 los dibujos, en las rutinas que los usan
+677f la camara
+678b de pie
+6792 el marco
+67a1 el campo
+67a4 el jugador
+67a7 a la pantalla
+67cb al ld de 0x633C
+67cf los cuadros de cada pose
+67d3 y los toques
+67d7 la pila y la interrupcion
+67da los ajustes de esta dificultad
+67e4 la aguja, a cero
+67e8 ningun gol
+67f0 el campo
+67f9 fuera la marca de la aguja
+6806 que empiece hacia arriba
+680e las vidas
+6811 el portero, a los cuatro cuadros
+6816 el tiempo
+681c el campo otra vez
+681f los penaltis que quedan
+6822 el silbato
+6825 a que lado
+6828 aguja, balon y portero
+6837 el campo
+683a el portero, el balon y su sombra
+6840 el tiempo y la aguja
+6860 diez
+6868 uno menos
+6873 a cero
+6879 el golpe
+687c el vuelo y la estirada
+687f gol?
+6885 uno mas
+688f dos segundos y medio
+6895 los penaltis
+689f los que hacen falta
+68aa una vida menos
+68b1 otros diez
+68b7 el rugido
+68c0 la potencia, de 16 a 47
+68ce la columna del portero
+68d5 segun donde este...
+68f4 ...el tiro va al otro lado
+68f8 y el se tira aqui
+68fd adonde va el tiro
+6905 a cara o cruz
+690d se queda en medio
+6913 por dos
+6914 mas 2: el 0, el 2 o el 4
+6920 un tiro no muy a la derecha: se queda corto
+6926 lo mismo al otro lado
+692c ese es su lado
+6937 el tiro suena
+6941 un cuadro mas
+6948 el portero y el balon
+6957 el campo
+695a y ellos encima
+6960 esto no pasa nunca: las pruebas van de 0 a 4
+696b once cuadros
+6997 el portero, de pie
+699a y en su sitio
+69a7 el portero
+69aa hasta el cuadro 8, el balon vuela
+69b7 si es gol, no suena
+69bd lo tiene
+69c3 el balon en las manos
+69d6 la tabla
+69e4 48 bytes mas por lado
+69eb la lista de esa potencia
+69f8 el portero
+69fc su linea
+6a02 su columna
+6a08 su pose
+6a14 el cuarto byte
+6a1a nada
+6a1e de momento, gol
+6a24 un 2: no llega
+6a2d los dos ultimos cuadros
+6a30 el balon ya no se ve
+6a36 adonde se ha tirado
+6a3a y adonde va el tiro
+6a40 el balon, en sus manos
+6a48 el sitio de las manos en esa pose
+6a57 parado
+6a5c sigue
+6a63 los dos ultimos cuadros
+6a68 la linea del fondo
+6a78 los mandos
+6a83 ninguno
+6a87 izquierda o derecha
+6a92 ya esta en el ultimo
+6a96 la camara tambien se mueve
+6aa1 ya esta en el primero
+6aad en medio?
+6ab1 de dos en dos hacia el medio
+6ab8 de la camara, de 0 a 8, sale el sitio
+6acf no pasa de 8
+6ada la aguja
+6add el balon
+6ae0 el portero
+6ae4 el balon
+6ae8 a que lado
+6aee por nueve
+6af4 mas el cuadro
+6afd su columna
+6b00 la potencia
+6b0a la lista de lineas
+6b11 el cuadro
+6b18 su linea
+6b1c cada tantos cuadros
+6b25 los que tocan
+6b2b ya iba a un lado: al medio
+6b38 -1, 0 o 1
+6b45 el mismo no
+6b4f de lado aguanta la mitad
+6b5b quieto?
+6b5e dos poses, una y otra
+6b69 de pie
+6b6f lo que anda
+6b73 la potencia
+6b7d a 0 da la vuelta
+6b7f y a 48
+6b84 el otro sentido
+6b8a la porteria
+6b92 sigue al portero
+6b9d fuera de la vista?
+6ba4 la sombra del balon
+6bb4 su dibujo y su linea
+6bbd parado, se queda donde estaba
+6bc7 la columna del balon
+6bd4 el portero
+6bdc su pose
+6be7 y el balon
+6bf5 mas pequenio cuanto mas lejos
+6c28 el tiempo
+6c2b la aguja
+6c2e las flechas del portero
+6c35 linea 2, columna 26
+6c40 quita la de antes
+6c48 y pone la nueva
+6c4d desde lo alto de la barra
+6c57 su sitio
+6c5a un byte
+6c62 y el de al lado
+6c6d el mapa
+6c73 las fichas
+6c86 los dibujos, en las rutinas que los usan
+6c9e la camara
+6caa al centro
+6cc2 el balon en su sitio
+6cc5 el marco
+6cd7 el portero
+6ce0 las letras de abajo
+6d0a al ajuste de la aguja
+6d0e el tiempo
+6d12 el ritmo del portero
+6d16 los goles
+4520 1: arriba
+52eb =trozo_desde_hl BC = la direccion en el bufer: la linea por 21 mas HL
+5387 guarda lo que usa
+5394 pasan a A
+539b E = 2 x lo que lleva, mas 1
+53a0 no cabe: esa cifra es 0
+53a2 cabe: es 1
+53a3 y se resta
+53a4 la cifra siguiente
+53a6 el resto
+53a9 A = la raiz
+486c el sonido de apuntar la tecla
+4871 suena
+4874 200 vueltas: que no se repita
+487b sin interrupciones hasta que se guarde
+4b2e las rayas de la salida
+4b31 debajo, las sombras
+4b34 los 18 conos
+4b37 el balon y su sombra
+4b3a y encima, el jugador
+4ce9 DE = A
+4cec ocho bits
+4cf2 el siguiente, del de mas peso al de menos
+4cf5 suma si es 1
+4cf6 los que quedan
+577a el color a cada linea
+577e los cuatro caracteres
+65f1 un 255: se acaba el recorrido
+4a8f esta tirado: al de antes
+4dae los tirados no cuentan

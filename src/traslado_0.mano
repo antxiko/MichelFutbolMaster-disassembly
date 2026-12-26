@@ -1,0 +1,15 @@
+# El final de skil0 (cara B)
+c800 == ===== MUDAR SKIL0 A LA PAGINA 1 =====
+c800 == skil0 se carga en 0x8800 y arranca aqui: copia sus 16 KB a la RAM de 0x4000-0x7FFF, donde el BASIC tiene su ROM, y vuelve.
+c800 =muda_skil0
+c800 el BASIC no puede interrumpir sin su ROM
+c801 RAM en la pagina 1, lo que apunto slots
+c804 la ranura
+c806 y su ranura secundaria
+c80c donde se ha cargado
+c80f donde se ejecuta
+c812 16 KB
+c817 las ranuras del BASIC
+c81c ya puede interrumpir
+c81d y sigue el cargador
+D c81e c81f resto_c81e Un byte de mas

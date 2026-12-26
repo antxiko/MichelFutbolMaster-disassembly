@@ -1,0 +1,175 @@
+# Las variables de las pruebas (cara B). Van metidas entre el codigo, donde el programa las usa. Los nombres son de este desensamblado.
+0x412D con_joystick    0 teclado, 1 joystick
+0x412E teclas_elegidas de donde se leen los mandos
+0x4130 prueba          de 0 a 4
+0x4131 nivel           el que se escribe
+0x4132 paciencia       lo que falta para cambiar de pantalla sola
+0x4134 marco_puesto
+0x4135 puntos
+0x4137 record
+0x4253 su_ficha
+0x4255 puesto
+0x42E0 letras_buenas
+0x4457 sitio_record    fila y columna de la linea
+0x4458 su_columna
+0x44CF valen
+0x4582 angulo          hacia donde se apunta, en grados: 0 es la derecha y 90, arriba
+0x4584 angulo_antes
+0x4586 pose_por_angulo
+0x4587 coseno          lo que va de lado, hasta 256
+0x4589 seno            lo que va de largo
+0x458B signo_de_lado
+0x458C signo_de_largo
+0x45F4 tam_en_caracteres
+0x45F6 sus_colores
+0x488B tecla_que_toca
+0x488C tecla_nueva
+0x4C8A direccion_x4
+0x4C8C anda
+0x4C8D pasos_sin_tocarla
+0x4C8E la_pierde
+0x4C8F aviso_de_toque
+0x4C90 golpe
+0x4C91 derriba
+0x4CFB dist_balon
+0x4F90 aviso_puesto
+0x4F91 ultimo_visible
+0x4F92 ficha_del_ultimo
+0x506D mandos          1 arriba, 2 abajo, 4 izquierda, 8 derecha, 16 accion, 32 pausa
+0x5091 direccion       del 0 al 8
+0x521C cual_era
+0x521D ficha_del_visible
+0x5257 mandos_leidos
+0x52A8 estado_balon    255 en los pies al empezar, 1 en los pies, 0 rodando
+0x52A9 camara_y
+0x52AB camara_x
+0x52AD salida
+0x52AF rebote
+0x5351 linea_x21
+0x53AD dificultad      1 a 3
+0x53AE vidas
+0x53AF intentos
+0x53B0 cual_jugada     una de ocho
+0x53B1 superados
+0x53B2 pasos_del_final
+0x5529 hacen_falta
+0x552A tanda
+0x584C fuerza_total
+0x584E falta_por_volar
+0x584F a_medio_vuelo
+0x5850 mitad_del_vuelo
+0x58D5 bote
+0x590C mandos_apuntando
+0x5958 y_antes
+0x595A x_antes
+0x5BE3 vuelo_que_va
+0x5C50 distancia
+0x5D12 dif_y
+0x5D14 dif_x
+0x5D16 pasos_que_quedan
+0x5D17 mandos_companero
+0x5D19 alto
+0x5D1A mandos_que_pone
+0x5DD1 pasos_tramo
+0x5EC3 alcance_flecha
+0x5EC5 altura
+0x5EC7 fuerza
+0x5EC9 llega
+0x5ECA paso_y
+0x5ECC paso_x
+0x5F35 puntos_camino
+0x5F36 los_que_se_ven
+0x5F37 camino
+0x5F39 punto_actual
+0x5F3B puntos_que_quedan
+0x5F3C fase            0 corre, 1 se para, 2 ha llegado el balon
+0x5FEE aciertos
+0x6226 ya_pasada
+0x62DD angulo_del_pase
+0x6500 ritmo
+0x6503 acaba_de_tocar
+0x6597 pose_pedida
+0x6598 aguanta
+0x6599 cuadros_de_pose
+0x659A mandos_de_antes
+0x659C espera_toque
+0x666F pose_necesaria
+0x6670 viene_de
+0x6671 va_a
+0x6672 cuadros_vuelo
+0x6673 paso_del_vuelo
+0x6674 en_la_otra_mano
+0x6675 al_reves
+0x6676 de_dos_en_dos
+0x66A2 hacia_donde
+0x674B pose
+0x674C dibujo_de_pose
+0x6A74 lado_portero
+0x6A75 es_gol
+0x6A76 sin_uso_6A76
+0x6A77 sale
+0x6AD9 lado_del_tiro
+0x6B6D cuenta_portero
+0x6B6E ritmo_portero
+0x6C26 pose_portero
+0x6C27 cuadro_tiro
+0x6C3D tiempo
+0x6C3E tiempo_inicial
+0x6C3F decimas
+0x6C69 potencia
+0x6C6A potencia_antes
+0x6C6B velocidad_barra
+0xB4D0 dibujo_jugador  la ficha del jugador
+0xB4D2 jugador_y
+0xB4D4 jugador_x
+0xB4D8 jugador_en_ventana
+0xB4DA jugador_reves
+0xB4DE dibujo_balon
+0xB4E0 balon_y
+0xB4E2 balon_x
+0xB4E6 balon_vy
+0xB4E8 balon_vx
+0xB4EE sombra_y
+0xB4F0 sombra_x
+0xB4FC caida_y
+0xB4FE caida_x
+0xB50A companero_y
+0xB50C companero_x
+0xB518 flecha_y
+0xB51A flecha_x
+0xB526 marca_y
+0xB528 marca_x
+0xB536 portero_x
+0xB550 destino_y
+0xB552 destino_x
+0xB5C0 portero_penalti_y
+0xB5C2 portero_penalti_x
+0xB5CE balon_penalti_y
+0xB5D0 balon_penalti_x
+0xAFA0 toque_y
+0xAFA2 toque_x
+0xAFA8 sombra_toque_y
+0xAFAA sombra_toque_x
+0xADE7 primer_cono_estado
+0xB8BD jugando         1 durante las pruebas: la pausa solo vale entonces
+0xB8BE colores_de_siempre
+0xB8BF colores_texto
+0xB8C0 posicion        fila y columna
+0xB8CD tecla_n
+0xB8CE tecla_letra
+0xB8CF contador
+0xB8D2 semilla_azar
+0xB8FF letra_doble
+0xB900 modo_cifras
+0xBD48 tecla_de_pausa  la letra que se compara en la interrupcion
+0xC9D2 p1
+0xC9D4 p2
+0xC9D6 p3
+0xC9D8 p4
+0xC9DA p5
+0xC9DC p6
+0xC760 camara_linea
+0xC762 camara_columna
+0xC764 principio_visible
+0xCA3A bufer_1
+0xCF7A bufer_campo

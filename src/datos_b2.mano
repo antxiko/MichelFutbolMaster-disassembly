@@ -1,0 +1,157 @@
+# Los datos de las pruebas (cara B), 0x8800-0xDB46
+8800 == ===== LAS PRUEBAS: DIBUJOS, BIBLIOTECA Y DIBUJANTE =====
+8800 == El fichero skill2, que no se mueve. Delante, los dibujos; en 0xB98A, la biblioteca de la casa (la misma del partido, con algun nop de
+8800 == mas para el VDP) y el dibujante del campo; detras, el marco, que se muda a 0xDC9A al arrancar.
+D 8800 8ef2 dibujos_campo_grande_2 El 40, desde su byte 44, y los que siguen hasta el 50. Lo que falta delante, 0x87D0-0x87FF, no lo trae la cinta
+F 8800 16
+D 8ef2 93f2 fichas 40 fichas de 16 x 16 puntos de los dos campos
+F 8ef2 16
+D 93f2 93fe tabla_avisos Donde empieza cada dibujo de los lados
+F 93f2 w6
+D 93fe 95c8 dibujos_avisos 0, el balon (hay que tocarlo ya); 1, el angulo; 2, el reloj de arena; 3 y 4, las flechas a la izquierda y a la derecha: lineas, bytes de ancho y puntos
+F 93fe 16
+D 95c8 95d5 sonido_toque El toque de balon. Dos bytes por paso: volumen, tono o ruido y tono; acaba en 0xFF
+F 95c8 2
+D 95d5 95e6 sonido_tecla Redefinir una tecla, y el cono que cae
+F 95d5 2
+D 95e6 95fc sin_uso_95e6 Otro sonido: no lo pide nadie. Es el de la entrada al suelo del partido
+F 95e6 2
+D 95fc 95ff sonido_fuerza La fuerza que sube: el tono lo cambia 0x563E
+F 95fc 2
+D 95ff 9604 sonido_apuntar Girar la flecha, las vidas, los intentos y los puntos
+F 95ff 2
+D 9604 9613 sonido_parada El balon en las manos del portero
+F 9604 2
+D 9613 9634 sonido_tiro El tiro del penalti
+F 9613 2
+D 9634 9661 sin_uso_9634 Un sonido sin pedir
+F 9634 2
+D 9661 968e sonido_silbato
+F 9661 4
+D 968e 969d sonido_golpe El balon golpeado
+F 968e 2
+D 969d 9730 sonido_superada El rugido de prueba superada y de gol
+F 969d 16
+D 9730 9750 mandos_a_pose Que pose pide cada combinacion de mandos: sin nada, 0; arriba, 3; abajo, 1...
+F 9730 16
+D 9750 976c tabla_poses Las catorce poses del control de balon
+F 9750 w7
+D 976c 9770 resto_976c Dos punteros mas a la ultima pose
+F 976c w2
+D 9770 998e poses De cada pose: cuantos trozos, 0, linea y columna; y ocho bytes por trozo: dibujo, 0xC0, linea y columna desde ahi, y dos a cero
+F 9770 6,8
+D 998e 99bb balon_por_lado La columna del balon del penalti, cuadro a cuadro, para los cinco sitios
+F 998e 9
+D 99bb 99d5 balon_por_potencia Que lista de lineas toca a cada potencia
+F 99bb w13
+D 99d5 9a0b balon_en_altura Seis listas de nueve lineas
+F 99d5 9
+D 9a0b 9a25 balon_en_las_manos Donde se queda el balon segun la pose con que lo para
+F 9a0b 2
+D 9a25 9a3f estiradas Que lista toca a cada potencia
+F 9a25 w13
+D 9a3f 9b2f estirada_floja Potencia de 0 a 7: el portero ni se mueve y el balon no llega. Linea, columna, pose y si puede parar; doce cuadros por cada uno de los cinco lados
+F 9a3f 16
+D 9b2f 9c1f estirada_1 Potencia de 8 a 19: a los extremos llega tarde (un 2)
+F 9b2f 16
+D 9c1f 9c42 resto_9c1f El final de otra lista y relleno
+F 9c1f 16
+D 9c42 9ea2 enlace_desarrollo El enlace con el ordenador en que lo programaban, por los puertos 0 a 3, y las variables de otra copia de la biblioteca. No lo llama nadie
+F 9c42 16
+D 9ea2 9ee4 tabla_michel Los 33 trozos con los que se monta el jugador del control de balon
+F 9ea2 w8
+D 9ee4 ade6 dibujos_michel Piernas, cuerpos, brazos, cabezas, el balon y su sombra
+F 9ee4 16
+D ade6 ae76 conos Los 18: dibujo, estado (bit 0, pasado; 6, quitado; 7, a la vista), linea y columna
+F ade6 8
+D ae76 af06 sombras_de_conos Sus sombras
+F ae76 8
+D af06 af1e marcas_del_suelo Las tres de la salida
+F af06 8
+D af1e af3e balon_segun_mira De cada direccion, columna y linea del balon en los pies
+F af1e w2
+D af3e af5e balon_al_tocarlo Lo mismo justo al tocarlo
+F af3e w2
+D af5e af7e impulso_del_toque Lo que se mueve en los primeros pasos
+F af5e w2
+D af7e af9e impulso_despues Y luego
+F af7e w2
+D af9e afae fichas_del_toque El balon y su sombra en el control
+F af9e 8
+D afae afb6 poses_por_sitio La pose que hace falta en cada sitio: 1, 5; 2, 2; 3, 12; 4, 1; 5, 13; 6, 3; 7, 7
+D afb6 b026 tabla_recorridos De cada sitio (del 1 al 7) a cada otro, el recorrido del balon
+F afb6 w8
+D b026 b110 recorridos Parejas de linea y columna. Con el bit 7, el balon ya esta del otro lado; 255, acaba, y 0, 200 y los demas dicen como seguir
+F b026 16
+D b110 b200 estirada_2 Potencia de 20 a 27
+F b110 16
+D b200 b2f0 estirada_3 Potencia de 28 a 35
+F b200 16
+D b2f0 b3e0 estirada_4 Potencia de 36 a 47
+F b2f0 16
+D b3e0 b4d0 estirada_5 Potencia de 48
+F b3e0 16
+D b4d0 b5da fichas_en_juego Las fichas de lo que se mueve, 14 bytes cada una: dibujo, estado, linea y columna, lo que mide y donde esta en la pantalla. El jugador, el balon, su sombra, donde cae, el companiero, la flecha, la marca, la porteria, el portero, los destinos, las de salida y las cuatro de los penaltis
+F b4d0 14
+D b5da b636 mapa_regates Cuatro filas de 23 fichas que se repiten
+F b5da 23
+D b636 b6ea mapa_campo_grande 18 filas de 10 fichas
+F b636 10
+D b6ea b744 cosenos El coseno de 0 a 89 grados, por 256; el 0 del principio quiere decir 256
+F b6ea 16
+D b744 b764 alturas_de_vuelo Altura del balon y tamanio, cuadro a cuadro; se recorre al subir y al bajar
+F b744 2
+D b764 b76f resto_b764 Restos de otras tablas
+D b829 b851 trozos_del_marco Los cuatro del marco de las pruebas: columna y linea, de donde sale, lineas y ancho
+F b829 w5
+D b851 b85b trozo_del_titulo El rotulo del titulo, y sus colores
+F b851 w5
+D b85b b86e resto_b85b Escribir el texto de abajo y entrar en el enlace de desarrollo. No lo llama nadie
+D b86e b88c texto_enganchado "PDS ENGANCHADO EN LA 40002-2": lo que veia el programador al arrancar
+F b86e 30
+D b8bd b8be se_esta_jugando
+D b8be b8c0 colores_letra Los de siempre y los de ahora
+D b8c0 b8c2 sitio_letra Fila y columna
+D b8c2 b8cd filas_del_teclado Las nueve filas del teclado y los dos mandos
+D b8cd b8cf tecla_y_letra
+D b8cf b8d2 cuadros Sube con cada interrupcion
+D b8d2 b8d4 semilla
+F b8d2 w1
+D b8d4 b8d7 cuentas Si se paso la multiplicacion y el resto de la division
+D b8d7 b913 lo_tecleado El nombre del record
+F b8d7 16
+D b913 b91a repeticion La repeticion de las teclas
+D b91a b924 registros_vdp Los registros del VDP: SCREEN 2
+D b924 b971 letra_de_tecla
+F b924 16
+D b971 b977 ranuras Las que se van probando al buscar la RAM
+D b977 b98a texto_ram Insuficiente RAM!
+D baad baed atributos_a_colores De atributo del Spectrum a colores del MSX
+F baad 16
+D baed bb2d atributos_con_brillo Con el brillo: no se lee, ese bit se quita antes
+F baed 16
+D bb2d bb41 sin_llamar_vram Copiar a la VRAM: no lo llama nadie
+D be04 be32 azar_entre No la llama nadie
+F be04 16
+D bec8 bed9 multiplica_8 No la llama nadie
+D bf91 bfa7 escribe_seguido Escribir el texto pegado al call, y los caracteres 7, 13 y 9. No los llama nadie: aqui los textos los escribe 0x4EB9
+D c1df c1fa canales Tres canales de nueve bytes: en marcha, espera, datos (2), registros de tono y volumen, los dos del mezclador y cuadros por paso
+F c1df 9
+D c204 c384 letra La letra: del espacio a la Z, ocho bytes cada una. La coma es una flecha
+F c204 8
+D c73c c740 recuadro_visible Primera y ultima linea y primera y ultima columna
+D c740 c760 linea_preparada La linea que se esta mezclando
+F c740 16
+D c760 c766 camara_puesta
+F c760 w3
+D c766 c8a6 relleno_c766
+F c766 16
+D c8a6 c9d2 lista_de_fichas Las cien que se ven. En la cinta, restos de un mapa de colores
+F c8a6 15
+D c9d2 ca3a datos_de_paso Por aqui se pasan los datos las rutinas (p1 a p6)
+F c9d2 16
+D ca3a d9d2 marco_y_titulo Lo que 0x400A se lleva a 0xDC9A antes de nada: los cuatro trozos del marco, el rotulo del titulo dentro del cuarto (0xE75E), los colores del marco (0xE90E, un atributo del Spectrum por caracter) y los del rotulo (0xEC0E). Aqui va luego el bufer del campo
+F ca3a 16
+D d9d2 d9df traida_vieja De una version anterior: traer 2.000 bytes de la VRAM (0x3800) a 0x8000. Ahora esos bytes esperan debajo de la BIOS
+D d9e6 db47 resto_d9e6 La rutina de leer la VRAM de esa version, restos de los colores del marco y otra copia de las dos
+F d9e6 16

@@ -1,0 +1,190 @@
+# Los datos del partido (cara A)
+4000 == ===== LOS DATOS: SAQUES, CAMPO, SONIDOS, PANTALLAS Y DIBUJOS =====
+4000 == Estos 16 KB (0x4000-0x7FFF) se cargan en 0x83E8 y se mudan aqui antes de cargar el resto (src/arranque.asm).
+D 4000 4380 formaciones Donde se pone cada uno en los 28 saques, 32 bytes por saque: cinco jugadores del equipo 1 y cinco del 2 (linea, dos bytes, y columna) y a quien se maneja en cada equipo. Los 14 primeros los saca el equipo 2: centro, puerta (2), corner (2), banda (4), penalti y falta (4). Los otros 14, los del equipo 1: lo mismo, con los corners antes que los de puerta
+F 4000 15,15,2
+D 4380 4649 mapa_campo El campo: 31 filas de 23 fichas de 16 x 16. Con el bit 7, la ficha se pinta de abajo arriba
+F 4380 23
+D 4649 4658 sonido_toque El golpeo flojo, el control y el poste. Dos bytes por paso: volumen, tono o ruido y tono; acaba en 0xFF
+F 4649 2
+D 4658 46b5 sonido_gol El rugido del gol
+F 4658 16
+D 46b5 46cc sonido_entrada La entrada al suelo
+F 46b5 2
+D 46cc 46db sonido_saque Los saques de banda y del portero
+F 46cc 2
+D 46db 4708 sonido_silbato El silbato: once veces la misma pareja
+F 46db 4
+D 4708 4719 sonido_pitido El de los menus
+F 4708 2
+D 4719 477e pantalla_portada Las piezas de la portada: pieza, linea, columna (de cuatro en cuatro puntos) y cuantas veces (bit 7: hacia abajo). Acaba en 255
+F 4719 4
+D 477e 480b pantalla_recuadro El recuadro de los menus con las ocho banderas (piezas 39 a 46, desde 0x47B6)
+F 477e 4
+D 480b 48a0 pantalla_partido El marco del partido, con las barras de fuerza y el marcador. Los colores y las banderas (0x488B-0x489A) los cambia 0x83DC
+F 480b 4
+D 48a0 49f5 pantalla_resultados Los cuatro partidos de la jornada
+F 48a0 4
+D 49f5 4ad6 pantalla_clasificacion Los dos grupos
+F 49f5 4
+D 4ad6 4bd7 pantalla_finales Las semifinales y la final
+F 4ad6 4
+D 4bd7 4be3 tabla_pantallas Donde empieza cada una, contado desde 0x4719
+F 4bd7 w6
+D 4be3 4f23 fichas_campo 26 fichas de 16 x 16 puntos, dos bytes por linea
+F 4be3 16
+D 4f23 4f8d tabla_piezas Donde empieza cada una de las 53 piezas, contado desde 0x4F8D
+F 4f23 w8
+D 4f8d 55e8 piezas Las piezas de las pantallas: lineas, bytes de ancho (bit 7: lleva colores), el dibujo y un atributo del Spectrum por caracter. De la 39 a la 46, las banderas; la 47, el rotulo de Dinamic de la portada
+F 4f8d 16
+D 55e8 5670 tabla_dibujos Donde empieza cada uno de los 68 dibujos del partido, contado desde 0x5670
+F 55e8 w8
+D 5670 6c30 dibujos Los jugadores, el balon, los porteros y las porterias: lineas y bytes por linea, y en cada linea la mitad es dibujo y la otra mitad mascara
+F 5670 16
+D 6c30 6d64 titulo El rotulo de la portada: lineas, bytes de ancho (bit 7: con colores), el dibujo y sus atributos
+F 6c30 2,16
+D 8e9a 8ec6 relleno_1 Un salto a la entrada de desarrollo y ceros: el final del primer programa compilado. No pasa por el ningun camino
+F 8e9a 3,16
+D b777 b798 relleno_2 Lo mismo, al final del segundo
+F b777 3,16
+D b7a1 b7a4 v_desarrollo Entrada de la tabla que no usa nadie: el arranque de desarrollo de 0xC8F9
+D b7b0 b7b3 v_sin_uso_1 Otra que no se usa: no hace nada
+D b7b9 b7bc v_azar_entre Otra que no se usa
+D b7bf b7c2 v_lee_numero Otra que no se usa
+D b7d4 b7d7 v_sin_uso_2 Otra que no se usa: no hace nada
+D b7da b7dd v_escribe_numero Otra que no se usa
+D b7e0 b7e3 v_escribe_letra Otra que no se usa
+D b7e6 b7e9 v_tabula Otra que no se usa
+D b7ec b7ef v_sin_uso_3 Otra que no se usa: no hace nada
+D b810 b813 v_sin_signo_8 Otra que no se usa
+D b81d b81f tecla_pulsada_ahora El numero de la tecla que hay pulsada (255, ninguna) y su letra
+D b81f b820 colores_de_letra Blanco sobre negro (0xF1)
+D b820 b822 fila_y_columna Donde se escribe la proxima letra
+F b820 1
+D b822 b823 doble_altura 1: letras de 16 lineas
+D b823 b824 como_se_escriben_numeros 0 con espacios, 1 con ceros, 5 sin las decenas si no las hay...
+D b824 b826 teclas_de_partido De fabrica, H para la pausa y 9 para la velocidad
+D b826 b83a controles Accion, arriba, abajo, izquierda y derecha. Teclado 1: espacio, Q, A, F y G. Teclado 2: cursor abajo, RETURN, SHIFT, cursor arriba y cursor derecha. Y los dos joysticks, que se leen como dos filas mas del teclado (la 9 y la 10)
+F b826 5
+D b83a b844 controles_del_partido Los del equipo 1 y los del 2, copiados de arriba
+F b83a 5
+D b844 b854 mandos_buenos A que mando equivale cada combinacion: las que llevan arriba y abajo, o izquierda y derecha, a la vez se quedan en ninguno
+F b844 16
+D b854 b864 mando_contrario El mando opuesto a cada uno
+F b854 16
+D b864 b874 giros_de_correr De cada mando, el dibujo que le toca (bit 7: del reves; 255, el de antes)
+F b864 16
+D b874 b884 giros_de_chutar Lo mismo para chutar y para entrar al suelo
+F b874 16
+D b884 b88f giros_de_banda Lo mismo para sacar de banda
+F b884 11
+D b88f b89f giros_de_caido Lo mismo para el que esta en el suelo
+F b88f 16
+D b89f b8a7 pasos Cuatro pasos de la carrera y cuatro del salto: lo que se suma al dibujo
+F b89f 4
+D b8a7 b8af vuelos Los cuatro vuelos del balon, segun la fuerza
+F b8a7 w4
+D b8af b8b7 velocidades_chut De cada fuerza, a cuantas lineas y pasos cae: 38 y 18, 98 y 48, 130 y 64, 214 y 106
+F b8af 2
+D b8b7 b8c0 vuelo_raso Las alturas del balon, cuadro a cuadro, hasta un cero
+D b8c0 b8cb vuelo_medio
+D b8cb b8d8 vuelo_alto
+D b8d8 b8e7 vuelo_corto El de menos fuerza
+D b8e7 b94b sitio_del_balon Donde va el balon respecto al que lo lleva: lado y largo, mas 16. Una fila por cuadro de la carrera, y la ultima para cuando entra al suelo
+F b8e7 20
+D b94b b963 banderas_en_fila En que orden las recorre el cursor: pais, columna y linea
+F b94b 3
+D b963 b96b pais_de_jugador El pais de cada uno de los ocho jugadores del campeonato
+D b96b b973 control_de_jugador Y su control
+D b973 b97b jugador_de_pais Quien lleva cada pais; 0, el ordenador
+D b97b b983 puntos Los de los ocho equipos
+D b983 b98b diferencia_goles Empieza en 100
+D b98b b993 clasificados Los equipos de los dos grupos, ordenados
+F b98b 4
+D b993 b9ab calendario Los cuatro partidos de cada una de las tres jornadas
+F b993 8
+D b9ab b9b3 goles_jornada Los resultados de los cuatro partidos
+D b9b3 b9bb hueco_bandera_resultados De cada bandera, en que byte de la lista de piezas (0x480B + 400) va
+D b9bb b9c3 sitio_resultados Fila y columna de cada resultado
+F b9bb 2
+D b9c3 b9cb hueco_bandera_clasificacion Lo mismo en la lista de la clasificacion (0x480B + 600)
+D b9cb b9d3 sitio_clasificacion Fila y columna de los puntos
+F b9cb 2
+D b9d3 b9db hueco_bandera_finales Y en la de las finales (0x480B + 900)
+D b9db b9fb camisetas_paises De los ocho paises, camiseta y color de la barra; y luego, los que se pone si el rival lleva los mismos
+F b9db 8
+D b9fb bc6b nombres_jugadores Seis nombres por pais, de 13 letras: cinco jugadores y el portero
+F b9fb 13
+D bc6b bcbb paises Los ocho paises, de 10 letras. El ; es la N con tilde
+F bc6b 10
+D bcbb bd23 avisos Los ocho avisos, de 13 letras
+F bcbb 13
+D bd23 bd69 nombres_teclas Las siete cosas que se redefinen, de 10 letras
+F bd23 10
+D bd69 bda0 nombres_controles Los cinco controles, de 11 letras
+F bd69 11
+D bda0 bdab firma "Pedro Sudon": no se escribe nunca, y los nombres de los jugadores del campeonato van justo detras
+D bdab be05 nombres_escritos El nombre del jugador 0, "-dinamic-", es el que lleva el ordenador; los otros ocho los teclean los jugadores
+F bdab 10
+D be05 be08 reloj_del_partido Minutos, segundos y cuadros de un cincuentavo
+D be53 be55 nombre_puesto El jugador y el pais que hay escritos abajo, para no repetirlos
+D beec bef6 sin_signo_8 A sin signo, en p1. No la llama nadie
+D bf17 bf22 filas_del_teclado Las nueve filas del teclado y los dos mandos: un bit a 0 es una tecla pulsada
+D bf22 bf25 cuenta_cuadros Sube con cada interrupcion
+D bf25 bf27 semilla_del_azar Tambien sube con cada una
+F bf25 w1
+D bf27 bf28 se_ha_pasado 0xFF si la multiplicacion no cabe
+D bf28 bf2a resto_division
+F bf28 w1
+D bf2a bf64 sin_uso_bf2a Aqui guardaria lee_numero lo tecleado
+F bf2a 16
+D bf64 bf6b repeticion Lo que gobierna la repeticion de teclas: esperas y cuentas
+D bf6b bf75 registros_vdp Los ocho registros del VDP: SCREEN 2
+F bf6b 1,8
+D bf75 bfca letra_de_tecla La letra de cada tecla
+F bf75 16
+D bfca bfd0 ranuras Las que se van probando al buscar la RAM
+D bfd0 bfe3 texto_ram Insuficiente RAM!
+D c10e c14e atributos_a_colores De atributo del Spectrum (tinta y papel) a colores del MSX
+F c10e 16
+D c14e c18e atributos_con_brillo Lo mismo con el bit 6. Solo se lee la primera mitad: ese bit se quita antes (0xC0E2)
+F c14e 16
+D c18e c1c6 sin_llamar_1 Copiar a la VRAM y leer y escribir un byte suelto: no los llama nadie
+F c18e 16
+D c224 c22f sin_llamar_2 Apuntar una direccion de la VRAM: no lo llama nadie
+D c398 c3b7 sin_llamar_3 Cambiar el color del borde, de la tinta y del fondo: no lo llama nadie
+F c398 16
+D c4b2 c4e0 azar_entre Un numero al azar entre dos. No lo llama nadie
+F c4b2 16
+D c4e7 c54c lee_numero Leer un numero tecleado. No lo llama nadie
+F c4e7 16
+D c665 c670 negativo_16 El menos de los numeros de 16 bits. Solo lo usa la rutina de abajo
+D c68a c69c escribe_numero Los numeros de cinco cifras. No la llama nadie
+D c6cf c6d3 pita_letra Escribir el caracter 7. No se usa
+D c6d7 c6d9 tabula Escribir el 9. No se usa
+D c8de c8f9 canales Tres canales de nueve bytes: en marcha, espera, datos (2), registros de tono y volumen, los dos del mezclador y cuadros por paso
+F c8de 9
+D c8f9 c974 arranque_de_desarrollo El que usaban al programar: Q espera el programa de otro ordenador por los puertos 0 a 3, E o 4 lo arrancan. Nadie salta aqui
+F c8f9 16
+D c974 caf4 letra Del espacio a la Z, ocho bytes cada una; las tildes, minusculas y demas no estan
+F c974 8
+D caf4 cb1d sin_llamar_4 Llenar un trozo de linea en la pantalla. No lo llama nadie
+F caf4 16
+D cb1d cb1e nada_2 El ret al que van las entradas sin uso de la tabla
+D ceff cf03 recuadro_visible Primera y ultima linea y primera y ultima columna de lo que se ve
+D cf03 cf23 linea_preparada La linea del dibujo que se esta mezclando
+F cf03 16
+D cf23 cf25 camara_linea
+F cf23 w1
+D cf25 cf27 camara_columna
+F cf25 w1
+D cf27 cf29 principio_visible Donde empieza en el bufer lo que se ve
+F cf27 w1
+D cf29 d069 sin_escribir Relleno
+F cf29 16
+D d069 d195 lista_de_fichas Las cien fichas que se ven: de donde sale cada una (2) y si va hacia abajo o hacia arriba
+F d069 15
+D d195 d1c4 resto_dos Un trozo de los mensajes del MS-DOS ("Bad command or file name"), de lo que hubiera en la memoria del ordenador con el que lo hicieron
+F d195 47
+D d1c4 d41c enlace_desarrollo El enlace con ese otro ordenador: recibe memoria, la manda y para el programa en un punto. Se comunica por los puertos 0 a 3. Nada lo llama
+F d1c4 16

@@ -1,0 +1,51 @@
+# El primer BIN de la cara B que se queda (slots): busca en que ranuras hay RAM.
+9000 == ===== BUSCAR LA RAM =====
+9000 == Prueba las ranuras de una en una: da la vuelta a los bits de un byte y mira si se queda asi. Deja en 0xFA75-0xFA78 lo que hay que sacar
+9000 == por el puerto 0xA8 y poner en 0xFFFF para ver RAM en las paginas 0 y 1. Solo lo trae la cara B; la A busca la suya con src/arranque.asm.
+9000 =busca_ram
+9001 las ranuras de ahora
+9004 guardadas para el final
+9006 la de la pagina 2, donde se esta ejecutando esto
+900b sin la pagina 0
+900d una menos: el bucle empieza sumando
+900e se prueba en la direccion 0
+9011 =pagina_0
+9012 otra ranura primaria en la pagina 0
+9015 cambia el byte
+9018 y mira si ha cambiado
+901a es RAM
+901c si no, las cuatro secundarias
+901e =pagina_0_secundaria
+901e esa misma ranura en la pagina 3, para llegar a su registro 0xFFFF
+9026 se lee al reves
+902a sin la pagina 0
+902d la secundaria E en la pagina 0
+9031 y otra vez a probar
+9038 es RAM
+903c las cuatro
+9041 la primaria siguiente. Si no hay RAM en ninguna, no acaba nunca
+9043 =pagina_1
+9043 una menos: el bucle empieza sumando
+9045 ahora en la 0x4000
+9048 =pagina_1_ranura
+904a otra ranura en la pagina 1
+904d la misma prueba
+9052 es RAM
+9056 =pagina_1_secundaria
+9056 a la pagina 3, para su registro 0xFFFF
+9060 se lee al reves
+9064 sin la pagina 1
+9067 la secundaria, en los bits 2 y 3
+906b y otra vez a probar
+9072 es RAM
+9078 las cuatro
+907d la primaria siguiente
+907f =ram_encontrada
+9080 las de antes, para volver
+9083 y las repone
+9086 con RAM en las paginas 0 y 1
+9089 la secundaria, como hay que escribirla
+9090 y otra combinacion: la RAM de la pagina 2 en la 1
+9093 dos bits a la derecha: de la pagina 2 a la 1
+909a para copiar a 0x4000 sin quitar la BIOS
+D 909f 90a0 resto_909f Un byte suelto

@@ -1,0 +1,234 @@
+# Las variables del programa compilado del partido: dos bytes cada una, desde 0xE204. Las direcciones y las cuentas son del listado; los
+# nombres los pone este desensamblado por lo que hace el codigo con cada una. Las de 0xE204 a 0xE26B son parametros y contadores que
+# comparten todas las rutinas: su nombre es el del uso principal.
+0xE204 p1               primer parametro, y lo que devuelven muchas rutinas
+0xE206 p2
+0xE208 p3
+0xE20A p4
+0xE20C p5
+0xE20E p6
+0xE210 p7
+0xE212 p8
+0xE214 p9
+0xE216 num              numero de jugador, del 1 al 5
+0xE218 j                puntero o contador
+0xE21A fila
+0xE21C ficha_i          puntero a una ficha, o contador
+0xE21E i                contador, o el puesto elegido en una lista
+0xE220 p_demo
+0xE222 p_equipo_a
+0xE224 p_equipo_b
+0xE226 p_puerta
+0xE228 p_saca
+0xE22A k
+0xE22E meta_y           adonde hay que ir (linea)
+0xE234 p_penalti
+0xE24A fin_num          donde acaba el contador num
+0xE24C fin_j
+0xE250 fin_teclas
+0xE252 fin_i
+0xE25E fin_k
+0xE290 semilla          para los resultados sorteados
+0xE292 minutos          los de cada parte
+0xE294 cual_pantalla    0 portada, 2 recuadro, 4 el partido, 6 resultados, 8 clasificacion, 10 semifinales y final
+0xE296 con_maquina      bit 0, el primer equipo lo lleva el ordenador; bit 1, el segundo
+0xE298 espera_demo      lo que lleva el menu sin que nadie toque nada
+0xE29A demo             1 en la demostracion
+0xE29C dificultad       de 1 a 7
+0xE29E equipo_a         de 0 a 7
+0xE2A0 equipo_b
+0xE2A2 no_repite_mando  1 si los dos jugadores no pueden elegir el mismo control
+0xE2A4 pais             el que se acaba de elegir
+0xE2A6 control_a        0 ordenador, 1 y 2 teclados, 3 y 4 joysticks
+0xE2A8 control_b
+0xE2AA lista            los nombres entre los que se elige, o 0 si son numeros
+0xE2AC ultimo           el tope de la lista
+0xE2AE primero          por donde empieza otra vez
+0xE2B0 teclas_nuevas    donde se guardan las que se piden
+0xE2B2 jugadores        cuantos juegan el campeonato
+0xE2B4 su_nombre        donde se escribe el nombre del que toca
+0xE2B6 jornada
+0xE2B8 partido_jornada
+0xE2BA partido_total
+0xE2BC goles_a
+0xE2BE goles_b
+0xE2C0 su_grupo
+0xE2C2 eliminatoria     1 desde las semifinales
+0xE2C4 finalista_a
+0xE2C6 semi1_a
+0xE2C8 semi1_b
+0xE2CA finalista_b
+0xE2CC semi2_a
+0xE2CE semi2_b
+0xE2D0 es_la_final
+0xE2D2 quien_a          que jugador lleva ese equipo; 0, nadie
+0xE2D4 quien_b
+0xE2D6 camiseta_a       0 lisa, 1 a rayas o lo que diga la mascara
+0xE2D8 color_a
+0xE2DA camiseta_b
+0xE2DC color_b
+0xE2DE dificultad_p     se pone a 1 y se pasa, pero no llega a usarse
+0xE2E0 velocidad_p      con la que empieza el partido: 2
+0xE2E2 resultado        lo que devuelve el partido. No se usa
+0xE2E4 pieza            numero de la pieza que se pinta
+0xE2E6 repite           cuantas veces
+0xE2E8 pieza_y          linea
+0xE2EA hacia_la_derecha 0 la repite hacia la derecha, 128 hacia abajo
+0xE2EC piezas_datos     0x4F8D
+0xE2EE piezas_tabla     0x4F23
+0xE2F0 pieza_x          columna
+0xE2F2 lista_piezas     por donde va la lista de la pantalla
+0xE2F4 se_pinta         0 la borra, otra cosa la pinta
+0xE2F6 pieza_dir
+0xE2F8 cinco_teclas     las que se miran
+0xE2FA t_accion
+0xE2FC t_arriba
+0xE2FE t_abajo
+0xE300 t_izquierda
+0xE302 t_derecha
+0xE304 saque_n
+0xE306 mira_a           hacia donde miran al sacar
+0xE308 en_camino        1 si el cursor no esta sobre un pais libre
+0xE30A cursor_x
+0xE30C cursor_y
+0xE30E pais_marcado
+0xE310 a_y
+0xE312 a_x
+0xE358 maquinas         bit 0, el equipo 1 lo lleva el ordenador; bit 1, el 2. Cambian al descanso
+0xE35A saca             el equipo que saca; 0, balon en juego
+0xE35C nivel            la dificultad
+0xE35E camiseta_1
+0xE360 camiseta_2
+0xE362 amistoso
+0xE364 es_demo
+0xE366 equipo_1         el que ataca hacia arriba
+0xE368 equipo_2         el que ataca hacia abajo
+0xE36A velocidad        1 o 2
+0xE36C minutos_parte
+0xE36E hay_prorroga
+0xE370 saque            que saque toca (0 ninguno). Si saca el equipo 2: 1 centro, 2 y 3 puerta, 4 y 5 corner, 6 a 9 banda, 10 penalti, 11 a 14 falta. Si saca el 1, 14 mas, pero 16 y 17 son los corners y 18 y 19 los de puerta; 255, el tiempo
+0xE372 en_vuelo         2 recien chutado, 1 en el aire
+0xE374 activo_1         el jugador que se maneja, del 1 al 5; 6 es el portero
+0xE376 activo_2
+0xE378 boton
+0xE37A tecla_pausa
+0xE37C tecla_velocidad
+0xE37E mandos_1         sus cinco teclas
+0xE380 mandos_2
+0xE382 goles_2
+0xE384 en_prorroga
+0xE386 antes_y          el ultimo sitio del balon dentro del campo
+0xE388 antes_x
+0xE38A dueno            el equipo que lleva el balon; 0, suelto
+0xE38C falta            el equipo que la ha hecho
+0xE38E portero_1        su columna
+0xE390 portero_2
+0xE392 dibujo_portero
+0xE394 ultimo_equipo    el ultimo que ha tocado el balon
+0xE396 banda            1 o 2 al sacar de banda
+0xE398 gol              1 en la porteria de arriba, 2 en la de abajo
+0xE39A tras_gol
+0xE39C de_corner
+0xE39E de_corner_2
+0xE3A0 penalti
+0xE3A2 camara_y
+0xE3A4 camara_x
+0xE3A6 balon_y
+0xE3A8 balon_x
+0xE3AA goles_1
+0xE3AC parte            0 la primera, 1 la segunda
+0xE3AE avisado_tiempo
+0xE3B0 parada           el equipo cuyo portero acaba de coger el balon
+0xE3B2 cuadro_parada
+0xE3B4 lo_tiene_portero
+0xE3B6 devuelve         siempre 0
+0xE3B8 pausa
+0xE3BA vueltas_saque
+0xE3BC altura           la del balon, de 0 a 14
+0xE3BE dibujo_balon
+0xE3C0 fichas           las del equipo que toca mover
+0xE3C2 fichas_rival
+0xE3C4 mandos
+0xE3C6 equipo           1 o 2
+0xE3C8 ataca            el mando que lleva a la porteria contraria: 8 arriba, 4 abajo
+0xE3CA portero_y        la linea del portero propio: 450 o 30
+0xE3CC gol_y            la porteria contraria
+0xE3CE portero_x
+0xE3D0 portero_rival_x
+0xE3D2 camiseta
+0xE3D4 activo
+0xE3D6 activo_rival
+0xE3D8 pose_portero_1
+0xE3DA pose_portero_2
+0xE3DC dibujo
+0xE3DE cuadros_fuera
+0xE3E0 detras           las fichas que se pintan primero
+0xE3E2 delante
+0xE3E4 cae_y            donde va a caer el balon
+0xE3E6 cae_x
+0xE3E8 dibujo_giro
+0xE3EA mando            1 derecha, 2 izquierda, 4 abajo, 8 arriba
+0xE3EC tabla_giro
+0xE3EE giro_antes
+0xE3F0 espejo
+0xE3F2 vuelo            por donde va la lista de alturas del chut
+0xE3F4 rumbo_balon
+0xE3F6 paso_y
+0xE3F8 paso_x
+0xE3FA vel_y
+0xE3FC vel_x
+0xE3FE y
+0xE400 x
+0xE402 giro
+0xE404 a_los_pies
+0xE406 accion           0 corre, 1 se para, 2 chuta, 3 entra al suelo, 4 salta a rematar de cabeza, 5 en el suelo, 6 y 7 saca, 8 y 9 saca de banda, 10 y 11 lo ha lanzado
+0xE408 cuadro           de la accion
+0xE40A conduce
+0xE40C balon_vx
+0xE40E balon_vy
+0xE410 ficha            la del jugador que toca mover, 16 bytes
+0xE412 ficha_y
+0xE414 ficha_x
+0xE416 ficha_mando
+0xE418 fuerza           de 0 a 15
+0xE41A ficha_vx
+0xE41C ficha_vy
+0xE41E mando_antes
+0xE420 chuta
+0xE422 cercano          el jugador mas cerca del balon
+0xE424 alcance
+0xE426 ultimo_jugador
+0xE428 dueno_antes
+0xE42A lo_toca
+0xE42C sin_uso_E42C     se lee y nadie la escribe: siempre 0
+0xE42E dibujo_salto
+0xE430 parpadeo
+0xE432 ultimo_rival     la linea del rival mas atrasado
+0xE434 d_cercano        su distancia al balon
+0xE436 d_activo         la del que se maneja
+0xE438 vueltas_portero
+0xE43A fuerza_portero
+0xE43C distancia
+0xE43E mira_y
+0xE440 mira_x
+0xE442 desmarcado       un companiero por delante del balon
+0xE444 potencia
+0xE446 ultimo_en_chutar
+0xE448 sin_uso_E448     siempre 0
+0xE44A primero_de_lado
+0xE44C mando_uno
+0xE44E sin_uso_E44E     se lee y nadie la escribe: siempre 0
+0xB81D tecla_n          el numero de la tecla pulsada; 255, ninguna
+0xB81E tecla_letra
+0xB81F colores_texto
+0xB820 posicion         fila y columna
+0xB822 letra_doble
+0xB823 modo_cifras
+0xB824 teclas_partido   pausa y velocidad
+0xB826 teclas_control   cuatro controles de cinco teclas: accion, arriba, abajo, izquierda y derecha
+0xB83A teclas_1         las del equipo 1 en este partido
+0xB83F teclas_2
+0xBE05 reloj_minutos    minutos que quedan
+0xBE06 reloj_segundos
+0xBE07 reloj_cuadros    cincuentavos de segundo
+0xBE08 reloj_marcha     un nop si el reloj anda y un ret si esta parado

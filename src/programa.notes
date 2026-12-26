@@ -1,0 +1,1030 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0xb76f espera_cuadro Un cuadro y un poco mas
+L 0xb77a pinta_pantalla_de_prueba El marco, si no estaba, los aciertos que hacen falta y los que lleva
+L 0xb7a6 pinta_titulo
+L 0xb7b5 pinta_marco Cuatro trozos y los colores de las 23 filas de arriba
+L 0xb7ce pinta_trozos_de_marco B trozos desde IX
+L 0xb828 fin_trozos
+L 0xb88c pausa La interrupcion la llama cuando se pulsa la letra de la pausa: se queda aqui hasta que se vuelve a pulsar
+L 0xb899 espera_que_la_suelte
+L 0xb8a4 espera_que_la_pulse
+L 0xb8af y_que_la_suelte
+L 0xb8ba fin_pausa
+L 0xb98a borra_pieza p1 = linea y columna, p5 lineas, p6 bytes de ancho: llena de ceros
+L 0xb9e4 pinta_puntos p1 = linea y columna (en medios caracteres), p2 = de donde, p5 lineas, p6 bytes de ancho
+L 0xba4a pinta_colores Los atributos, uno por caracter, con el formato del Spectrum
+L 0xbb41 arranque_maquina RAM en la pagina 1, el VDP, la interrupcion y la memoria. Solo la primera vez hace lo ultimo
+L 0xbb8f no_hay_ram Insuficiente RAM! y reinicia
+L 0xbba3 ranura_de_pagina A = la ranura de la pagina B, como la quiere la BIOS
+L 0xbbd0 busca_ram_en Prueba las ranuras en la pagina de 0xB975. Carry si no hay
+L 0xbc29 hay_ram Z si 16 bytes se pueden cambiar. Los deja como estaban
+L 0xbc3c interrupcion Cincuenta veces por segundo: contador, teclado y sonido
+L 0xbc60 anda_el_reloj La interrupcion lo llama siempre; el partido lo para poniendo aqui un ret
+L 0xbc61 cuenta_pasos
+L 0xbc70 borra_y_quita_el_marco
+L 0xbc74 borra_pantalla Blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+L 0xbca2 enciende_pantalla
+L 0xbcaa registro_vdp B en el registro C
+L 0xbcb5 apaga_pantalla
+L 0xbcbc registros_del_vdp Los ocho, del 7 al 0
+L 0xbccb llena_vram BC veces A desde la VRAM HL
+L 0xbce2 nombres_en_orden BC numeros seguidos desde A, en la VRAM HL
+L 0xbcf8 borra_memoria BC + 1 bytes a cero desde HL
+L 0xbd01 lee_teclado Sin que la interrupcion moleste
+L 0xbd07 lee_filas Las nueve filas del teclado y los dos mandos
+L 0xbd26 lee_mando Los seis bits de un mando, con los dos altos a 1
+L 0xbd3b teclado_en_interrupcion Lee el teclado y lleva la cuenta de la repeticion
+L 0xbd5c ninguna_tecla
+L 0xbd70 misma_tecla La repeticion: la primera tarda mas
+L 0xbd8a ya_repite
+L 0xbd9a que_tecla La primera tecla pulsada y su letra. 0xFF si no hay
+L 0xbdc8 mira_tecla Z si la tecla A esta pulsada
+L 0xbde2 tecla_pulsada A y HL = 0 si esta pulsada; 0xFF si no
+L 0xbded azar HL y A al azar: la semilla mas R, por 105
+L 0xbe32 lee_texto p1 letras como mucho, en p2: RETURN acaba y la de borrar vuelve atras
+L 0xbe6a borra_letra
+L 0xbe7d letra_nueva La letra tecleada
+L 0xbe8e no_cabe
+L 0xbe9a cursor Un cuadro que parpadea
+L 0xbead multiplica HL = HL x BC. 0xB8D4 dice si se ha pasado
+L 0xbebf apunta_si_se_pasa
+L 0xbed9 divide HL = HL / BC; el resto, en 0xB8D5
+L 0xbef9 espera A tandas de mil vueltas. Con A = 0, hasta que se pulse una tecla
+L 0xbefc espera_tandas A tandas de mil vueltas
+L 0xbf08 espera_tecla Espera a que no haya ninguna y luego a que se pulse una. A = su letra
+L 0xbf17 tecla_ahora La que este pulsada, tras una espera corta
+L 0xbf22 relleno_de_ceros E = lo que se escribe en los ceros de delante: 0, nada o un espacio
+L 0xbf33 si_negativo_8 Lo mismo con un byte
+L 0xbf3e con_signo_16
+L 0xbf4d escribe_byte El numero A, con dos o tres cifras
+L 0xbf6a decenas_y_unidades
+L 0xbf80 escribe_cifra Cuantas veces cabe -BC en HL
+L 0xbfa7 escribe_letra El caracter 3 sale rojo
+L 0xbfbe escribe_sin_mirar 7 pita, 8 vuelve atras, 9 tabula y 13 baja de linea.
+L 0xc0b0 pita
+L 0xc0b5 chasquido Un tono corto al teclear
+L 0xc0c6 tono_de_pitido
+L 0xc0cb toca_tono E = tono, L = lo que dura
+L 0xc0f1 calla_todo Los tres volumenes a cero
+L 0xc0fd volumen_a_cero
+L 0xc102 prepara_sonido Los tres canales parados y los efectos en la interrupcion
+L 0xc12e lanza_efecto p1 = lo que dura cada paso, p2 = los datos. Alterna los canales A y B
+L 0xc15f efectos_en_marcha En cada interrupcion, los tres canales
+L 0xc1d9 escribe_psg El valor C en el registro A
+L 0xc1fa vuelve_al_titulo ESC: su letra en la tabla de 0xB924 es un 0. Vale en cualquier momento
+L 0xc384 prepara_campo p1 el mapa, p2 las fichas y p3 el ancho: lo escribe dentro de la rutina que monta el campo
+L 0xc39a monta_campo p1 = la linea y p2 = la columna de la esquina que se ve. Diez por diez fichas de 16 x 16 en el bufer, y lo corre lo que falte
+L 0xc4d9 pinta_dibujo p1 = linea, p2 = columna, p3 = el dibujo (lineas, bytes y datos: cada byte de mascara lleva detras el suyo), p4 bit 7: de abajo arriba; bits 0 y 6: camiseta del color del campo. Lo recorta por los cuatro lados y lo escribe todo dentro de sus instrucciones
+L 0xc676 linea_sin_correr
+L 0xc67e linea_anterior
+L 0xc682 a_mezclar
+L 0xc686 linea_corrida La mascara y el dibujo, con un byte mas cada uno
+L 0xc699 linea_anterior_corrida
+L 0xc69d corre_la_linea
+L 0xc6c3 mezcla Lo que hay en el bufer, por la mascara, mas el dibujo
+L 0xc6e4 vuelca_campo 144 x 144 puntos del bufer al VDP: 18 filas de 18 caracteres, desde la fila 1 y la columna 5
+B 0x8800 ===== LAS PRUEBAS: DIBUJOS, BIBLIOTECA Y DIBUJANTE =====
+B 0x8800 El fichero skill2, que no se mueve. Delante, los dibujos; en 0xB98A, la biblioteca de la casa (la misma del partido, con algun nop de
+B 0x8800 mas para el VDP) y el dibujante del campo; detras, el marco, que se muda a 0xDC9A al arrancar.
+C 0xb771 quinientas vueltas
+C 0xb777 han pasado las quinientas
+C 0xb77a marco puesto
+C 0xb77e si marco puesto no es 0
+C 0xb780 a oscuras mientras se pinta
+C 0xb786 numeros dobles
+C 0xb788 letra doble
+C 0xb78b fila 13, columna 25
+C 0xb78e posicion
+C 0xb791 los que hacen falta
+C 0xb798 letra doble
+C 0xb79b y los que lleva
+C 0xb7a0 marco puesto
+C 0xb7a6 trozo del titulo
+C 0xb7b5 trozos del marco
+C 0xb7c1 p1
+C 0xb7c4 23 filas
+C 0xb7c6 32 columnas
+C 0xb7c8 sus atributos
+C 0xb7d1 de donde sale
+C 0xb7d4 el byte alto
+C 0xb7d7 p1
+C 0xb7da donde va
+C 0xb7dd el byte alto
+C 0xb7e0 p2
+C 0xb7e3 sus lineas
+C 0xb7e8 p5
+C 0xb7eb su ancho
+C 0xb7f0 p6
+C 0xb7f3 lo pinta
+C 0xb7fa con colores?
+C 0xb7fd el byte alto
+C 0xb804 de donde sale
+C 0xb807 el byte alto
+C 0xb80a p1
+C 0xb80e su ancho
+C 0xb811 sus lineas
+C 0xb814 lineas entre ocho: filas
+C 0xb81b y los pone
+C 0xb820 diez bytes por trozo
+C 0xb88f solo jugando
+C 0xb893 si no, nada
+C 0xb895 teclas elegidas
+C 0xb89c su columna, el byte alto
+C 0xb8a2 si esta pulsada
+C 0xb8a7 su columna, el byte alto
+C 0xb8ad si no esta pulsada
+C 0xb8b2 su columna, el byte alto
+C 0xb8b8 si esta pulsada
+C 0xb98a p1
+C 0xb993 cuantas lineas
+C 0xb997 p6
+C 0xb99b ...x 8
+C 0xb9a1 la linea dentro del caracter
+C 0xb9a2 ocho lineas menos: la primera del caracter
+C 0xb9a5 la linea dentro del caracter
+C 0xb9a9 linea / 8: la fila
+C 0xb9b0 bit 6: para escribir
+C 0xb9b3 una columna de ocho puntos
+C 0xb9b6 la direccion
+C 0xb9b9 al VDP: el byte bajo de la direccion, o el valor
+C 0xb9bd y el alto, o el numero de registro
+C 0xb9c0 un cero
+C 0xb9c3 a la VRAM
+C 0xb9c5 la linea de abajo
+C 0xb9c9 sigue en el mismo caracter
+C 0xb9cb una fila mas abajo
+C 0xb9cd y vuelve a la primera linea
+C 0xb9d2 al VDP: el byte bajo de la direccion, o el valor
+C 0xb9d6 y el alto, o el numero de registro
+C 0xb9d9 las que quedan
+C 0xb9dd la columna de la derecha
+C 0xb9e4 donde
+C 0xb9e7 la columna, en caracteres
+C 0xb9e9 de donde
+C 0xb9ed las lineas
+C 0xb9f1 los bytes de ancho
+C 0xb9f8 BC = de donde
+C 0xb9f9 E = lo que hay entre una linea y la siguiente
+C 0xb9fd la columna x 8
+C 0xba04 la linea dentro del caracter
+C 0xba08 linea / 8: la fila
+C 0xba11 bit 6 puesto: escribir
+C 0xba12 una columna de ocho puntos
+C 0xba16 la proxima columna empieza un byte mas alla
+C 0xba1a la direccion
+C 0xba1d al VDP: el byte bajo de la direccion, o el valor
+C 0xba21 y el alto, o el numero de registro
+C 0xba25 el dibujo
+C 0xba27 a la VRAM
+C 0xba29 su linea siguiente
+C 0xba2b la linea de abajo
+C 0xba2f sigue en el mismo caracter
+C 0xba31 una fila mas abajo
+C 0xba33 ocho lineas menos
+C 0xba38 al VDP: el byte bajo de la direccion, o el valor
+C 0xba3c y el alto, o el numero de registro
+C 0xba3f las que quedan
+C 0xba43 la columna de la derecha
+C 0xba47 las que quedan
+C 0xba4c la columna
+C 0xba4f x 8
+C 0xba53 sin las tres lineas bajas
+C 0xba57 la linea
+C 0xba5a la fila
+C 0xba5e entre ocho
+C 0xba60 x 256
+C 0xba65 256 bytes por fila de caracteres
+C 0xba6c mas la columna
+C 0xba6f la columna
+C 0xba70 la tabla de colores
+C 0xba73 en la tabla
+C 0xba75 de atributo a color
+C 0xba7b las columnas
+C 0xba7f un caracter
+C 0xba80 el atributo
+C 0xba81 sin brillo
+C 0xba83 al indice del ld de 0xBA86
+C 0xba86 el color del MSX
+C 0xba89 sus ocho lineas
+C 0xba90 a la tabla de colores
+C 0xba95 el atributo siguiente
+C 0xba96 y el caracter de la derecha
+C 0xba97 ocho bytes mas alla
+C 0xba9f las que faltan de la fila
+C 0xbaa1 la fila de debajo
+C 0xbaa3 la fila de caracteres
+C 0xbaaa y las filas
+C 0xbb42 apaga el aviso del VDP
+C 0xbb44 a donde volver
+C 0xbb49 la pagina de 0x4000
+C 0xbb4e su ranura
+C 0xbb53 la pagina donde se busca
+C 0xbb56 RAM en ella
+C 0xbb59 no hay
+C 0xbb5c donde la ha encontrado
+C 0xbb62 el contador de cuadros
+C 0xbb6b los ocho registros
+C 0xbb6e y la pantalla, en blanco sobre negro
+C 0xbb71 la tabla de la interrupcion: 257 bytes iguales
+C 0xbb77 a 0xFD: salta a 0xFDFD
+C 0xbb7c y alli, un jp
+C 0xbb81 a la interrupcion del juego
+C 0xbb87 la tabla esta en 0xFE00
+C 0xbb8b modo 2
+C 0xbb8f el texto
+C 0xbb92 una letra
+C 0xbb93 hasta un 255
+C 0xbb97 con la BIOS
+C 0xbb9d un buen rato
+C 0xbba2 desde el principio
+C 0xbba3 las cuatro ranuras
+C 0xbba7 dos bits por pagina
+C 0xbbab la pagina siguiente
+C 0xbbae la primaria
+C 0xbbb3 tiene subranuras?
+C 0xbbb6 0xFCC1 mas la ranura
+C 0xbbb9 el bit 7 lo dice
+C 0xbbbd 0xFCC5: el registro secundario
+C 0xbbc1 la secundaria
+C 0xbbc3 dos bits por pagina
+C 0xbbc6 de dos en dos bits
+C 0xbbcc a los bits 2 y 3
+C 0xbbce junta las dos
+C 0xbbd0 desde la 0
+C 0xbbda 0xFCC1 mas la ranura
+C 0xbbdb con subranuras?
+C 0xbbdf la pagina
+C 0xbbe3 y la ranura
+C 0xbbe9 la pone
+C 0xbbec hay RAM?
+C 0xbbf3 la siguiente
+C 0xbbf7 cuatro
+C 0xbbfb ninguna
+C 0xbbfd desde la subranura 0
+C 0xbbfe la que se prueba
+C 0xbc05 bit 7: con subranura
+C 0xbc0b con su primaria
+C 0xbc0c E = la ranura entera
+C 0xbc0d la pagina
+C 0xbc12 apunta la que se prueba
+C 0xbc15 la pone
+C 0xbc18 hay RAM?
+C 0xbc1f la siguiente
+C 0xbc23 cuatro
+C 0xbc2c el principio de la pagina
+C 0xbc2f dieciseis bytes
+C 0xbc31 lo que habia
+C 0xbc32 al reves
+C 0xbc33 lo cambia
+C 0xbc34 se ha quedado?
+C 0xbc36 como estaba
+C 0xbc37 y lo devuelve
+C 0xbc38 el byte siguiente
+C 0xbc3b los dieciseis: hay RAM
+C 0xbc3d guarda todos los registros
+C 0xbc3e la causa
+C 0xbc41 no es del VDP: nada
+C 0xbc4b (no hace nada)
+C 0xbc4e el contador
+C 0xbc51 el teclado
+C 0xbc54 el reloj del partido, si esta en marcha
+C 0xbc57 y los repone
+C 0xbc5f que entre la proxima
+C 0xbc60 nop, o ret con el reloj parado
+C 0xbc61 el contador
+C 0xbc65 contador
+C 0xbc68 y la semilla del azar
+C 0xbc6c semilla azar
+C 0xbc71 marco puesto
+C 0xbc74 apaga la pantalla
+C 0xbc77 la tabla de colores
+C 0xbc7a 32 x 24 caracteres
+C 0xbc7d blanco sobre negro
+C 0xbc7f y asi se escribira
+C 0xbc82 la pinta
+C 0xbc85 HL a cero
+C 0xbc86 escribe desde arriba
+C 0xbc89 B = 24: 6.144 bytes
+C 0xbc8b los dibujos, en blanco
+C 0xbc8e los 32 sprites
+C 0xbc91 cuatro bytes por sprite
+C 0xbc95 fuera
+C 0xbc98 la tabla de nombres
+C 0xbc9b tres tercios
+C 0xbc9f 0, 1, 2...
+C 0xbca2 el registro 1
+C 0xbca5 el bit de ver la pantalla
+C 0xbca7 el registro 1
+C 0xbcac el valor
+C 0xbcaf bit 7: es un registro
+C 0xbcb2 y el alto, o el numero de registro
+C 0xbcb5 el registro 1
+C 0xbcb8 sin ver la pantalla
+C 0xbcbc desde el ultimo
+C 0xbcc2 lo escribe
+C 0xbcc5 el registro anterior
+C 0xbcc6 del 7 al 0
+C 0xbccd la direccion
+C 0xbccf parte baja
+C 0xbcd5 y alta
+C 0xbcd8 el byte
+C 0xbcda al VDP
+C 0xbcdc las que quedan
+C 0xbce3 la direccion
+C 0xbce5 parte baja
+C 0xbceb y alta
+C 0xbced el numero
+C 0xbcef al VDP
+C 0xbcf1 y el siguiente
+C 0xbcf2 los que quedan
+C 0xbcf8 el primero, y los demas se copian de el
+C 0xbcfb DE = HL + 1
+C 0xbcfd de uno a otro: todos quedan a cero
+C 0xbd02 las lee
+C 0xbd07 donde se guardan
+C 0xbd0c el registro que elige la fila
+C 0xbd0e sin tocar los otros bits
+C 0xbd11 la fila C
+C 0xbd13 sus ocho teclas
+C 0xbd15 la guarda
+C 0xbd19 nueve
+C 0xbd1d mando del puerto 1
+C 0xbd20 sus botones y su palanca
+C 0xbd23 y el del puerto 2
+C 0xbd26 registro 15 del PSG
+C 0xbd28 elige el 15
+C 0xbd2c el puerto
+C 0xbd2e que mando
+C 0xbd30 registro 14
+C 0xbd32 elige el 14
+C 0xbd34 la palanca y los botones
+C 0xbd36 los bits que sobran
+C 0xbd38 lo guarda
+C 0xbd3b todas las filas
+C 0xbd3e la letra de antes
+C 0xbd43 que hay ahora
+C 0xbd47 la de la pausa, escrita por 0x4123
+C 0xbd4d la letra 0 es ESC: al titulo
+C 0xbd57 sin cambios: la repeticion, desde cero
+C 0xbd60 lo que hay que esperar
+C 0xbd64 lo que lleva
+C 0xbd6b no pasa del tope
+C 0xbd73 ya repetia?
+C 0xbd76 una espera menos
+C 0xbd7d aun no toca
+C 0xbd7e ya repite
+C 0xbd82 y vuelve a contar
+C 0xbd8d una menos
+C 0xbd91 aun no
+C 0xbd92 cada cuanto
+C 0xbd9a las filas
+C 0xbd9d once
+C 0xbd9f alguna pulsada?
+C 0xbda0 ninguna en esta fila
+C 0xbda7 tecla n
+C 0xbdac que bit
+C 0xbdaf el que este a cero
+C 0xbdb2 la fila
+C 0xbdb5 x 8
+C 0xbdb8 mas el bit
+C 0xbdb9 el numero de tecla
+C 0xbdbf su letra
+C 0xbdc2 en la tabla
+C 0xbdc4 la guarda
+C 0xbdc9 la fila: A / 8
+C 0xbdcd entre ocho
+C 0xbdcf las filas leidas
+C 0xbdd4 en las filas leidas
+C 0xbdd5 el bit
+C 0xbdda monta un bit n,(hl)...
+C 0xbddc ...en la instruccion de abajo
+C 0xbddf el bit lo pone 0xBDDC
+C 0xbde2 la mira
+C 0xbde8 si esta pulsada
+C 0xbdee la semilla, que sube con cada interrupcion
+C 0xbdf1 el contador de refresco del Z80
+C 0xbdf5 x 1
+C 0xbdf7 x 4
+C 0xbdf8 x 2
+C 0xbdf9 x 5
+C 0xbdfa x 40
+C 0xbdfc x 32
+C 0xbdfd x 41
+C 0xbdfe para la proxima
+C 0xbe32 cuantas
+C 0xbe36 las que quedan, mas una
+C 0xbe38 sin tecla nueva
+C 0xbe3d lo tecleado
+C 0xbe40 el cursor
+C 0xbe43 hay tecla nueva?
+C 0xbe46 espera
+C 0xbe49 y la da por vista
+C 0xbe4d cual es
+C 0xbe50 una letra
+C 0xbe52 si tecla letra >= 32
+C 0xbe54 la de borrar
+C 0xbe56 si tecla letra es 16
+C 0xbe58 RETURN
+C 0xbe5a si tecla letra no es 13
+C 0xbe5d quita el cursor
+C 0xbe5f con un espacio
+C 0xbe65 las que se han escrito
+C 0xbe6a no hay nada que borrar?
+C 0xbe6f una letra atras
+C 0xbe71 un espacio en su sitio
+C 0xbe76 y el cursor, atras
+C 0xbe7d hasta la Z
+C 0xbe81 cabe?
+C 0xbe84 la guarda
+C 0xbe86 y la escribe
+C 0xbe8f pitar al no caber?
+C 0xbe95 siempre a cero: no pita
+C 0xbe9a el contador de cuadros
+C 0xbe9f apagado, un espacio
+C 0xbea8 y vuelve a su columna
+C 0xbeae DE = el primero
+C 0xbeb0 dieciseis vueltas
+C 0xbeb2 dieciseis bits
+C 0xbeb5 el doble
+C 0xbeb6 el multiplicador, por BC...
+C 0xbeb8 ...y A
+C 0xbeb9 si toca, suma
+C 0xbebf se ha pasado
+C 0xbec4 cuentas
+C 0xbeda el cociente
+C 0xbede dieciseis bits
+C 0xbee0 un bit al resto
+C 0xbee4 al resto
+C 0xbee6 cabe?
+C 0xbeea no: lo deja como estaba
+C 0xbeeb el bit del cociente
+C 0xbef1 el ultimo bit
+C 0xbef3 el resto
+C 0xbef6 DE = el resto, HL = el cociente
+C 0xbefa sin tiempo: espera a una tecla
+C 0xbefd mil vueltas
+C 0xbf02 mil
+C 0xbf08 mientras haya una pulsada
+C 0xbf0b ninguna?
+C 0xbf0f mientras no haya ninguna
+C 0xbf12 ninguna?
+C 0xbf17 mil vueltas
+C 0xbf1c las filas
+C 0xbf22 modo cifras
+C 0xbf28 un 0
+C 0xbf2d nada
+C 0xbf30 un espacio
+C 0xbf33 con signo?
+C 0xbf38 positivo: nada
+C 0xbf3a le cambia el signo
+C 0xbf3e con signo?
+C 0xbf41 negativo?
+C 0xbf45 sin signo
+C 0xbf48 el menos
+C 0xbf50 que hacer con los ceros
+C 0xbf53 y con el signo
+C 0xbf56 desde las centenas
+C 0xbf5e las decenas de millar
+C 0xbf64 los millares
+C 0xbf6a modo cifras
+C 0xbf6d sin decenas?
+C 0xbf71 cuantas decenas
+C 0xbf77 cuantas centenas
+C 0xbf81 resta hasta pasarse
+C 0xbf85 devuelve la ultima
+C 0xbf88 un cero: puede ser de los de delante
+C 0xbf8a desde aqui, ceros de verdad
+C 0xbf8d nada que escribir
+C 0xbfab guarda el color
+C 0xbfaf rojo sobre negro
+C 0xbfb1 colores texto
+C 0xbfb9 y lo repone
+C 0xbfba colores texto
+C 0xbfc2 un pitido
+C 0xbfc7 donde
+C 0xbfca salto de linea
+C 0xbfcf tabulador
+C 0xbfd3 atras
+C 0xbfdb una columna
+C 0xbfdf al final de la fila anterior
+C 0xbfe2 si ya esta en la primera, no sube
+C 0xbfe9 lo que salta
+C 0xbfed cabe?
+C 0xbff5 el espacio
+C 0xbff9 minusculas...
+C 0xbffd hasta la z
+C 0xc001 ...a mayusculas
+C 0xc003 las letras empiezan en el +
+C 0xc005 ocho bytes por letra
+C 0xc00a por ocho
+C 0xc00b la letra, desde 0xC204
+C 0xc010 la columna x 8
+C 0xc016 HL = donde va
+C 0xc017 la direccion en el VDP
+C 0xc01a parte baja
+C 0xc01c posicion
+C 0xc024 y alta
+C 0xc027 letra doble?
+C 0xc02b ocho lineas
+C 0xc02d una
+C 0xc030 al VDP
+C 0xc032 doble: cada linea, dos veces
+C 0xc038 repetida
+C 0xc03b la linea siguiente de la letra
+C 0xc03e sin doblar, ya esta
+C 0xc042 y sigue en el caracter de debajo
+C 0xc046 parte baja
+C 0xc04c la fila de debajo
+C 0xc04f las otras cuatro
+C 0xc054 dos veces
+C 0xc059 a la VRAM
+C 0xc05e el color
+C 0xc062 parte baja
+C 0xc065 en la tabla de colores
+C 0xc069 y alta
+C 0xc06c ocho lineas
+C 0xc06e colores texto
+C 0xc073 al VDP
+C 0xc07c y el del caracter de debajo
+C 0xc080 parte baja
+C 0xc087 la fila de debajo
+C 0xc08c colores texto
+C 0xc091 al VDP
+C 0xc096 la columna siguiente
+C 0xc09b cabe?
+C 0xc09f al principio de la fila de abajo
+C 0xc0a3 25 filas
+C 0xc0a8 lo guarda
+C 0xc0ab repone los registros
+C 0xc0b0 lo toca
+C 0xc0b3 y sale como una letra
+C 0xc0b9 tono y espera
+C 0xc0bc muy corto
+C 0xc0be lo toca
+C 0xc0c6 tono 90
+C 0xc0c9 seis tandas
+C 0xc0cc solo el canal A
+C 0xc0d0 al PSG
+C 0xc0d3 calla los tres
+C 0xc0d6 parte baja del tono
+C 0xc0db y la alta
+C 0xc0e1 el volumen
+C 0xc0e3 volumen 10
+C 0xc0e8 lo que dura
+C 0xc0ec y calla
+C 0xc0f1 canal A
+C 0xc0f6 canal B
+C 0xc0fb canal C
+C 0xc0fd volumen 0
+C 0xc104 el canal que toca
+C 0xc107 los tres, parados
+C 0xc10a el B
+C 0xc10d el C
+C 0xc110 el mezclador
+C 0xc112 solo tonos
+C 0xc115 los efectos...
+C 0xc118 ...al call de 0xBC54
+C 0xc11f al PSG
+C 0xc122 el ruido, lo mas grave
+C 0xc126 al PSG
+C 0xc129 y calla
+C 0xc12e el canal, escrito por 0xC142
+C 0xc132 canal A
+C 0xc138 o canal B
+C 0xc13c el otro, para la proxima
+C 0xc142 de los dos primeros
+C 0xc145 los datos
+C 0xc149 en marcha
+C 0xc14d sin esperar
+C 0xc151 desde aqui
+C 0xc154 por donde va
+C 0xc157 interrupciones por paso
+C 0xc15a en su canal
+C 0xc15f el canal A
+C 0xc163 tres
+C 0xc166 parado
+C 0xc16c todavia dura el paso?
+C 0xc172 una interrupcion menos
+C 0xc177 la duracion
+C 0xc17a la espera
+C 0xc17d por donde va
+C 0xc180 por donde va
+C 0xc183 el paso
+C 0xc184 0xFF: se acabo
+C 0xc188 canal parado
+C 0xc18c volumen 0
+C 0xc191 bit 2: tono; si no, ruido
+C 0xc193 el mezclador, escrito por 0xC1A0
+C 0xc197 abre el tono
+C 0xc19c lo cierra
+C 0xc1a0 para la proxima
+C 0xc1a5 al PSG
+C 0xc1a9 el tono, parte baja
+C 0xc1ab el siguiente
+C 0xc1ae para la proxima
+C 0xc1b1 el registro del tono
+C 0xc1b5 al PSG
+C 0xc1b8 la parte alta
+C 0xc1b9 dos bits
+C 0xc1be el registro siguiente
+C 0xc1c1 el volumen, en los cuatro bits de arriba
+C 0xc1c8 los cuatro bits altos, abajo
+C 0xc1ca su registro
+C 0xc1cd al PSG
+C 0xc1d0 el canal siguiente
+C 0xc1d3 nueve bytes por canal
+C 0xc1d5 los que quedan
+C 0xc1dc y su valor
+C 0xc1fa la pila, la RAM y la interrupcion
+C 0xc1fd los sonidos
+C 0xc384 el mapa
+C 0xc387 a la instruccion de 0xC3DF
+C 0xc38a las fichas
+C 0xc38d a la de 0xC404
+C 0xc390 el ancho
+C 0xc393 para multiplicar
+C 0xc396 y para bajar una fila
+C 0xc39a la linea
+C 0xc39d para los dibujos
+C 0xc3a1 las lineas que sobran de la ficha
+C 0xc3a3 para luego
+C 0xc3a6 linea / 16: la fila de fichas
+C 0xc3a8 entre 32
+C 0xc3b6 en DE
+C 0xc3b7 por el ancho del mapa
+C 0xc3b9 el ancho, escrito por 0xC393
+C 0xc3c0 si toca, suma
+C 0xc3c6 la columna
+C 0xc3c9 de cuatro en cuatro: caracteres
+C 0xc3d1 para los dibujos
+C 0xc3d5 impar: un caracter mas
+C 0xc3d7 cambia la instruccion de 0xC498
+C 0xc3da de dos en dos: fichas
+C 0xc3de mas la fila
+C 0xc3df el mapa, escrito por 0xC387
+C 0xc3e3 la lista de lo que se ve: tres bytes por ficha
+C 0xc3e8 diez filas
+C 0xc3ee diez fichas
+C 0xc3f1 la ficha
+C 0xc3f2 el dibujo, sin el bit 7
+C 0xc3f5 por 32 bytes
+C 0xc404 las fichas, escrito por 0xC38D
+C 0xc408 bit 7: hacia abajo o hacia arriba
+C 0xc40a se empieza por su primera linea
+C 0xc410 este trozo no llega a hacer nada: solo entra con el bit 7 puesto
+C 0xc418 se empieza por la ultima
+C 0xc41c la guarda
+C 0xc422 y hacia donde va
+C 0xc425 las fichas se apuntan por columnas
+C 0xc42a las que faltan de la fila
+C 0xc42e la fila siguiente de la lista
+C 0xc436 la fila siguiente del mapa
+C 0xc437 el ancho, escrito por 0xC396
+C 0xc43c diez filas
+C 0xc440 el bufer del campo
+C 0xc443 la lista
+C 0xc447 diez columnas de fichas
+C 0xc44a diez fichas hacia abajo
+C 0xc44d de donde sale
+C 0xc457 del derecho o del reves
+C 0xc45d 4: el jr de 0xC46B se salta lo que retrocede
+C 0xc461 0: no se lo salta
+C 0xc462 lo escribe en el jr
+C 0xc465 dieciseis lineas
+C 0xc467 dos bytes
+C 0xc46b lo escribe 0xC462
+C 0xc46d cuatro atras: la linea de encima
+C 0xc472 la linea siguiente del bufer: 21 bytes
+C 0xc477 la linea de esa ficha
+C 0xc478 las que quedan
+C 0xc47a la ficha de abajo
+C 0xc47c las que faltan de la columna
+C 0xc47f vuelve arriba, dos bytes a la derecha
+C 0xc485 la columna de fichas siguiente
+C 0xc489 las lineas que sobran, escritas por 0xC3A3
+C 0xc48b lo que hay que saltarse
+C 0xc491 21 bytes por linea
+C 0xc498 y un byte mas si la columna es impar, escrito por 0xC3D7
+C 0xc49c el bufer
+C 0xc4a0 donde empieza lo que se ve
+C 0xc4a3 lo que falta de lado
+C 0xc4a6 0 a 3, de dos puntos
+C 0xc4a8 para los dibujos
+C 0xc4ab nada: ya esta
+C 0xc4ac uno, dos o tres
+C 0xc4b0 cuatro puntos
+C 0xc4b1 desde el final del bufer
+C 0xc4b4 160 lineas
+C 0xc4b7 21 bytes
+C 0xc4b9 medio byte a la izquierda
+C 0xc4c3 o de dos en dos puntos
+C 0xc4c5 desde el final
+C 0xc4ca 21 bytes
+C 0xc4cd un punto
+C 0xc4d5 dos veces
+C 0xc4d9 el dibujo
+C 0xc4dc lineas
+C 0xc4de bytes, contando la mascara
+C 0xc4e0 donde empiezan los datos
+C 0xc4e4 lineas menos una
+C 0xc4e5 para empezar por la ultima
+C 0xc4e9 a los ldir
+C 0xc4ec y a las cuentas
+C 0xc4f0 dos lineas atras
+C 0xc4f2 cambia la instruccion de 0xC67E
+C 0xc4f5 cambia la instruccion de 0xC699
+C 0xc4f8 la mitad: bytes de ancho
+C 0xc4fb cambia la instruccion de 0xC686
+C 0xc4fe el salto de la mascara al dibujo
+C 0xc501 la columna
+C 0xc505 par: los dibujos van de cuatro en cuatro puntos
+C 0xc508 p2
+C 0xc50b lo que se ha corrido el campo, escrito por 0xC4A8
+C 0xc511 cambia la instruccion de 0xC5B9
+C 0xc514 lo que hay que correrlo
+C 0xc517 cambia la instruccion de 0xC69E
+C 0xc51a sin correr
+C 0xc51f corrido: un byte mas de ancho
+C 0xc520 la otra copia
+C 0xc523 uno, dos o tres
+C 0xc525 la mascara de lo que entra por la izquierda
+C 0xc52f el jp de 0xC673
+C 0xc532 y su mascara
+C 0xc536 el ancho, a la cuenta del bufer
+C 0xc539 bytes en total
+C 0xc53a cambia la instruccion de 0xC6A9
+C 0xc53d cambia la instruccion de 0xC6B8
+C 0xc540 bit 7: del reves
+C 0xc545 del derecho
+C 0xc548 la otra rama
+C 0xc54d si el bit 7 de p4 es 0
+C 0xc54f del reves
+C 0xc557 el jp de 0xC67B
+C 0xc55a y el de 0xC696
+C 0xc55e sumar o restar
+C 0xc561 el recuadro que se ve
+C 0xc565 la linea
+C 0xc568 menos la de la camara
+C 0xc56f cae por encima?
+C 0xc573 del todo fuera
+C 0xc576 si p1 - camara linea es 0
+C 0xc578 asoma algo?
+C 0xc57c por debajo?
+C 0xc57f la linea dentro de lo que se ve
+C 0xc580 por encima del recuadro?
+C 0xc585 por debajo?
+C 0xc58d recorta por arriba
+C 0xc58f la primera linea que se ve
+C 0xc592 nada a la vista
+C 0xc596 las que se pierden
+C 0xc599 empieza en el borde
+C 0xc59c L = la primera linea
+C 0xc59d y por abajo
+C 0xc5a1 lo que se sale
+C 0xc5a6 la ultima linea que se ve
+C 0xc5ad lo quita
+C 0xc5b2 la primera linea, a 0xC608
+C 0xc5b6 las que se saltan, a 0xC60A
+C 0xc5b9 la columna, escrita por 0xC511
+C 0xc5bc menos la de la camara
+C 0xc5c0 de cuatro en cuatro: caracteres
+C 0xc5cb cae a la izquierda?
+C 0xc5cf del todo fuera
+C 0xc5d8 a la derecha?
+C 0xc5de por la izquierda del recuadro?
+C 0xc5e3 o por la derecha?
+C 0xc5eb recorta por la izquierda
+C 0xc5ed la primera columna que se ve
+C 0xc5f0 nada a la vista
+C 0xc5f7 empieza en el borde
+C 0xc5fb y por la derecha
+C 0xc5fd la ultima columna que se ve
+C 0xc604 lo quita
+C 0xc608 la primera linea, escrita por 0xC5B2
+C 0xc60a las que se saltan, escritas por 0xC5B6
+C 0xc60d la columna, a 0xC665
+C 0xc611 el ancho, a 0xC6CA
+C 0xc615 las lineas, a 0xC66D
+C 0xc619 y la linea, a 0xC64F
+C 0xc61d el trozo de dibujo
+C 0xc624 su principio, en 0xC6C6
+C 0xc627 los datos, escritos por 0xC4E0
+C 0xc62a bytes por linea
+C 0xc62c las lineas que se saltan
+C 0xc631 add o sbc, lo que haya puesto 0xC55E
+C 0xc636 del reves?
+C 0xc63b si el bit 7 de p4 es 0
+C 0xc63d empieza por la ultima linea
+C 0xc640 lineas menos una, escrito por 0xC4E5
+C 0xc645 por el ancho
+C 0xc64f la linea x 21
+C 0xc654 21 bytes por linea
+C 0xc660 lo que se ve del bufer
+C 0xc665 mas la columna
+C 0xc66d las lineas
+C 0xc670 la linea se prepara aparte
+C 0xc673 el salto lo escribe 0xC52F: con o sin correr
+C 0xc676 el ancho
+C 0xc67b el salto lo escribe 0xC557: del derecho o del reves
+C 0xc67e dos lineas atras
+C 0xc686 media linea: la mascara
+C 0xc68b lo que entra por la izquierda, sin tapar
+C 0xc68f la otra media: el dibujo
+C 0xc693 y su byte de mas
+C 0xc696 el salto lo escribe 0xC55A
+C 0xc699 lo escribe 0xC4F5
+C 0xc69e cuanto, escrito por 0xC517
+C 0xc6a0 uno, dos o tres
+C 0xc6a4 cuatro puntos
+C 0xc6a5 linea preparada
+C 0xc6a9 lo escribe 0xC53A
+C 0xc6ab medio byte a la derecha
+C 0xc6b1 y ya esta?
+C 0xc6b3 dos puntos
+C 0xc6b5 linea preparada
+C 0xc6b8 lo escribe 0xC53D
+C 0xc6bb uno
+C 0xc6c6 la linea preparada, escrita por 0xC624
+C 0xc6ca el ancho que se ve
+C 0xc6cc lo que hay
+C 0xc6cd lo escribe 0xC536
+C 0xc6d0 mas el dibujo
+C 0xc6d3 y al bufer
+C 0xc6da la linea de abajo del bufer
+C 0xc6df las que quedan
+C 0xc6e4 lo que se ve
+C 0xc6e7 cambia la instruccion de 0xC72D
+C 0xc6ea 21 bytes por linea
+C 0xc6ed 18 filas
+C 0xc6ef la fila 1
+C 0xc6f5 x 8
+C 0xc6f8 la direccion
+C 0xc6fd y el alto, o el numero de registro
+C 0xc700 donde va por el bufer
+C 0xc704 18 caracteres
+C 0xc709 sus ocho lineas, seguidas
+C 0xc70a a la VRAM
+C 0xc70e a la VRAM
+C 0xc712 a la VRAM
+C 0xc716 a la VRAM
+C 0xc71a a la VRAM
+C 0xc71e a la VRAM
+C 0xc722 a la VRAM
+C 0xc726 a la VRAM
+C 0xc728 el caracter de la derecha
+C 0xc72d la fila siguiente
+C 0xc730 ocho lineas
+C 0xc734 cambia la instruccion de 0xC72D
+D 0x8800 0x8ef2 dibujos_campo_grande_2 El 40, desde su byte 44, y los que siguen hasta el 50. Lo que falta delante, 0x87D0-0x87FF, no lo trae la cinta
+D 0x8ef2 0x93f2 fichas 40 fichas de 16 x 16 puntos de los dos campos
+D 0x93f2 0x93fe tabla_avisos Donde empieza cada dibujo de los lados
+D 0x93fe 0x95c8 dibujos_avisos 0, el balon (hay que tocarlo ya); 1, el angulo; 2, el reloj de arena; 3 y 4, las flechas a la izquierda y a la derecha: lineas, bytes de ancho y puntos
+D 0x95c8 0x95d5 sonido_toque El toque de balon. Dos bytes por paso: volumen, tono o ruido y tono; acaba en 0xFF
+D 0x95d5 0x95e6 sonido_tecla Redefinir una tecla, y el cono que cae
+D 0x95e6 0x95fc sin_uso_95e6 Otro sonido: no lo pide nadie. Es el de la entrada al suelo del partido
+D 0x95fc 0x95ff sonido_fuerza La fuerza que sube: el tono lo cambia 0x563E
+D 0x95ff 0x9604 sonido_apuntar Girar la flecha, las vidas, los intentos y los puntos
+D 0x9604 0x9613 sonido_parada El balon en las manos del portero
+D 0x9613 0x9634 sonido_tiro El tiro del penalti
+D 0x9634 0x9661 sin_uso_9634 Un sonido sin pedir
+D 0x9661 0x968e sonido_silbato
+D 0x968e 0x969d sonido_golpe El balon golpeado
+D 0x969d 0x9730 sonido_superada El rugido de prueba superada y de gol
+D 0x9730 0x9750 mandos_a_pose Que pose pide cada combinacion de mandos: sin nada, 0; arriba, 3; abajo, 1...
+D 0x9750 0x976c tabla_poses Las catorce poses del control de balon
+D 0x976c 0x9770 resto_976c Dos punteros mas a la ultima pose
+D 0x9770 0x998e poses De cada pose: cuantos trozos, 0, linea y columna; y ocho bytes por trozo: dibujo, 0xC0, linea y columna desde ahi, y dos a cero
+D 0x998e 0x99bb balon_por_lado La columna del balon del penalti, cuadro a cuadro, para los cinco sitios
+D 0x99bb 0x99d5 balon_por_potencia Que lista de lineas toca a cada potencia
+D 0x99d5 0x9a0b balon_en_altura Seis listas de nueve lineas
+D 0x9a0b 0x9a25 balon_en_las_manos Donde se queda el balon segun la pose con que lo para
+D 0x9a25 0x9a3f estiradas Que lista toca a cada potencia
+D 0x9a3f 0x9b2f estirada_floja Potencia de 0 a 7: el portero ni se mueve y el balon no llega. Linea, columna, pose y si puede parar; doce cuadros por cada uno de los cinco lados
+D 0x9b2f 0x9c1f estirada_1 Potencia de 8 a 19: a los extremos llega tarde (un 2)
+D 0x9c1f 0x9c42 resto_9c1f El final de otra lista y relleno
+D 0x9c42 0x9ea2 enlace_desarrollo El enlace con el ordenador en que lo programaban, por los puertos 0 a 3, y las variables de otra copia de la biblioteca. No lo llama nadie
+D 0x9ea2 0x9ee4 tabla_michel Los 33 trozos con los que se monta el jugador del control de balon
+D 0x9ee4 0xade6 dibujos_michel Piernas, cuerpos, brazos, cabezas, el balon y su sombra
+D 0xade6 0xae76 conos Los 18: dibujo, estado (bit 0, pasado; 6, quitado; 7, a la vista), linea y columna
+D 0xae76 0xaf06 sombras_de_conos Sus sombras
+D 0xaf06 0xaf1e marcas_del_suelo Las tres de la salida
+D 0xaf1e 0xaf3e balon_segun_mira De cada direccion, columna y linea del balon en los pies
+D 0xaf3e 0xaf5e balon_al_tocarlo Lo mismo justo al tocarlo
+D 0xaf5e 0xaf7e impulso_del_toque Lo que se mueve en los primeros pasos
+D 0xaf7e 0xaf9e impulso_despues Y luego
+D 0xaf9e 0xafae fichas_del_toque El balon y su sombra en el control
+D 0xafae 0xafb6 poses_por_sitio La pose que hace falta en cada sitio: 1, 5; 2, 2; 3, 12; 4, 1; 5, 13; 6, 3; 7, 7
+D 0xafb6 0xb026 tabla_recorridos De cada sitio (del 1 al 7) a cada otro, el recorrido del balon
+D 0xb026 0xb110 recorridos Parejas de linea y columna. Con el bit 7, el balon ya esta del otro lado; 255, acaba, y 0, 200 y los demas dicen como seguir
+D 0xb110 0xb200 estirada_2 Potencia de 20 a 27
+D 0xb200 0xb2f0 estirada_3 Potencia de 28 a 35
+D 0xb2f0 0xb3e0 estirada_4 Potencia de 36 a 47
+D 0xb3e0 0xb4d0 estirada_5 Potencia de 48
+D 0xb4d0 0xb5da fichas_en_juego Las fichas de lo que se mueve, 14 bytes cada una: dibujo, estado, linea y columna, lo que mide y donde esta en la pantalla. El jugador, el balon, su sombra, donde cae, el companiero, la flecha, la marca, la porteria, el portero, los destinos, las de salida y las cuatro de los penaltis
+D 0xb5da 0xb636 mapa_regates Cuatro filas de 23 fichas que se repiten
+D 0xb636 0xb6ea mapa_campo_grande 18 filas de 10 fichas
+D 0xb6ea 0xb744 cosenos El coseno de 0 a 89 grados, por 256; el 0 del principio quiere decir 256
+D 0xb744 0xb764 alturas_de_vuelo Altura del balon y tamanio, cuadro a cuadro; se recorre al subir y al bajar
+D 0xb764 0xb76f resto_b764 Restos de otras tablas
+D 0xb829 0xb851 trozos_del_marco Los cuatro del marco de las pruebas: columna y linea, de donde sale, lineas y ancho
+D 0xb851 0xb85b trozo_del_titulo El rotulo del titulo, y sus colores
+D 0xb85b 0xb86e resto_b85b Escribir el texto de abajo y entrar en el enlace de desarrollo. No lo llama nadie
+D 0xb86e 0xb88c texto_enganchado "PDS ENGANCHADO EN LA 40002-2": lo que veia el programador al arrancar
+D 0xb8bd 0xb8be se_esta_jugando
+D 0xb8be 0xb8c0 colores_letra Los de siempre y los de ahora
+D 0xb8c0 0xb8c2 sitio_letra Fila y columna
+D 0xb8c2 0xb8cd filas_del_teclado Las nueve filas del teclado y los dos mandos
+D 0xb8cd 0xb8cf tecla_y_letra
+D 0xb8cf 0xb8d2 cuadros Sube con cada interrupcion
+D 0xb8d2 0xb8d4 semilla
+D 0xb8d4 0xb8d7 cuentas Si se paso la multiplicacion y el resto de la division
+D 0xb8d7 0xb913 lo_tecleado El nombre del record
+D 0xb913 0xb91a repeticion La repeticion de las teclas
+D 0xb91a 0xb924 registros_vdp Los registros del VDP: SCREEN 2
+D 0xb924 0xb971 letra_de_tecla
+D 0xb971 0xb977 ranuras Las que se van probando al buscar la RAM
+D 0xb977 0xb98a texto_ram Insuficiente RAM!
+D 0xbaad 0xbaed atributos_a_colores De atributo del Spectrum a colores del MSX
+D 0xbaed 0xbb2d atributos_con_brillo Con el brillo: no se lee, ese bit se quita antes
+D 0xbb2d 0xbb41 sin_llamar_vram Copiar a la VRAM: no lo llama nadie
+D 0xbe04 0xbe32 azar_entre No la llama nadie
+D 0xbec8 0xbed9 multiplica_8 No la llama nadie
+D 0xbf91 0xbfa7 escribe_seguido Escribir el texto pegado al call, y los caracteres 7, 13 y 9. No los llama nadie: aqui los textos los escribe 0x4EB9
+D 0xc1df 0xc1fa canales Tres canales de nueve bytes: en marcha, espera, datos (2), registros de tono y volumen, los dos del mezclador y cuadros por paso
+D 0xc204 0xc384 letra La letra: del espacio a la Z, ocho bytes cada una. La coma es una flecha
+D 0xc73c 0xc740 recuadro_visible Primera y ultima linea y primera y ultima columna
+D 0xc740 0xc760 linea_preparada La linea que se esta mezclando
+D 0xc760 0xc766 camara_puesta
+D 0xc766 0xc8a6 relleno_c766
+D 0xc8a6 0xc9d2 lista_de_fichas Las cien que se ven. En la cinta, restos de un mapa de colores
+D 0xc9d2 0xca3a datos_de_paso Por aqui se pasan los datos las rutinas (p1 a p6)
+D 0xca3a 0xd9d2 marco_y_titulo Lo que 0x400A se lleva a 0xDC9A antes de nada: los cuatro trozos del marco, el rotulo del titulo dentro del cuarto (0xE75E), los colores del marco (0xE90E, un atributo del Spectrum por caracter) y los del rotulo (0xEC0E). Aqui va luego el bufer del campo
+D 0xd9d2 0xd9df traida_vieja De una version anterior: traer 2.000 bytes de la VRAM (0x3800) a 0x8000. Ahora esos bytes esperan debajo de la BIOS
+D 0xd9e6 0xdb47 resto_d9e6 La rutina de leer la VRAM de esa version, restos de los colores del marco y otra copia de las dos
+F 0x8800 16
+F 0x8ef2 16
+F 0x93f2 w6
+F 0x93fe 16
+F 0x95c8 2
+F 0x95d5 2
+F 0x95e6 2
+F 0x95fc 2
+F 0x95ff 2
+F 0x9604 2
+F 0x9613 2
+F 0x9634 2
+F 0x9661 4
+F 0x968e 2
+F 0x969d 16
+F 0x9730 16
+F 0x9750 w7
+F 0x976c w2
+F 0x9770 6,8
+F 0x998e 9
+F 0x99bb w13
+F 0x99d5 9
+F 0x9a0b 2
+F 0x9a25 w13
+F 0x9a3f 16
+F 0x9b2f 16
+F 0x9c1f 16
+F 0x9c42 16
+F 0x9ea2 w8
+F 0x9ee4 16
+F 0xade6 8
+F 0xae76 8
+F 0xaf06 8
+F 0xaf1e w2
+F 0xaf3e w2
+F 0xaf5e w2
+F 0xaf7e w2
+F 0xaf9e 8
+F 0xafb6 w8
+F 0xb026 16
+F 0xb110 16
+F 0xb200 16
+F 0xb2f0 16
+F 0xb3e0 16
+F 0xb4d0 14
+F 0xb5da 23
+F 0xb636 10
+F 0xb6ea 16
+F 0xb744 2
+F 0xb829 w5
+F 0xb851 w5
+F 0xb86e 30
+F 0xb8d2 w1
+F 0xb8d7 16
+F 0xb924 16
+F 0xbaad 16
+F 0xbaed 16
+F 0xbe04 16
+F 0xc1df 9
+F 0xc204 8
+F 0xc740 16
+F 0xc760 w3
+F 0xc766 16
+F 0xc8a6 15
+F 0xc9d2 16
+F 0xca3a 16
+F 0xd9e6 16

@@ -1,0 +1,88 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3262",
+   "info": "META TSX.RIPPER = makeTSX v0.8.2b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d45202020202020520000004d696368656c20467574626f6c204d61737465722028536964652042292831393839292844696e616d696329284553292843617264626f617264295b215d5b52554e274341532d275d5b76302e382e32625d",
+   "info": "META TOSEC.NAME = Michel Futbol Master (Side B)(1989)(Dinamic)(ES)(Cardboard)[!][RUN'CAS-'][v0.8.2b]"
+  },
+  {
+   "id": 50,
+   "head": "6a000900144d696368656c20467574626f6c204d6173746572010744696e616d6963020744696e616d696303043139383904026573050467616d6506000700082b5369646520422e20537570657220536b696c6c732e2043617264626f61726420426f782065646974696f6e",
+   "info": "ARCHIVE 0x00=Michel Futbol Master | 0x01=Dinamic | 0x02=Dinamic | 0x03=1989 | 0x04=es | 0x05=game | 0x06= | 0x07= | 0x08=Side B. Super Skills. Cardboard Box edition"
+  },
+  {
+   "id": 75,
+   "head": "6a04e902937cd205e9022454",
+   "info": "KCS  pause=1130ms pilot=31891x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "2805c802ff1d9005c8022454",
+   "info": "KCS  pause=1320ms pilot=7679x712T bit0=1424T bit1=712T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7f04e902907cd205e9022454",
+   "info": "KCS  pause=1151ms pilot=31888x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "fc02c702fe1d8e05c7022454",
+   "info": "KCS  pause=764ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "8004e902917cd205e9022454",
+   "info": "KCS  pause=1152ms pilot=31889x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "f902c702001e8e05c7022454",
+   "info": "KCS  pause=761ms pilot=7680x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7d04e902957cd205e9022454",
+   "info": "KCS  pause=1149ms pilot=31893x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "f802c702fe1d8e05c7022454",
+   "info": "KCS  pause=760ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7c04e902957cd205e9022454",
+   "info": "KCS  pause=1148ms pilot=31893x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "fa02c702fe1d8e05c7022454",
+   "info": "KCS  pause=762ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "8004e802c77cd005e8022454",
+   "info": "KCS  pause=1152ms pilot=31943x744T bit0=1488T bit1=744T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0000c702fe1d8e05c7022454",
+   "info": "KCS  pause=0ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  }
+ ]
+}

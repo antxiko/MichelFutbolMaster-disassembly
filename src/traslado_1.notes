@@ -1,0 +1,18 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0x8fd1 muda_skil1
+B 0x8fd0 ===== MUDAR SKIL1 DEBAJO DE LA BIOS =====
+B 0x8fd0 skil1 son 2.000 bytes de dibujos que tienen que acabar en 0x8000-0x87CF, donde esta el programa en BASIC. Mientras se carga el
+B 0x8fd0 ultimo fichero esperan en la RAM de 0x0000, debajo de la BIOS; de alli los trae src/traslado_2.asm.
+B 0x8fd0 Aqui esta la falta de la cinta: el programa de esta mudanza ocupa el sitio de los 48 bytes de dibujo que seguian (0x87D0-0x87FF).
+B 0x8fd0 Ni se graban ni se copian. La copia arreglada que circula los trae: su skil1 acaba en 0x901F y mueve 2.047 bytes.
+C 0x8fd1 el BASIC no puede interrumpir sin la BIOS
+C 0x8fd2 RAM en la pagina 0, lo que apunto slots
+C 0x8fd8 la ranura primaria
+C 0x8fdd donde se ha cargado
+C 0x8fe0 debajo de la BIOS
+C 0x8fe3 2.000 bytes: faltan 48
+C 0x8fe8 la BIOS y el BASIC, a su sitio
+C 0x8fed ya puede interrumpir
+C 0x8fee y sigue el cargador
+D 0x8fd0 0x8fd1 resto_8fd0 Un byte entre los dibujos y el programa
+D 0x8fef 0x8ff0 resto_8fef Un byte de mas

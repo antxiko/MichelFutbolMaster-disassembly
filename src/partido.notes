@@ -1,0 +1,6224 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0x6d64 v_principal Tabla de saltos de esta mitad
+L 0x6d67 v_pinta_fuerza
+L 0x6d6a v_vacia_fuerza
+L 0x6d6d v_lee_mandos
+L 0x6d70 v_coloca_saque
+L 0x6d73 v_repinta_campo
+L 0x6d76 principal Aqui se vuelve al abandonar un partido o al acabar el campeonato
+L 0x6d8a menu
+L 0x6de7 diferencias_a_cero 100 es empezar igualado: los goles a favor suman y los que encaja restan
+L 0x6e11 grupos_en_orden El sorteo es fijo: los cuatro primeros paises en el grupo 1 y los demas en el 2
+L 0x6f4d mira_menu Las teclas 0 a 4. Si nadie toca nada en 65.536 vueltas, la demostracion
+L 0x6fa8 nadie_toca
+L 0x6fbd demostracion Italia contra Espania, los dos del ordenador, con dificultad 4
+L 0x6ff0 amistoso Pais y control del primero; del segundo, el pais, y el control solo si hay dos jugadores
+L 0x7038 pide_dificultad Contra el ordenador: del 1 al 7
+L 0x708e a_jugar
+L 0x7094 elige_de_lista Con el espacio pasa al siguiente y con RETURN se queda. Sirve para numeros y para nombres. Sale con el puesto en i
+L 0x70a5 espera_eleccion
+L 0x70e5 siguiente_de_lista De uno en uno; en las listas largas (el tiempo de juego), de dos en dos hasta 10 y luego de diez en diez
+L 0x7116 da_la_vuelta
+L 0x7127 escribe_elegido
+L 0x7147 escribe_su_nombre
+L 0x7166 espera_soltar
+L 0x7175 redefinir Las teclas de cada teclado, o todas, con la pausa y la velocidad
+L 0x7185 quita_banderas Pone la pieza 19, vacia, en los ocho huecos de las banderas del recuadro
+L 0x7246 cual_redefine
+L 0x72bd pide_teclas teclas_nuevas dice donde van; i, cuantas son
+L 0x72e1 pide_una_tecla
+L 0x7309 es_de_las_dos_ultimas
+L 0x731f dice_cual_pide
+L 0x7357 suelta_antes
+L 0x7365 tecla_pedida
+L 0x7390 busca_repetida
+L 0x73ae siguiente_repetida
+L 0x73e6 campeonato
+L 0x7453 pide_jugador
+L 0x7467 borra_nombre
+L 0x74f2 una_sola_bandera
+L 0x7604 pregunta_correcto
+L 0x7637 sigue_preguntando
+L 0x763a jugador_correcto
+L 0x7658 recuadro_con_dos_banderas
+L 0x7665 quita_las_ocho
+L 0x76c3 repone_banderas Los ocho huecos, con las ocho banderas
+L 0x76d0 repone_una
+L 0x7704 pide_control
+L 0x7772 jornada_siguiente
+L 0x7781 partidos_de_la_jornada Los cuatro. Puntos: 2 por ganar y 1 por empatar
+L 0x7821 empate
+L 0x7847 gana_el_segundo
+L 0x7853 apunta_resultado
+L 0x788e ensenia_resultados
+L 0x78ae bandera_del_partido
+L 0x7902 resultado_de_un_partido
+L 0x79f0 ordena_los_grupos
+L 0x7a03 ordena_un_grupo
+L 0x7a10 pasada
+L 0x7a1d compara_dos Primero los puntos y luego la diferencia de goles
+L 0x7a57 puntos_iguales
+L 0x7a88 cambialos
+L 0x7aa6 ya_estan
+L 0x7ae3 clasificacion
+L 0x7af3 bandera_de_clasificacion
+L 0x7b47 escribe_puntos_grupo
+L 0x7c15 es_la_definitiva
+L 0x7c3e rotulos_de_grupo
+L 0x7c79 semifinales El primero de un grupo contra el segundo del otro
+L 0x7d16 tapa_hueco Donde iran los finalistas, un hueco vacio
+L 0x7d70 primera_semifinal
+L 0x7dc3 segunda_semifinal
+L 0x7e58 final El ganador, arriba
+L 0x7f1c rotulos_segunda
+L 0x7f37 rotulos_primera
+L 0x7f98 juega_o_sortea Si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+L 0x8019 ninguno_juega
+L 0x8028 solo_el_sorteo
+L 0x8029 alguien_juega
+L 0x803e y_el_segundo
+L 0x804e dificultad_de_eliminatoria
+L 0x8066 dificultad_de_la_final
+L 0x8072 presenta_partido
+L 0x8118 escribe_controles
+L 0x815a espera_empezar
+L 0x8195 controles_buenos
+L 0x81b8 ofrece_empezar
+L 0x81e6 mira_a La A cambia el control del primero
+L 0x81f9 mira_b Y la B el del segundo
+L 0x820c sigue_esperando
+L 0x820f cambia_control_a
+L 0x822a apunta_control_a
+L 0x8240 cambia_control_b
+L 0x825b apunta_control_b
+L 0x826e suelta_la_tecla
+L 0x827c vuelve_a_ofrecer
+L 0x827f partido_automatico Los dos del ordenador: se puede ver o no
+L 0x82d1 suelta_primero
+L 0x82df ver_o_no
+L 0x82f7 y_la_n
+L 0x8300 nada_aun
+L 0x8303 no_se_ve Se queda con el resultado del sorteo
+L 0x8306 empieza Con los dos controles en ordenador, pregunta si se quiere ver
+L 0x8315 pone_teclas_1 Copia las cinco teclas del control elegido
+L 0x8339 si_es_ordenador_1
+L 0x834a pone_teclas_2
+L 0x836e si_es_ordenador_2
+L 0x837f reparte_camisetas Si los dos la llevan igual, el segundo se pone la otra
+L 0x83dc banderas_y_colores Las piezas del marcador
+L 0x84a6 pantalla_del_partido
+L 0x8554 partido_acabado En una eliminatoria empatada gana el primero: pasa cuando se ha sorteado
+L 0x8574 partido_finalizado
+L 0x8649 espera_y_vuelve
+L 0x864f pinta_fuerza p1 = el equipo, p3 = cuanta. La barra del lado izquierdo
+L 0x8659 barra_llena
+L 0x8686 alto_de_la_barra
+L 0x86b1 vacia_fuerza
+L 0x86c3 barra_en_su_sitio
+L 0x86dd tablas_de_piezas
+L 0x86f2 pinta_pantalla La de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+L 0x871b siguiente_de_la_lista
+L 0x8759 cuantas_veces El bit 7 dice hacia donde se repite
+L 0x8778 ya_esta_repite
+L 0x8798 va_suelta
+L 0x879b otra_de_la_lista
+L 0x87a8 repite_pieza
+L 0x87b5 otra_vez
+L 0x87e4 o_hacia_abajo
+L 0x87fc cuenta_repeticion
+L 0x880e pinta_pieza
+L 0x8813 pinta_o_borra Con se_pinta a 0, la borra
+L 0x8883 la_pinta
+L 0x8887 lee_mandos p1 = donde estan sus cinco teclas. Vuelve con la accion en p1 y las direcciones en p2
+L 0x88ae lee_cinco_teclas
+L 0x8902 mira_arriba
+L 0x8915 mira_abajo
+L 0x8928 mira_izquierda
+L 0x893b mira_derecha
+L 0x894e ya_leidas
+L 0x894f coloca_saque p6 = que saque. Pone a los diez en su sitio (0x4000: 32 bytes por saque) y dice donde va el balon
+L 0x8992 coloca_equipo
+L 0x899f coloca_jugador
+L 0x89d8 en_su_sitio
+L 0x8a6e sin_accion
+L 0x8aad corner_del_otro
+L 0x8abf quien_saca Los 14 primeros saques son del equipo 2; los otros 14, del 1
+L 0x8adc que_clase_de_saque
+L 0x8af5 es_penalti_o_no
+L 0x8b0e es_banda_o_no
+L 0x8b34 pone_al_que_saca El balon, a los pies del que saca
+L 0x8b3c busca_al_que_saca
+L 0x8b64 apunta_al_que_saca
+L 0x8b91 repinta_campo Borra el texto que hubiera en medio, de fuera adentro
+L 0x8bb2 borra_dos_filas
+L 0x8c2f pitido_de_eleccion
+L 0x8c3e elige_pais El espacio pasa de bandera y RETURN la coge. num = el jugador
+L 0x8c8e mueve_y_mira
+L 0x8cac pisca_cursor
+L 0x8cb9 mira_return
+L 0x8d00 parpadea
+L 0x8d11 anda_el_cursor Va solo hasta la bandera marcada, de cuatro en cuatro puntos
+L 0x8d25 a_la_derecha
+L 0x8d39 a_la_izquierda
+L 0x8d4d hacia_arriba
+L 0x8d61 ha_llegado
+L 0x8d6e sobre_cual_esta
+L 0x8dad no_es_esta
+L 0x8dbe esta_cogido Si ya es de otro jugador, pasa a la siguiente
+L 0x8ddd escribe_pais
+L 0x8e0f fin_del_cursor
+L 0x8e10 pais_que_sigue
+L 0x8e28 donde_esta_su_bandera
+L 0x8e4f pinta_cursor Cuatro esquinas: piezas 25 a 28
+L 0x8ec6 partido
+L 0x8f70 empieza_parte Saca siempre el equipo 1, el que ataca hacia arriba: en la segunda parte es el otro
+L 0x8f8d coloca_el_balon
+L 0x8fa5 prepara_saque Tras un gol, una falta o un balon fuera
+L 0x9063 o_del_otro
+L 0x9076 gol_de_oro En la prorroga, el primero que marca gana
+L 0x908b escribe_marcador
+L 0x90b2 pone_los_goles
+L 0x90fe sigue_la_parte
+L 0x9111 espera_un_poco
+L 0x912d cambia_de_campo Los goles, los equipos, las camisetas y los mandos, del uno al otro
+L 0x9194 y_la_otra_parte
+L 0x91a1 fin_de_los_90
+L 0x91b7 hay_empate
+L 0x91cc a_la_prorroga Sin reloj: hasta que alguien marque
+L 0x91de limpia_paradas
+L 0x91f0 acaba_el_partido
+L 0x91f7 cuadro_de_juego El bucle del partido
+L 0x9218 suelta_pausa
+L 0x926c suelta_velocidad
+L 0x9279 esta_en_pausa Con la pausa se puede mirar el campo: los mandos mueven la camara
+L 0x928e si_se_saca
+L 0x92ae balon_suelto
+L 0x92b8 mueve_al_1
+L 0x9319 mueve_al_2
+L 0x9378 quien_lo_lleva Su nombre va abajo a la derecha
+L 0x93b1 escribe_nombre_y_reloj
+L 0x93bd compone El campo, los porteros, los jugadores y el balon, en el bufer; y el bufer, a la pantalla
+L 0x93ca y_los_jugadores
+L 0x9427 la_porteria_de_arriba La red tapa a los jugadores
+L 0x944f la_porteria_de_abajo
+L 0x9477 vuelca
+L 0x949d se_acabo_el_tiempo Mientras hay saque o penalti, no acaba
+L 0x94bf hay_que_sacar Diez cuadros y se prepara
+L 0x94df otro_cuadro
+L 0x94e2 pinta_jugadores Primero el equipo que lleva el balon, para que quede debajo
+L 0x9504 los_dos_equipos
+L 0x9514 uno_a_uno
+L 0x951e pinta_uno
+L 0x9583 por_abajo
+L 0x95bb por_la_izquierda
+L 0x95e9 por_la_derecha
+L 0x9617 pintalo
+L 0x9648 marca_donde_cae Una cruz donde va a caer el balon
+L 0x967b pinta_cruz
+L 0x967e dibujo_por_giro Segun el mando que lleva; 255 es el de antes. El bit 7 lo pone del reves
+L 0x969a giro_bueno
+L 0x96be pinta_de_tabla El numero dibujo de la tabla 0x55E8
+L 0x96d5 pinta_balon
+L 0x96e9 dentro_a_lo_ancho
+L 0x96f7 esta_en_el_aire
+L 0x9704 con_sombra Alto, el balon se separa de su sombra
+L 0x974d el_balon
+L 0x9769 vuela_el_balon Un cuadro del chut: la altura sale de la lista de 0xB8E8
+L 0x9780 sigue_volando
+L 0x979e cuanto_avanza Raso o muy alto, cuatro lineas y dos pasos; a media altura, ocho; por encima de 6, dieciseis
+L 0x97c9 va_alto
+L 0x97de primer_cuadro
+L 0x97f8 si_cae_fuera_frena
+L 0x982a y_a_lo_ancho
+L 0x9856 cae_dentro
+L 0x988c en_corner
+L 0x9899 en_penalti
+L 0x98ac lo_mueve
+L 0x98e0 y_de_lado
+L 0x9909 mira_si_sale
+L 0x990c rebota_en_la_red Con un gol, el balon se queda dentro de la porteria
+L 0x9928 y_en_los_lados
+L 0x993e fin_del_rebote
+L 0x993f lleva_el_balon Va por delante de los pies del que lo tiene
+L 0x9953 a_los_pies_del_jugador
+L 0x9964 limpia_marcas
+L 0x997c que_lado
+L 0x99b0 sitio_segun_giro
+L 0x99cf segun_la_accion
+L 0x9a02 pone_el_balon
+L 0x9a56 mira_fuera
+L 0x9a63 nadie_lo_saca
+L 0x9a70 sigue_en_juego
+L 0x9a90 si_no_hay_saque
+L 0x9a98 linea_de_gol La 22 y la 457
+L 0x9ab1 linea_de_banda Las columnas 11 y 165
+L 0x9ad0 recuerda_donde
+L 0x9add de_banda
+L 0x9af4 de_que_lado
+L 0x9b07 saca_de_banda
+L 0x9b0a por_el_fondo
+L 0x9b20 a_la_altura_de_la_porteria
+L 0x9b41 es_gol Entra si en el cuadro de antes venia por entre los palos
+L 0x9b94 fin_del_gol
+L 0x9b95 da_en_el_poste Vuelve hacia atras
+L 0x9bb3 rebota
+L 0x9c0d suena_el_poste
+L 0x9c1d corner_o_puerta Segun quien lo haya tocado el ultimo
+L 0x9c37 arriba_igual
+L 0x9c51 a_puerta
+L 0x9c54 pita_falta
+L 0x9c64 en_el_centro Cerca de la porteria propia y centrada: penalti
+L 0x9c7e o_en_la_otra
+L 0x9c98 es_falta F A L T A
+L 0x9cbf es_penalti P E N A L T Y
+L 0x9ce1 saque_de_puerta F U E R A
+L 0x9cf5 lado_del_saque
+L 0x9d08 y_es_de_quien
+L 0x9d0b es_corner C O R N E R
+L 0x9d2c corner_para_el_1
+L 0x9d3f fin_del_corner
+L 0x9d40 para_el_1 Si lo ha tocado el 2 el ultimo, saca el 1: el saque, 14 mas alla. En los suyos, los dos corners van antes que los dos de puerta
+L 0x9d53 fin_del_saque
+L 0x9d54 mueve_equipo Los cinco jugadores y el portero
+L 0x9d6a mueve_jugador
+L 0x9d7e mira_abandonar Con 0 y RETURN a la vez
+L 0x9da9 mira_pausa
+L 0x9dbc suelta_la_pausa
+L 0x9dc9 saca_su_ficha
+L 0x9e5f no_saca
+L 0x9e6d es_el_que_saca
+L 0x9e83 saca_con_la_mano
+L 0x9e93 ya_se_sabe
+L 0x9e96 menu_abandonar
+L 0x9ed1 espera_a_o_c
+L 0x9edd mira_c
+L 0x9eea ninguna_de_las_dos
+L 0x9eed prepara_paso Anda 4 lineas y 2 pasos por cuadro con velocidad 1, y el doble con la 2
+L 0x9f28 si_no_juega
+L 0x9f37 segun_lo_que_hace
+L 0x9f44 saca_el_otro Quieto mientras saca el contrario
+L 0x9f5c esperan_al_saque
+L 0x9f76 corre
+L 0x9f97 se_ha_parado
+L 0x9fa6 quieto
+L 0x9fcb vuelve_a_su_sitio Tras un gol o con el balon en manos de un portero, todos hacia su campo
+L 0x9fdf a_medio_camino
+L 0xa031 decide_jugador Que mando lleva, segun quien ha tocado el balon el ultimo
+L 0xa03e de_que_equipo
+L 0xa04f ataca_su_equipo
+L 0xa052 una_de_ocho El ordenador aprieta el boton una de cada ocho veces
+L 0xa07a prueba_a_chutar
+L 0xa08e suelta_el_boton
+L 0xa09f mando_a_velocidades
+L 0xa0af se_para El dibujo de pararse dura tres cuadros
+L 0xa0bc aun_se_mueve
+L 0xa0cd o_el_mas_cercano
+L 0xa0db sigue_andando
+L 0xa115 dibujo_parado
+L 0xa136 lo_puede_parar Si el balon va suelto y le pasa cerca, lo controla
+L 0xa160 alcance_normal
+L 0xa16c lo_intenta
+L 0xa183 no_llega
+L 0xa186 chuta_o_controla Cuatro cuadros
+L 0xa193 dibujo_de_chut
+L 0xa1ad sigue_en_ello
+L 0xa1b0 entra_al_suelo
+L 0xa1bd la_entrada Avanza el doble y, si toca el balon, se lo queda
+L 0xa1cb hasta_donde_llega Un jugador, 10 menos la dificultad; el ordenador, la mitad de 7 mas la dificultad
+L 0xa1fc con_el_balon_parado
+L 0xa219 ha_tocado
+L 0xa25a resbala
+L 0xa2a7 dibujo_de_entrada
+L 0xa2c1 sigue_en_el_suelo
+L 0xa2c4 mira_la_falta Por detras o de frente, falta; de lado, no
+L 0xa2f8 de_frente
+L 0xa30f la_pita Con el ordenador, cuanta mas dificultad menos faltas hace: se queda sin el balon y ya esta
+L 0xa338 cae_el_rival
+L 0xa352 de_cabeza
+L 0xa35f salta
+L 0xa38c dibujo_del_salto En la mitad izquierda del campo, el salto hacia un lado; en la derecha, el mismo en un espejo
+L 0xa3ad cuadro_del_salto
+L 0xa3e8 hacia_donde_salta
+L 0xa407 fin_del_salto
+L 0xa40a en_el_suelo Diez cuadros para levantarse
+L 0xa417 dibujo_del_caido
+L 0xa44f sigue_caido
+L 0xa452 saca_corner_o_falta
+L 0xa45f apunta_con_el_mando
+L 0xa475 apunta_el_2
+L 0xa488 hacia_dentro
+L 0xa49b o_al_reves
+L 0xa4ae dibujo_del_que_saca
+L 0xa4bc saca_en_largo
+L 0xa4c9 solo_a_los_lados
+L 0xa4e8 saca_de_banda_ya
+L 0xa4f5 con_las_manos
+L 0xa514 la_ha_lanzado
+L 0xa554 y_se_queda
+L 0xa557 espera_al_que_saca El ordenador, 20 cuadros; un jugador, hasta que quiera, pero a los 60 sale solo
+L 0xa570 lee_al_que_saca
+L 0xa57f se_acabo_la_espera
+L 0xa593 todavia_no
+L 0xa594 elige_dibujo
+L 0xa5ce si_no_se_mueve
+L 0xa5db guarda_ficha
+L 0xa617 suelta_y_chuta
+L 0xa64b no_se_sale
+L 0xa65e ni_de_lado
+L 0xa66d a_su_ficha
+L 0xa6b9 el_que_se_maneja
+L 0xa6c7 lleva_el_balon_o_no
+L 0xa6d8 conduce_el_balon
+L 0xa6f0 siguiente_jugador
+L 0xa705 y_el_portero
+L 0xa744 suelta_al_portero
+L 0xa75b marca_al_portero
+L 0xa76e fin_del_equipo
+L 0xa76f marca_que_parpadea
+L 0xa780 pinta_marca Los dos triangulos del que se maneja
+L 0xa7bc piensa_atacando
+L 0xa807 va_por_el_balon
+L 0xa82b los_demas
+L 0xa839 remata Balon alto, boton apretado y a menos de 20 de lado y 40 de largo: accion 4
+L 0xa8a4 se_coloca Cada uno tiene su sitio segun donde este el balon
+L 0xa8ac el_2
+L 0xa8f3 el_3
+L 0xa914 el_4 Arriba, a la altura del ultimo rival
+L 0xa93b el_1_y_el_5
+L 0xa965 lo_lleva_un_jugador
+L 0xa996 quien_manda
+L 0xa9a5 manda_el_ordenador
+L 0xa9a8 piensa_defendiendo
+L 0xa9c2 presiona
+L 0xa9dc ayuda
+L 0xaa0f el_1_se_coloca
+L 0xaa1c y_el_5
+L 0xaa29 marca_a_su_par El 2 marca al 4, el 3 al 3 y el 4 al 2
+L 0xaa8b mueve_portero
+L 0xaa93 portero_en_juego
+L 0xaa9d si_la_tiene
+L 0xaaab no_en_un_saque
+L 0xaab3 sigue_el_balon De lado: 3 pasos por cuadro el de un jugador; el del ordenador, los de la dificultad, de 1 a 4
+L 0xaad2 segun_la_dificultad
+L 0xab11 en_el_penalti
+L 0xab20 a_la_derecha_portero
+L 0xab54 a_la_izquierda_portero
+L 0xab85 la_para Si el balon le pasa a 5 de lado y 8 de largo
+L 0xabef fin_del_portero
+L 0xabf0 se_tira En el penalti va a un lado u otro: el del ordenador, segun los segundos del reloj
+L 0xac21 hacia_un_lado
+L 0xac30 o_al_otro
+L 0xac3f fin_se_tira
+L 0xac40 la_ha_parado Once cuadros en el suelo
+L 0xac68 se_levanta
+L 0xac8e sigue_levantandose
+L 0xac8f saca_el_portero A los 60 cuadros, sin preguntar
+L 0xacaf carga_fuerza
+L 0xacdc y_la_suelta
+L 0xad08 fin_saca_portero
+L 0xad09 prueba_el_balon Mira si llega al balon y que hace con el
+L 0xad16 si_va_suelto
+L 0xad39 si_va_bajo
+L 0xad99 presiona_y_roba El ordenador roba mas cuanto mayor es la dificultad
+L 0xade9 nada_que_hacer
+L 0xadea llega_al_balon Con el boton apretado, chuta sin pararlo; si no, lo controla
+L 0xae12 lo_controla
+L 0xae2f fin_del_control
+L 0xae30 al_primer_toque
+L 0xae3f con_que_fuerza 14; de cabeza, 6
+L 0xae73 fin_primer_toque
+L 0xae74 alcance_segun_quien El del equipo que lo acaba de chutar llega menos
+L 0xae95 saltando_llega_mas
+L 0xaeaa mira_si_llega
+L 0xaf0a fin_mira
+L 0xaf0b ultimo_defensa La linea del rival mas adelantado, para no pasarse
+L 0xaf27 recorre_rivales
+L 0xaf31 uno_de_ellos
+L 0xaf58 cual_es_del_1
+L 0xaf75 siguiente_rival
+L 0xaf8b busca_el_cercano El jugador mas cerca del balon, o de donde va a caer
+L 0xafab desde_cero
+L 0xafcb mide_uno Distancia: lo que hay de largo mas lo que hay de lado
+L 0xb012 si_es_mas_corta
+L 0xb027 el_activo_no_cuenta
+L 0xb041 ni_el_que_lo_lleva
+L 0xb05a va_por_delante
+L 0xb083 o_por_delante_el_2
+L 0xb0a6 lo_apunta_desmarcado
+L 0xb0ac el_mejor_de_momento
+L 0xb0bd mide_el_siguiente
+L 0xb0eb fin_busca
+L 0xb0ec chuta Suelta el boton: con el balon, chuta o pasa; sin el, entra al suelo
+L 0xb0f4 cambia_de_jugador Si hay otro mas cerca, pasa a manejarse ese
+L 0xb12e entra_o_chuta
+L 0xb168 lo_golpea
+L 0xb183 que_golpe_suena
+L 0xb1a0 golpe_normal
+L 0xb1ae cuatro_potencias La fuerza partida por cuatro: raso, medio, alto y muy alto (0xB8A7)
+L 0xb1f6 ya_ha_chutado
+L 0xb205 mas_despacio_en_penalti
+L 0xb217 calcula_donde_cae
+L 0xb250 lee_sus_teclas
+L 0xb266 ve_hacia El mando que acerca a meta_y, p8. Primero por donde queda mas lejos
+L 0xb2b5 cerca_ya
+L 0xb2e5 si_lo_lleva_alguien
+L 0xb312 primero_de_largo
+L 0xb329 o_de_lado
+L 0xb354 lo_mismo_al_reves
+L 0xb375 pone_el_mando
+L 0xb3ae y_abajo
+L 0xb3ce a_su_izquierda
+L 0xb3eb y_a_su_derecha
+L 0xb406 fin_ve_hacia
+L 0xb407 velocidad_del_mando
+L 0xb42a baja
+L 0xb43f izquierda_o
+L 0xb453 derecha_y
+L 0xb468 fin_velocidad
+L 0xb469 mueve_camara Sigue al balon, un cuarto de lo que le falta por cuadro. En la pausa la mueven los mandos de los dos
+L 0xb473 la_sigue_o_no
+L 0xb4a3 en_pausa
+L 0xb4bb sigue_al_balon
+L 0xb4f9 tope_de_lado
+L 0xb513 tope_derecho
+L 0xb526 y_de_largo
+L 0xb544 tope_de_abajo
+L 0xb557 compone_el_campo
+L 0xb563 monta_el_fondo
+L 0xb567 manda_la_maquina Con el balon: adonde va, y cuando tira o pasa
+L 0xb581 con_el_balon
+L 0xb58b espera_un_cuadro
+L 0xb596 va_a_la_banda Primero corre por su lado; desde los 242 de la porteria, hacia el centro
+L 0xb5b1 lo_que_falta
+L 0xb5e0 ya_cerca
+L 0xb609 esta_para_tirar Entre 38 y 72 de la porteria y centrado
+L 0xb632 muy_cerca
+L 0xb65f pasa_a_veces La dificultad de cada 32
+L 0xb676 sigue_corriendo
+L 0xb679 tira_a_puerta
+L 0xb6a7 elige_lado El que deja libre el portero
+L 0xb6c1 a_veces_se_equivoca Contra un jugador: cuanta menos dificultad, mas tiros al lado malo
+L 0xb6fa y_chuta
+L 0xb70e pasa_el_balon A uno que este por delante, o al mas cercano
+L 0xb71b hacia_el
+L 0xb769 si_es_el_portero
+L 0xb776 fin_del_pase
+L 0xb798 v_borra_pieza
+L 0xb79b v_pinta_puntos
+L 0xb79e v_arranque_maquina
+L 0xb7a4 v_borra_pantalla
+L 0xb7a7 v_enciende_pantalla
+L 0xb7aa v_apaga_pantalla
+L 0xb7ad v_borra_memoria
+L 0xb7b3 v_tecla_pulsada
+L 0xb7b6 v_azar
+L 0xb7bc v_guarda_palabra
+L 0xb7c2 v_lee_texto
+L 0xb7c5 v_multiplica
+L 0xb7c8 v_multiplica_8
+L 0xb7cb v_divide
+L 0xb7ce v_divide_8
+L 0xb7d1 v_espera
+L 0xb7d7 v_escribe_byte
+L 0xb7dd v_escribe_texto
+L 0xb7e3 v_baja_linea
+L 0xb7e9 v_prepara_sonido
+L 0xb7ef v_efecto
+L 0xb7f2 v_prepara_campo
+L 0xb7f5 v_monta_campo
+L 0xb7f8 v_pinta_dibujo
+L 0xb7fb v_vuelca_campo
+L 0xb7fe v_pinta_reloj
+L 0xb801 v_escribe_nombre
+L 0xb804 v_escribe_aviso
+L 0xb807 v_escribe_de_lista
+L 0xb80a v_mitad_8
+L 0xb80d v_mitad
+L 0xb813 v_sin_signo
+L 0xb816 v_nada_1 Dos entradas que no hacen nada
+L 0xb819 v_nada_2
+L 0xb81c nada
+L 0xbe08 anda_el_reloj La interrupcion lo llama siempre; el partido lo para poniendo aqui un ret
+L 0xbe0e pinta_reloj Los minutos y los segundos que quedan, en la fila 2, columna 25
+L 0xbe55 escribe_nombre num = el jugador y p_equipo_a = el pais: el nombre del que lleva el balon, en la fila 20 y la columna 8
+L 0xbe95 escribe_letras B letras desde HL
+L 0xbe9d escribe_espacios
+L 0xbea5 escribe_aviso p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD. Y su pitido
+L 0xbecd escribe_de_lista p1 = cual, p2 = la lista, p3 = letras de cada uno
+L 0xbee4 mitad HL / 2, con signo, en p1
+L 0xbef6 mitad_8 A / 2, con signo, en p1
+L 0xbefc sin_signo HL sin signo, en p1
+L 0xbf0b sube_lo_del_final Los 1.000 bytes de 0x8000-0x83E7: no se podian cargar alli porque estaba el BASIC
+L 0xbfe3 borra_pieza p1 = linea y columna, p5 lineas, p6 bytes de ancho: llena de ceros
+L 0xc033 pinta_puntos p1 = linea y columna (en medios caracteres), p2 = de donde, p5 lineas, p6 bytes de ancho
+L 0xc0ab pinta_colores Los atributos, uno por caracter, con el formato del Spectrum
+L 0xc1c6 arranque_maquina RAM en la pagina 1, el VDP, la interrupcion y la memoria. Solo la primera vez hace lo ultimo
+L 0xc219 arranca_una_vez
+L 0xc22f no_hay_ram Insuficiente RAM! y reinicia
+L 0xc243 ranura_de_pagina A = la ranura de la pagina B, como la quiere la BIOS
+L 0xc270 busca_ram_en Prueba las ranuras en la pagina de 0xBFCE. Carry si no hay
+L 0xc2c9 hay_ram Z si 16 bytes se pueden cambiar. Los deja como estaban
+L 0xc2dc interrupcion Cincuenta veces por segundo: contador, teclado y sonido
+L 0xc303 nada_mas Vuelve
+L 0xc304 cuenta_pasos
+L 0xc313 borra_pantalla Blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+L 0xc341 enciende_pantalla
+L 0xc349 registro_vdp B en el registro C
+L 0xc352 apaga_pantalla
+L 0xc359 registros_del_vdp Los ocho, del 7 al 0
+L 0xc368 llena_vram BC veces A desde la VRAM HL
+L 0xc37c nombres_en_orden BC numeros seguidos desde A, en la VRAM HL
+L 0xc38f borra_memoria BC + 1 bytes a cero desde HL
+L 0xc3b7 lee_teclado Sin que la interrupcion moleste
+L 0xc3bd lee_filas Las nueve filas del teclado y los dos mandos
+L 0xc3dc lee_mando Los seis bits de un mando, con los dos altos a 1
+L 0xc3f1 teclado_en_interrupcion Lee el teclado y lleva la cuenta de la repeticion
+L 0xc40a ninguna_tecla
+L 0xc41e misma_tecla La repeticion: la primera tarda mas
+L 0xc438 ya_repite
+L 0xc448 que_tecla La primera tecla pulsada y su letra. 0xFF si no hay
+L 0xc476 mira_tecla Z si la tecla A esta pulsada
+L 0xc490 tecla_pulsada A y HL = 0 si esta pulsada; 0xFF si no
+L 0xc49b azar HL y A al azar: la semilla mas R, por 105
+L 0xc4e0 guarda_palabra HL en la direccion DE, y DE + 2
+L 0xc54c lee_texto p1 letras como mucho, en p2: RETURN acaba y la de borrar vuelve atras
+L 0xc586 borra_letra
+L 0xc59a letra_nueva La letra tecleada
+L 0xc5ab no_cabe
+L 0xc5b7 cursor Un cuadro que parpadea
+L 0xc5ca multiplica HL = HL x BC. 0xBF27 dice si se ha pasado
+L 0xc5dc apunta_si_se_pasa
+L 0xc5e5 multiplica_8 A = A x C
+L 0xc5f6 divide HL = HL / BC; el resto, en 0xBF28
+L 0xc616 divide_8 A = A / C; el resto, en 0xBF28
+L 0xc62b espera A tandas de mil vueltas. Con A = 0, hasta que se pulse una tecla
+L 0xc62e espera_tandas A tandas de mil vueltas
+L 0xc63a espera_tecla Espera a que no haya ninguna y luego a que se pulse una. A = su letra
+L 0xc649 tecla_ahora La que este pulsada, tras una espera corta
+L 0xc654 relleno_de_ceros E = lo que se escribe en los ceros de delante: 0, nada o un espacio
+L 0xc670 si_negativo_8 Lo mismo con un byte
+L 0xc67f escribe_byte El numero A, con dos o tres cifras
+L 0xc69c decenas_y_unidades
+L 0xc6b2 escribe_cifra Cuantas veces cabe -BC en HL
+L 0xc6c3 escribe_texto El texto que va detras del call, hasta un cero
+L 0xc6d3 baja_linea
+L 0xc6d9 escribe_sin_mirar 7 pita, 8 vuelve atras, 9 tabula y 13 baja de linea.
+L 0xc7af pita
+L 0xc7b4 chasquido Un tono corto al teclear
+L 0xc7c5 tono_de_pitido
+L 0xc7ca toca_tono E = tono, L = lo que dura
+L 0xc7f0 calla_todo Los tres volumenes a cero
+L 0xc7fc volumen_a_cero
+L 0xc801 prepara_sonido Los tres canales parados y los efectos en la interrupcion
+L 0xc82d lanza_efecto p1 = lo que dura cada paso, p2 = los datos. Alterna los canales A y B
+L 0xc85e efectos_en_marcha En cada interrupcion, los tres canales
+L 0xc8d8 escribe_psg El valor C en el registro A
+L 0xcb1e prepara_campo p1 el mapa, p2 las fichas y p3 el ancho: lo escribe dentro de la rutina que monta el campo
+L 0xcb34 monta_campo p1 = la linea y p2 = la columna de la esquina que se ve. Diez por diez fichas de 16 x 16 en el bufer, y lo corre lo que falte
+L 0xcc87 pinta_dibujo p1 = linea, p2 = columna, p3 = el dibujo (lineas, bytes y datos: cada byte de mascara lleva detras el suyo), p4 bit 7: de abajo arriba; bits 0 y 6: camiseta del color del campo. Lo recorta por los cuatro lados y lo escribe todo dentro de sus instrucciones
+L 0xce31 linea_sin_correr
+L 0xce39 linea_anterior
+L 0xce3d a_mezclar
+L 0xce41 linea_corrida La mascara y el dibujo, con un byte mas cada uno
+L 0xce54 linea_anterior_corrida
+L 0xce58 corre_la_linea
+L 0xce7e mezcla Lo que hay en el bufer, por la mascara, mas el dibujo
+L 0xcea7 vuelca_campo 144 x 144 puntos del bufer al VDP: 18 filas de 18 caracteres, desde la fila 1 y la columna 5
+B 0x6d64 ===== MICHEL FUTBOL MASTER: LOS MENUS Y EL CAMPEONATO =====
+B 0x6d64 Esta parte (0x6D64-0x8E99) y la del partido (0x8EC6-0xB776) no estan escritas a mano: las saco un compilador. Cada orden del
+B 0x6d64 programa original sale siempre con la misma ristra de instrucciones; tools/compilado.py las relee y de ahi salen casi todos los
+B 0x6d64 comentarios, que dicen la orden entera en su primera instruccion. Las variables son de dos bytes y van desde 0xE204 (src/variables_a.txt).
+B 0x8ec6 ===== EL PARTIDO =====
+B 0x8ec6 Seis contra seis: cinco jugadores por equipo, mas el portero, que se mueve solo por su linea. El campo mide 480 lineas por 190 pasos
+B 0x8ec6 de dos puntos y se ve a trozos. El equipo 1 ataca hacia arriba (la porteria de la linea 30) y el 2 hacia abajo (la de la 450).
+B 0x8ec6 A cada jugador le toca una ficha de 16 bytes en 0xE164 (el 1) o 0xE1B4 (el 2): linea, columna, dibujo, camiseta, mando, giro,
+B 0x8ec6 cuadro, fuerza, accion y velocidad.
+B 0xb798 ===== LA BIBLIOTECA Y LO ESCRITO A MANO =====
+B 0xb798 Pantalla, teclado, numeros, textos, sonido y el dibujante del campo. El programa compilado entra siempre por esta tabla de saltos.
+B 0x4000 ===== LOS DATOS: SAQUES, CAMPO, SONIDOS, PANTALLAS Y DIBUJOS =====
+B 0x4000 Estos 16 KB (0x4000-0x7FFF) se cargan en 0x83E8 y se mudan aqui antes de cargar el resto (src/arranque.asm).
+C 0x6d76 rAM en la pagina 1, el VDP, la interrupcion y la memoria
+C 0x6d79 los tres canales parados y los efectos en la interrupcion
+C 0x6d7c [0xB823] = 0
+C 0x6d83 [0xB822] = 0
+C 0x6d8a blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x6d8d todas las variables de aqui, a cero
+C 0x6d96 semilla = 23
+C 0x6d98 semilla
+C 0x6d9b minutos = 1
+C 0x6d9d minutos
+C 0x6da0 cual_pantalla = 0
+C 0x6da2 cual pantalla
+C 0x6da5 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x6da8 p5 = [titulo].b
+C 0x6dae p5
+C 0x6db1 p6 = [0x6C30 + 1].b
+C 0x6dbb p6
+C 0x6dbe p2 = 0x6C30 + 2
+C 0x6dc5 el dibujo del titulo: dos bytes de medidas y los puntos
+C 0x6dc8 fila 14 y columna 32
+C 0x6dcb p1
+C 0x6dce p1 = linea y columna (en medios caracteres), p2 = de donde, p5 lineas, p6 bytes de ancho
+C 0x6dd1 borra_memoria(hl=0xB963, bc=32)
+C 0x6dda i = 0
+C 0x6ddd i
+C 0x6de0 fin_i = 7 + 1
+C 0x6de4 fin i
+C 0x6de7 [0xB983 + i] = 100
+C 0x6dea i
+C 0x6df3 i = i + 1
+C 0x6df7 i
+C 0x6dfa si i >= fin_i...
+C 0x6e01 si no, a diferencias_a_cero
+C 0x6e04 i = 0
+C 0x6e07 i
+C 0x6e0a fin_i = 7 + 1
+C 0x6e0e fin i
+C 0x6e11 [0xB98B + i] = i
+C 0x6e14 i
+C 0x6e1a i
+C 0x6e1e i = i + 1
+C 0x6e22 i
+C 0x6e25 si i >= fin_i...
+C 0x6e2c si no, a grupos_en_orden
+C 0x6e2f el reloj, a cero
+C 0x6e39 y parado
+C 0x6e44 [0xB822] = 0
+C 0x6e4b [0xB823] = 0
+C 0x6e52 posicion = columna 9, fila 9
+C 0x6e58 posicion
+C 0x6e5c escribe "0 campeonato"
+C 0x6e6c posicion = columna 9, fila 11
+C 0x6e72 posicion
+C 0x6e76 escribe "1 amistoso 1 jug"
+C 0x6e8a posicion = columna 9, fila 13
+C 0x6e90 posicion
+C 0x6e94 escribe "2 amistoso 2 jug"
+C 0x6ea8 posicion = columna 9, fila 15
+C 0x6eae posicion
+C 0x6eb2 escribe "3 Redefinir"
+C 0x6ec1 posicion = columna 9, fila 17
+C 0x6ec7 posicion
+C 0x6ecb escribe "4 demo"
+C 0x6ed5 posicion = columna 2, fila 21
+C 0x6edb posicion
+C 0x6edf escribe "programa: Pedro Sudon"
+C 0x6ef8 posicion = columna 1, fila 22
+C 0x6efe posicion
+C 0x6f02 escribe "Graficos:  J.Cubedo y"
+C 0x6f1b posicion = columna 14, fila 23
+C 0x6f21 posicion
+C 0x6f25 escribe "Snatcho"
+C 0x6f33 la @ es el dibujo del simbolo de copyright
+C 0x6f39 posicion
+C 0x6f3d escribe "@ 1989"
+C 0x6f4a los ocho huecos, con las ocho banderas
+C 0x6f4d campeonato
+C 0x6f53 si no, a 0x6F5C
+C 0x6f5c amistoso de un jugador
+C 0x6f62 si no, a 0x6F70
+C 0x6f65 con_maquina = 2
+C 0x6f67 con maquina
+C 0x6f70 amistoso de dos
+C 0x6f76 si no, a 0x6F84
+C 0x6f79 con_maquina = 0
+C 0x6f7b con maquina
+C 0x6f84 redefinir
+C 0x6f8a si no, a 0x6F96
+C 0x6f90 las teclas de cada teclado, o todas, con la pausa y la velocidad
+C 0x6f96 demostracion
+C 0x6f9c si no, a nadie_toca
+C 0x6fa2 italia contra Espania, los dos del ordenador, con dificultad 4
+C 0x6fa8 espera_demo = espera_demo + 1
+C 0x6faf espera demo
+C 0x6fb2 si espera_demo <> 0...
+C 0x6fb7 si no, a demostracion
+C 0x6fbd un pitido
+C 0x6fc0 demo = 1
+C 0x6fc2 demo
+C 0x6fc5 dificultad = 4
+C 0x6fc7 dificultad
+C 0x6fca con_maquina = 3
+C 0x6fcc con maquina
+C 0x6fcf Italia
+C 0x6fd2 equipo a
+C 0x6fd5 Espania
+C 0x6fd8 equipo b
+C 0x6fdb las teclas del teclado 1 y del 2
+C 0x6fdf teclas control
+C 0x6fe7 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x6ff0 no_repite_mando = 1
+C 0x6ff2 no repite mando
+C 0x6ff8 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x6ffb num = 1
+C 0x6ffd num
+C 0x7000 el espacio pasa de bandera y RETURN la coge
+C 0x7003 equipo_a = pais
+C 0x7006 equipo a
+C 0x700c control_a = i
+C 0x700f control a
+C 0x7012 num = 2
+C 0x7014 num
+C 0x7017 el espacio pasa de bandera y RETURN la coge
+C 0x701a equipo_b = pais
+C 0x701d equipo b
+C 0x7020 si con_maquina = 0...
+C 0x7024 si no, a pide_dificultad
+C 0x702a control_b = i
+C 0x702d control b
+C 0x7030 dificultad = 5
+C 0x7032 dificultad
+C 0x7038 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x703b cual_pantalla = 2
+C 0x703e cual pantalla
+C 0x7041 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7044 [0xB822] = 0
+C 0x704b posicion = columna 7, fila 5
+C 0x7051 posicion
+C 0x7055 escribe "Elige  Dificultad"
+C 0x706a lista = 0
+C 0x706d lista
+C 0x7070 i = 1
+C 0x7072 i
+C 0x7075 ultimo = 7
+C 0x7077 ultimo
+C 0x707a primero = 1
+C 0x707c primero
+C 0x707f con el espacio pasa al siguiente y con RETURN se queda
+C 0x7082 dificultad = i
+C 0x7085 dificultad
+C 0x7088 control_b = 0
+C 0x708b control b
+C 0x708e con los dos controles en ordenador, pregunta si se quiere ver
+C 0x7094 [0xB822] = 1
+C 0x709b [0xB823] = 0
+C 0x70a5 si no_repite_mando <> 0...
+C 0x70a9 si no, a 0x70C7
+C 0x70ac solo en la lista de controles
+C 0x70b0 nombres controles
+C 0x70b6 si no, a 0x70C7
+C 0x70b9 ese ya lo tiene el otro
+C 0x70bd control a
+C 0x70c1 si no, a 0x70C7
+C 0x70c4 de uno en uno; en las listas largas (el tiempo de juego), de dos en dos hasta 10 y luego de diez en diez
+C 0x70c7 el espacio
+C 0x70cd si no, a 0x70D6
+C 0x70d3 de uno en uno; en las listas largas (el tiempo de juego), de dos en dos hasta 10 y luego de diez en diez
+C 0x70d6 RETURN
+C 0x70dc si no, a 0x70E2
+C 0x70e5 i = i + 1
+C 0x70eb i
+C 0x70ee si ultimo > 8...
+C 0x70f5 si no, a da_la_vuelta
+C 0x70f8 i = i + 1
+C 0x70ff i
+C 0x7102 si i > 10...
+C 0x7109 si no, a da_la_vuelta
+C 0x710c i = i + 8
+C 0x7113 i
+C 0x7116 si ultimo < i...
+C 0x711a ultimo
+C 0x711e si no, a escribe_elegido
+C 0x7121 i = primero
+C 0x7124 i
+C 0x7127 si lista = 0...
+C 0x712c si no, a escribe_su_nombre
+C 0x712f posicion = columna 15, fila 19
+C 0x7135 posicion
+C 0x7139 escribe_byte(a=i)
+C 0x713f escribe " "
+C 0x7147 posicion = columna 10, fila 19
+C 0x714d posicion
+C 0x7151 p1 = i
+C 0x7154 p1
+C 0x7157 p2 = lista
+C 0x715a p2
+C 0x715d p3 = 11
+C 0x7160 p3
+C 0x7163 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x7166 si [tecla_n] <> 255...
+C 0x716e si no, a 0x7174
+C 0x7175 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7178 i = 0
+C 0x717b i
+C 0x717e fin_i = 7 + 1
+C 0x7182 fin i
+C 0x7185 [i + i + i + i + 0x4719 + 157] = 19
+C 0x7188 i
+C 0x718d i
+C 0x7192 i
+C 0x7197 pantalla portada
+C 0x71a3 i = i + 1
+C 0x71a7 i
+C 0x71aa si i >= fin_i...
+C 0x71b1 si no, a quita_banderas
+C 0x71b4 cual_pantalla = 2
+C 0x71b7 cual pantalla
+C 0x71ba la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x71bd [0xB822] = 0
+C 0x71c4 posicion = columna 11, fila 5
+C 0x71ca posicion
+C 0x71ce escribe "Redefinir"
+C 0x71de posicion = columna 6, fila 10
+C 0x71e4 posicion
+C 0x71e8 escribe "1:Definir teclado 1"
+C 0x71ff posicion = columna 6, fila 12
+C 0x7205 posicion
+C 0x7209 escribe "2:Definir teclado 2"
+C 0x7223 posicion = columna 6, fila 14
+C 0x7229 posicion
+C 0x722d escribe "0:Todas las teclas"
+C 0x7246 si tecla(1) = 0...
+C 0x724c si no, a 0x7263
+C 0x724f las cinco primeras
+C 0x7252 teclas nuevas
+C 0x7255 i = 5
+C 0x7258 i
+C 0x725b k = 1
+C 0x725d k
+C 0x7263 si tecla(2) = 0...
+C 0x7269 si no, a 0x7284
+C 0x726c las cinco segundas
+C 0x7273 teclas nuevas
+C 0x7276 i = 5
+C 0x7279 i
+C 0x727c k = 2
+C 0x727e k
+C 0x7284 si tecla(0) = 0...
+C 0x728a si no, a 0x72BA
+C 0x728d pausa y velocidad, a cero
+C 0x7297 las diez, y luego estas dos
+C 0x729a teclas nuevas
+C 0x729d i = 10
+C 0x72a0 i
+C 0x72a3 k = 1
+C 0x72a5 k
+C 0x72a8 teclas_nuevas dice donde van; i, cuantas son
+C 0x72ab teclas_nuevas = 0xB824
+C 0x72ae teclas nuevas
+C 0x72b1 i = 2
+C 0x72b4 i
+C 0x72bd borra_memoria(hl=teclas_nuevas, bc=i)
+C 0x72c0 i
+C 0x72c7 [0xB822] = 1
+C 0x72ce ficha_i = 0
+C 0x72d1 ficha i
+C 0x72d4 fin_teclas = i - 1 + 1
+C 0x72de fin teclas
+C 0x72e1 posicion = columna 10, fila 19
+C 0x72e7 posicion
+C 0x72eb p1 = ficha_i
+C 0x72ee p1
+C 0x72f1 si p1 > 4...
+C 0x72f8 si no, a es_de_las_dos_ultimas
+C 0x72fb p1 = p1 - 5
+C 0x7301 p1
+C 0x7304 k = 2
+C 0x7306 k
+C 0x7309 si 0xB824 = teclas_nuevas...
+C 0x730d teclas partido
+C 0x7313 si no, a dice_cual_pide
+C 0x7316 p1 = p1 + 5
+C 0x731c p1
+C 0x731f [0xB823] = 0
+C 0x7326 p2 = 0xBD23
+C 0x7329 p2
+C 0x732c p3 = 10
+C 0x732f p3
+C 0x7332 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x7335 escribe " "
+C 0x733a si 0xB824 < teclas_nuevas...
+C 0x733e teclas partido
+C 0x7344 si no, a suelta_antes
+C 0x7347 posicion = columna 20, fila 19
+C 0x734d posicion
+C 0x7351 escribe_byte(a=k)
+C 0x7357 si [tecla_n] <> 255...
+C 0x735f si no, a tecla_pedida
+C 0x7365 p2 = [tecla_n]
+C 0x7369 p2
+C 0x736c si p2 = 255...
+C 0x7373 si no, a 0x7379
+C 0x7379 mira si ya esta puesta en algun sitio
+C 0x7382 j
+C 0x7385 fin_j = 0xB826 + 19 + 1
+C 0x738d fin j
+C 0x7390 si [j] = p2...
+C 0x7394 j
+C 0x7399 si no, a siguiente_repetida
+C 0x739c p1 = 2
+C 0x739f p1
+C 0x73a2 p2 = 0x4649
+C 0x73a5 p2
+C 0x73a8 p1 = lo que dura cada paso, p2 = los datos
+C 0x73ae j = j + 1
+C 0x73b2 j
+C 0x73b5 si j >= fin_j...
+C 0x73bc si no, a busca_repetida
+C 0x73bf [teclas_nuevas + ficha_i] = p2
+C 0x73c2 ficha i
+C 0x73c8 p2
+C 0x73cf espera(a=20)
+C 0x73d4 ficha_i = ficha_i + 1
+C 0x73d8 ficha i
+C 0x73db si ficha_i >= fin_teclas...
+C 0x73e2 si no, a pide_una_tecla
+C 0x73e9 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x73ef cual_pantalla = 2
+C 0x73f2 cual pantalla
+C 0x73f5 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x73f8 [0xB822] = 0
+C 0x73ff posicion = columna 6, fila 5
+C 0x7405 posicion
+C 0x7409 escribe "Numero de jugadores"
+C 0x7420 lista = 0
+C 0x7423 lista
+C 0x7426 i = 1
+C 0x7428 i
+C 0x742b ultimo = 8
+C 0x742d ultimo
+C 0x7430 primero = 1
+C 0x7432 primero
+C 0x7435 cuantos juegan, hasta ocho
+C 0x7438 jugadores = i
+C 0x743b jugadores
+C 0x743e su_nombre = 0xBDAB + 10
+C 0x7445 su nombre
+C 0x7448 num = 1
+C 0x744a num
+C 0x744d fin_num = jugadores
+C 0x7450 fin num
+C 0x7453 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7456 i = su_nombre
+C 0x7459 i
+C 0x745c fin_i = su_nombre + 9 + 1
+C 0x7464 fin i
+C 0x7467 [i] = 32
+C 0x746e i = i + 1
+C 0x7472 i
+C 0x7475 si i >= fin_i...
+C 0x747c si no, a borra_nombre
+C 0x747f cual_pantalla = 2
+C 0x7482 cual pantalla
+C 0x7485 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7488 [0xB822] = 0
+C 0x748f posicion = columna 7, fila 5
+C 0x7495 posicion
+C 0x7499 escribe "Nombre jugador "
+C 0x74ac escribe_byte(a=num)
+C 0x74b2 escribe " "
+C 0x74b7 [0xB822] = 1
+C 0x74be posicion = columna 10, fila 19
+C 0x74c4 posicion
+C 0x74c8 p1 = 10
+C 0x74ca p1
+C 0x74cd p2 = su_nombre
+C 0x74d0 p2
+C 0x74d3 p1 letras como mucho, en p2: RETURN acaba y la de borrar vuelve atras
+C 0x74d6 el espacio pasa de bandera y RETURN la coge
+C 0x74e2 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x74e5 i = 1
+C 0x74e8 i
+C 0x74eb fin_i = 7 + 1
+C 0x74ef fin i
+C 0x74f2 [i + i + i + i + 0x4719 + 157] = 19
+C 0x74f5 i
+C 0x74fa i
+C 0x74ff i
+C 0x7504 pantalla portada
+C 0x7510 i = i + 1
+C 0x7514 i
+C 0x7517 si i >= fin_i...
+C 0x751e si no, a una_sola_bandera
+C 0x7521 [0x4719 + 157] = pais + 39
+C 0x7529 pais
+C 0x7530 cual_pantalla = 2
+C 0x7533 cual pantalla
+C 0x7536 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7539 [0xB822] = 0
+C 0x7540 posicion = columna 7, fila 5
+C 0x7546 posicion
+C 0x754a escribe " Datos jugador "
+C 0x755d escribe_byte(a=num)
+C 0x7563 escribe " "
+C 0x7568 los ocho huecos, con las ocho banderas
+C 0x756b [0xB822] = 1
+C 0x7572 posicion = columna 14, fila 10
+C 0x7578 posicion
+C 0x757c p1 = pais
+C 0x757f p1
+C 0x7582 p2 = 0xBC6B
+C 0x7585 p2
+C 0x7588 p3 = 10
+C 0x758b p3
+C 0x758e p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x7591 [0xB822] = 0
+C 0x7598 posicion = columna 8, fila 13
+C 0x759e posicion
+C 0x75a2 p1 = num
+C 0x75a5 p1
+C 0x75a8 p2 = 0xBDAB
+C 0x75ab p2
+C 0x75ae p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x75b1 posicion = columna 13, fila 15
+C 0x75b7 posicion
+C 0x75bb p1 = [0xB96B + num - 1]
+C 0x75be num
+C 0x75ca p1
+C 0x75cd p2 = lista
+C 0x75d0 p2
+C 0x75d3 p3 = 11
+C 0x75d6 p3
+C 0x75d9 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x75dc [0xB822] = 1
+C 0x75e3 posicion = columna 8, fila 19
+C 0x75e9 posicion
+C 0x75ed escribe "Correcto ?  s/n "
+C 0x7604 si tecla(35) = 0...
+C 0x760a si no, a 0x761F
+C 0x760d la N: suelta el pais y otra vez
+C 0x7610 [0xB973 + pais] = 0
+C 0x7613 pais
+C 0x761f la S
+C 0x7625 si no, a 0x762B
+C 0x762b y tambien la Y
+C 0x7631 si no, a sigue_preguntando
+C 0x763d su_nombre = su_nombre + 10
+C 0x7644 su nombre
+C 0x7647 num = num + 1
+C 0x764b si fin_num < num...
+C 0x764f si no, a pide_jugador
+C 0x7658 i = 1
+C 0x765b i
+C 0x765e fin_i = 7 + 1
+C 0x7662 fin i
+C 0x7665 [i + i + i + i + 0x4719 + 157] = 19
+C 0x7668 i
+C 0x766d i
+C 0x7672 i
+C 0x7677 pantalla portada
+C 0x7683 i = i + 1
+C 0x7687 i
+C 0x768a si i >= fin_i...
+C 0x7691 si no, a quita_las_ocho
+C 0x7694 [0x4719 + 157] = equipo_a + 39
+C 0x769c equipo a
+C 0x76a3 [0x4719 + 173] = equipo_b + 39
+C 0x76ab equipo b
+C 0x76b2 cual_pantalla = 2
+C 0x76b5 cual pantalla
+C 0x76b8 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x76bb [0xB822] = 0
+C 0x76c3 i = 0
+C 0x76c6 i
+C 0x76c9 fin_i = 7 + 1
+C 0x76cd fin i
+C 0x76d0 [i + i + i + i + 0x4719 + 157] = i + 39
+C 0x76d3 i
+C 0x76d8 i
+C 0x76dd i
+C 0x76e2 pantalla portada
+C 0x76eb i
+C 0x76f2 i = i + 1
+C 0x76f6 i
+C 0x76f9 si i >= fin_i...
+C 0x7700 si no, a repone_una
+C 0x7704 cual_pantalla = 2
+C 0x7707 cual pantalla
+C 0x770a la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x770d [0xB822] = 0
+C 0x7714 posicion = columna 7, fila 5
+C 0x771a posicion
+C 0x771e escribe "Control jugador "
+C 0x7732 escribe_byte(a=num)
+C 0x7738 lista = 0xBD69
+C 0x773b lista
+C 0x773e i = 1
+C 0x7740 i
+C 0x7743 primero = 1
+C 0x7745 primero
+C 0x7748 ultimo = 4
+C 0x774a ultimo
+C 0x774d una comparacion entre dos numeros fijos: 3 no es 2, asi que el tope se queda en 4. Con la condicion al reves habria un control mas
+C 0x7753 si no, a 0x775B
+C 0x7756 ultimo = 5
+C 0x7758 ultimo
+C 0x775b con el espacio pasa al siguiente y con RETURN se queda
+C 0x775e [0xB96B + num - 1] = i
+C 0x7761 num
+C 0x776d i
+C 0x7772 si jornada <= 2...
+C 0x7779 si no, a semifinales
+C 0x777c partido_jornada = 0
+C 0x777e partido jornada
+C 0x7781 si partido_jornada <= 3...
+C 0x7788 si no, a ensenia_resultados
+C 0x778b dificultad = jornada + 1
+C 0x7791 dificultad
+C 0x7794 0xB993: que equipos juegan
+C 0x7797 partido total
+C 0x779c calendario
+C 0x77a1 equipo a
+C 0x77a4 equipo_b = [partido_total + partido_total + 0xB993 + 1]
+C 0x77a7 partido total
+C 0x77ac calendario
+C 0x77b5 equipo b
+C 0x77b8 si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+C 0x77bb p1 = 0xB97B + equipo_a
+C 0x77be equipo a
+C 0x77c3 p1
+C 0x77c6 p2 = 0xB97B + equipo_b
+C 0x77c9 equipo b
+C 0x77ce p2
+C 0x77d1 [p1 + 8] = [p1 + 8] + goles_a - goles_b
+C 0x77d9 p1
+C 0x77e1 goles a
+C 0x77e6 goles b
+C 0x77ec [p2 + 8] = [p2 + 8] + goles_b - goles_a
+C 0x77f4 p2
+C 0x77fc goles b
+C 0x7801 goles a
+C 0x7807 si goles_b < goles_a...
+C 0x780b goles b
+C 0x780f si no, a empate
+C 0x7812 [p1] = [p1] + 2
+C 0x7816 p1
+C 0x7821 si goles_b = goles_a...
+C 0x7825 goles b
+C 0x7829 si no, a gana_el_segundo
+C 0x782c [p1] = [p1] + 1
+C 0x7830 p1
+C 0x7838 [p2] = [p2] + 1
+C 0x783c p2
+C 0x7847 [p2] = [p2] + 2
+C 0x784b p2
+C 0x7853 [partido_jornada + partido_jornada + 0xB9AB] = goles_a
+C 0x7856 partido jornada
+C 0x785b goles jornada
+C 0x7860 goles a
+C 0x7864 [partido_jornada + partido_jornada + 0xB9AB + 1] = goles_b
+C 0x7867 partido jornada
+C 0x786c goles jornada
+C 0x7875 goles b
+C 0x7879 partido_total = partido_total + 1
+C 0x787f partido total
+C 0x7882 partido_jornada = partido_jornada + 1
+C 0x7888 partido jornada
+C 0x788e blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7891 p4 = jornada * 8 + 0xB993
+C 0x789a calendario
+C 0x789e p4
+C 0x78a1 i = 0
+C 0x78a4 i
+C 0x78a7 fin_i = 7 + 1
+C 0x78ab fin i
+C 0x78ae p1 = [0xB9B3 + i].b + 400 + 0x480B
+C 0x78b1 i
+C 0x78bd pantalla partido
+C 0x78c1 p1
+C 0x78c4 p2 = [p4 + i] + 39
+C 0x78c7 i
+C 0x78d0 p2
+C 0x78d3 [p1] = p2
+C 0x78d7 p2
+C 0x78db i = i + 1
+C 0x78df i
+C 0x78e2 si i >= fin_i...
+C 0x78e9 si no, a bandera_del_partido
+C 0x78ec cual_pantalla = 6
+C 0x78ef cual pantalla
+C 0x78f2 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x78f5 i = 0
+C 0x78f8 i
+C 0x78fb fin_i = 3 + 1
+C 0x78ff fin i
+C 0x7902 fila = [i + i + 0xB9BB]
+C 0x7905 i
+C 0x790a sitio resultados
+C 0x790f fila
+C 0x7912 p3 = [i + i + 0xB9BB + 1]
+C 0x7915 i
+C 0x791a sitio resultados
+C 0x7923 p3
+C 0x7926 goles_a = [i + i + 0xB9AB]
+C 0x7929 i
+C 0x792e goles jornada
+C 0x7933 goles a
+C 0x7936 goles_b = [i + i + 0xB9AB + 1]
+C 0x7939 i
+C 0x793e goles jornada
+C 0x7947 goles b
+C 0x794a [0xB822] = 0
+C 0x7951 [0xB823] = 5
+C 0x7958 posicion = columna p3, fila fila
+C 0x795c p3
+C 0x7960 posicion
+C 0x7964 escribe_byte(a=goles_a)
+C 0x796a escribe ":"
+C 0x796f escribe_byte(a=goles_b)
+C 0x7978 i = i + 1
+C 0x797c i
+C 0x797f si i >= fin_i...
+C 0x7986 si no, a resultado_de_un_partido
+C 0x7989 [0xB823] = 0
+C 0x7990 posicion = columna 6, fila 3
+C 0x7996 posicion
+C 0x799a escribe "Resultados jornada "
+C 0x79b1 escribe_byte(a=jornada + 1)
+C 0x79ba posicion = columna 6, fila 7
+C 0x79c0 posicion
+C 0x79c4 escribe "grupo 1"
+C 0x79cf posicion = columna 19, fila 7
+C 0x79d5 posicion
+C 0x79d9 escribe "grupo 2"
+C 0x79e4 [0xB823] = 5
+C 0x79eb espera(a=0, de=0xB823+1)
+C 0x79f0 su_grupo = 0xB98B
+C 0x79f3 su grupo
+C 0x79f6 k = 0
+C 0x79f9 k
+C 0x79fc fin_k = 1 + 1
+C 0x7a00 fin k
+C 0x7a03 i = 0
+C 0x7a06 i
+C 0x7a09 fin_i = 2 + 1
+C 0x7a0d fin i
+C 0x7a10 j = 0
+C 0x7a13 j
+C 0x7a16 fin_j = 2 + 1
+C 0x7a1a fin j
+C 0x7a1d p1 = [su_grupo + j].b
+C 0x7a20 j
+C 0x7a28 p1
+C 0x7a2b p2 = [su_grupo + j + 1].b
+C 0x7a2e j
+C 0x7a3a p2
+C 0x7a3d si [0xB97B + p2] < [0xB97B + p1]...
+C 0x7a40 p1
+C 0x7a47 puntos
+C 0x7a4a p2
+C 0x7a51 si no, a puntos_iguales
+C 0x7a57 si [0xB97B + p2] = [0xB97B + p1]...
+C 0x7a5a p1
+C 0x7a61 puntos
+C 0x7a64 p2
+C 0x7a6b si no, a cambialos
+C 0x7a6e si [0xB983 + p1] >= [0xB983 + p2]...
+C 0x7a71 p2
+C 0x7a78 diferencia goles
+C 0x7a7b p1
+C 0x7a82 si no, a cambialos
+C 0x7a88 [su_grupo + j] = p2
+C 0x7a8b j
+C 0x7a91 p2
+C 0x7a95 [su_grupo + j + 1] = p1
+C 0x7a98 j
+C 0x7aa2 p1
+C 0x7aa6 j = j + 1
+C 0x7aaa j
+C 0x7aad si j >= fin_j...
+C 0x7ab4 si no, a compara_dos
+C 0x7ab7 i = i + 1
+C 0x7abb i
+C 0x7abe si i >= fin_i...
+C 0x7ac5 si no, a pasada
+C 0x7ac8 su_grupo = su_grupo + 4
+C 0x7acf su grupo
+C 0x7ad2 k = k + 1
+C 0x7ad6 k
+C 0x7ad9 si k >= fin_k...
+C 0x7ae0 si no, a ordena_un_grupo
+C 0x7ae3 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7ae6 i = 0
+C 0x7ae9 i
+C 0x7aec fin_i = 7 + 1
+C 0x7af0 fin i
+C 0x7af3 p1 = [0xB9C3 + i].b + 600 + 0x480B
+C 0x7af6 i
+C 0x7b02 pantalla partido
+C 0x7b06 p1
+C 0x7b09 p2 = [0xB98B + i] + 39
+C 0x7b0c i
+C 0x7b15 p2
+C 0x7b18 [p1] = p2
+C 0x7b1c p2
+C 0x7b20 i = i + 1
+C 0x7b24 i
+C 0x7b27 si i >= fin_i...
+C 0x7b2e si no, a bandera_de_clasificacion
+C 0x7b31 cual_pantalla = 8
+C 0x7b34 cual pantalla
+C 0x7b37 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7b3a i = 0
+C 0x7b3d i
+C 0x7b40 fin_i = 3 + 1
+C 0x7b44 fin i
+C 0x7b47 fila = [i + i + 0xB9CB]
+C 0x7b4a i
+C 0x7b4f sitio clasificacion
+C 0x7b54 fila
+C 0x7b57 p3 = [i + i + 0xB9CB + 1]
+C 0x7b5a i
+C 0x7b5f sitio clasificacion
+C 0x7b68 p3
+C 0x7b6b p1 = [0xB98B + i].b
+C 0x7b6e i
+C 0x7b76 p1
+C 0x7b79 p1 = [0xB97B + p1]
+C 0x7b7c p1
+C 0x7b82 p1
+C 0x7b85 p2 = [0xB98F + i].b
+C 0x7b88 i
+C 0x7b90 p2
+C 0x7b93 p2 = [0xB97B + p2]
+C 0x7b96 p2
+C 0x7b9c p2
+C 0x7b9f posicion = columna p3, fila fila
+C 0x7ba3 p3
+C 0x7ba7 posicion
+C 0x7bab escribe_byte(a=p1)
+C 0x7bb4 posicion = columna p3 + 4, fila fila
+C 0x7bb8 p3
+C 0x7bbf posicion
+C 0x7bc3 escribe_byte(a=p2)
+C 0x7bcc i = i + 1
+C 0x7bd0 i
+C 0x7bd3 si i >= fin_i...
+C 0x7bda si no, a escribe_puntos_grupo
+C 0x7bdd si jornada <= 1...
+C 0x7be4 si no, a es_la_definitiva
+C 0x7be7 posicion = columna 3, fila 2
+C 0x7bed posicion
+C 0x7bf1 escribe "Clasificacion  provisional"
+C 0x7c15 posicion = columna 4, fila 2
+C 0x7c1b posicion
+C 0x7c1f escribe "Clasificacion definitiva"
+C 0x7c3e posicion = columna 7, fila 4
+C 0x7c44 posicion
+C 0x7c48 escribe "grupo 1"
+C 0x7c53 posicion = columna 18, fila 4
+C 0x7c59 posicion
+C 0x7c5d escribe "grupo 2"
+C 0x7c68 espera(a=0)
+C 0x7c6d jornada = jornada + 1
+C 0x7c73 jornada
+C 0x7c79 eliminatoria = 1
+C 0x7c7b eliminatoria
+C 0x7c7e blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7c81 p1 = [hueco_bandera_finales].b + 900 + 0x480B
+C 0x7c8b pantalla partido
+C 0x7c8f p1
+C 0x7c92 [p1] = [clasificados] + 39
+C 0x7c96 clasificados
+C 0x7c9e p1 = [0xB9D3 + 1].b + 900 + 0x480B
+C 0x7cac pantalla partido
+C 0x7cb0 p1
+C 0x7cb3 [p1] = [0xB98F + 1] + 39
+C 0x7cc3 p1 = [0xB9D3 + 2].b + 900 + 0x480B
+C 0x7cd1 pantalla partido
+C 0x7cd5 p1
+C 0x7cd8 [p1] = [vB98F] + 39
+C 0x7ce4 p1 = [0xB9D3 + 3].b + 900 + 0x480B
+C 0x7cf2 pantalla partido
+C 0x7cf6 p1
+C 0x7cf9 [p1] = [0xB98B + 1] + 39
+C 0x7cfd clasificados
+C 0x7d09 i = 4
+C 0x7d0c i
+C 0x7d0f fin_i = 7 + 1
+C 0x7d13 fin i
+C 0x7d16 p1 = [0xB9D3 + i].b + 900 + 0x480B
+C 0x7d19 i
+C 0x7d25 pantalla partido
+C 0x7d29 p1
+C 0x7d2c [p1] = 33
+C 0x7d33 i = i + 1
+C 0x7d37 i
+C 0x7d3a si i >= fin_i...
+C 0x7d41 si no, a tapa_hueco
+C 0x7d44 equipo_a = [clasificados]
+C 0x7d48 equipo a
+C 0x7d4b equipo_b = [0xB98F + 1]
+C 0x7d53 equipo b
+C 0x7d56 si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+C 0x7d59 finalista_a = equipo_a
+C 0x7d5c finalista a
+C 0x7d5f si goles_a < goles_b...
+C 0x7d63 goles a
+C 0x7d67 si no, a primera_semifinal
+C 0x7d6a finalista_a = equipo_b
+C 0x7d6d finalista a
+C 0x7d70 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7d73 [0xB822] = 0
+C 0x7d7a cual_pantalla = 10
+C 0x7d7d cual pantalla
+C 0x7d80 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7d83 semi1_a = goles_a
+C 0x7d86 semi1 a
+C 0x7d89 semi1_b = goles_b
+C 0x7d8c semi1 b
+C 0x7d92 espera(a=0)
+C 0x7d97 equipo_a = [vB98F]
+C 0x7d9b equipo a
+C 0x7d9e equipo_b = [0xB98B + 1]
+C 0x7da6 equipo b
+C 0x7da9 si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+C 0x7dac finalista_b = equipo_a
+C 0x7daf finalista b
+C 0x7db2 si goles_a < goles_b...
+C 0x7db6 goles a
+C 0x7dba si no, a segunda_semifinal
+C 0x7dbd finalista_b = equipo_b
+C 0x7dc0 finalista b
+C 0x7dc3 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7dc6 p1 = [0xB9D3 + 4].b + 900 + 0x480B
+C 0x7dd4 pantalla partido
+C 0x7dd8 p1
+C 0x7ddb [p1] = finalista_a + 39
+C 0x7ddf finalista a
+C 0x7de6 p1 = [0xB9D3 + 5].b + 900 + 0x480B
+C 0x7df4 pantalla partido
+C 0x7df8 p1
+C 0x7dfb [p1] = finalista_b + 39
+C 0x7dff finalista b
+C 0x7e06 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7e09 [0xB822] = 0
+C 0x7e10 cual_pantalla = 10
+C 0x7e13 cual pantalla
+C 0x7e16 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7e19 semi2_a = goles_a
+C 0x7e1c semi2 a
+C 0x7e1f semi2_b = goles_b
+C 0x7e22 semi2 b
+C 0x7e28 espera(a=0)
+C 0x7e2d es_la_final = 1
+C 0x7e2f es la final
+C 0x7e32 equipo_a = finalista_a
+C 0x7e35 equipo a
+C 0x7e38 equipo_b = finalista_b
+C 0x7e3b equipo b
+C 0x7e3e si alguno de los dos lo lleva un jugador, se juega; si no, se sortea el resultado
+C 0x7e41 si goles_a < goles_b...
+C 0x7e45 goles a
+C 0x7e49 si no, a final
+C 0x7e4c finalista_a = equipo_b
+C 0x7e4f finalista a
+C 0x7e52 finalista_b = equipo_a
+C 0x7e55 finalista b
+C 0x7e58 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7e5b p1 = [0xB9D3 + 6].b + 900 + 0x480B
+C 0x7e69 pantalla partido
+C 0x7e6d p1
+C 0x7e70 [p1] = finalista_a + 39
+C 0x7e74 finalista a
+C 0x7e7b p1 = [0xB9D3 + 7].b + 900 + 0x480B
+C 0x7e89 pantalla partido
+C 0x7e8d p1
+C 0x7e90 [p1] = finalista_b + 39
+C 0x7e94 finalista b
+C 0x7e9b blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x7e9e [0xB822] = 0
+C 0x7ea5 cual_pantalla = 10
+C 0x7ea8 cual pantalla
+C 0x7eab la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x7eb1 posicion = columna 4, fila 18
+C 0x7eb7 posicion
+C 0x7ebb escribe_byte(a=goles_a)
+C 0x7ec1 escribe ":"
+C 0x7ec6 escribe_byte(a=goles_b)
+C 0x7ecc [0xB822] = 1
+C 0x7ed3 posicion = columna 18, fila 14
+C 0x7ed9 posicion
+C 0x7edd escribe " "
+C 0x7ee2 p1 = finalista_a
+C 0x7ee5 p1
+C 0x7ee8 p2 = 0xBC6B
+C 0x7eeb p2
+C 0x7eee p3 = 10
+C 0x7ef1 p3
+C 0x7ef4 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x7ef7 posicion = columna 18, fila 17
+C 0x7efd posicion
+C 0x7f01 escribe " "
+C 0x7f06 p1 = finalista_b
+C 0x7f09 p1
+C 0x7f0c p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x7f0f espera(a=0)
+C 0x7f14 espera(a=0)
+C 0x7f1c posicion = columna 20, fila 8
+C 0x7f22 posicion
+C 0x7f26 escribe_byte(a=semi2_a)
+C 0x7f2c escribe ":"
+C 0x7f31 escribe_byte(a=semi2_b)
+C 0x7f37 posicion = columna 7, fila 8
+C 0x7f3d posicion
+C 0x7f41 escribe_byte(a=semi1_a)
+C 0x7f47 escribe ":"
+C 0x7f4c escribe_byte(a=semi1_b)
+C 0x7f52 posicion = columna 4, fila 3
+C 0x7f58 posicion
+C 0x7f5c escribe "Semifinal 1"
+C 0x7f6b posicion = columna 17, fila 3
+C 0x7f71 posicion
+C 0x7f75 escribe "Semifinal 2"
+C 0x7f84 posicion = columna 4, fila 13
+C 0x7f8a posicion
+C 0x7f8e escribe "Final"
+C 0x7f98 quien_a = [0xB973 + equipo_a].b
+C 0x7f9b equipo a
+C 0x7fa3 quien a
+C 0x7fa6 quien_b = [0xB973 + equipo_b].b
+C 0x7fa9 equipo b
+C 0x7fb1 quien b
+C 0x7fb4 a uno de los dos, dos goles de mas
+C 0x7fc0 p1
+C 0x7fc3 de 0 a 3 para cada uno
+C 0x7fc9 goles a
+C 0x7fcc goles_b = azar & 3
+C 0x7fd2 goles b
+C 0x7fd5 goles_a = (goles_a + semilla) & 3 + p1
+C 0x7fd8 semilla
+C 0x7fe0 p1
+C 0x7fe5 goles a
+C 0x7fe8 semilla = semilla * 7
+C 0x7ff1 semilla
+C 0x7ff4 goles_b = (goles_b + semilla) & 3 + 2 - p1
+C 0x7ff7 semilla
+C 0x8002 p1
+C 0x8007 goles b
+C 0x800a si quien_a | quien_b <> 0...
+C 0x800d quien b
+C 0x8013 si no, a ninguno_juega
+C 0x8019 si eliminatoria | es_la_final <> 0...
+C 0x801c es la final
+C 0x8022 si no, a solo_el_sorteo
+C 0x8025 desde las semifinales se ve aunque nadie juegue
+C 0x8029 con_maquina = 0
+C 0x802b con maquina
+C 0x802e si quien_a = 0...
+C 0x8032 si no, a y_el_segundo
+C 0x8035 con_maquina = con_maquina | 1
+C 0x803b con maquina
+C 0x803e si quien_b = 0...
+C 0x8042 si no, a dificultad_de_eliminatoria
+C 0x8045 con_maquina = con_maquina | 2
+C 0x804b con maquina
+C 0x804e si eliminatoria <> 0...
+C 0x8052 si no, a dificultad_de_la_final
+C 0x8055 contra el ordenador en semifinales: 5
+C 0x8057 dificultad
+C 0x805a si quien_a = 0...
+C 0x805e si no, a dificultad_de_la_final
+C 0x8061 la segunda, 6
+C 0x8063 dificultad
+C 0x8066 si es_la_final <> 0...
+C 0x806a si no, a presenta_partido
+C 0x806d la final, 7
+C 0x806f dificultad
+C 0x8072 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x8078 posicion = columna 12, fila 10
+C 0x807e posicion
+C 0x8082 escribe "a:"
+C 0x8088 p1 = equipo_a
+C 0x808b p1
+C 0x808e p2 = 0xBC6B
+C 0x8091 p2
+C 0x8094 p3 = 10
+C 0x8097 p3
+C 0x809a p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x809d posicion = columna 14, fila 11
+C 0x80a3 posicion
+C 0x80a7 p1 = quien_a
+C 0x80aa p1
+C 0x80ad p2 = 0xBDAB
+C 0x80b0 p2
+C 0x80b3 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x80b6 control_a = [0xB96B + quien_a - 1]
+C 0x80b9 quien a
+C 0x80c5 control a
+C 0x80c8 posicion = columna 12, fila 13
+C 0x80ce posicion
+C 0x80d2 escribe "b:"
+C 0x80d8 p1 = equipo_b
+C 0x80db p1
+C 0x80de p2 = 0xBC6B
+C 0x80e1 p2
+C 0x80e4 p3 = 10
+C 0x80e7 p3
+C 0x80ea p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x80ed posicion = columna 14, fila 14
+C 0x80f3 posicion
+C 0x80f7 p1 = quien_b
+C 0x80fa p1
+C 0x80fd p2 = 0xBDAB
+C 0x8100 p2
+C 0x8103 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x8106 control_b = [0xB96B + quien_b - 1]
+C 0x8109 quien b
+C 0x8115 control b
+C 0x8118 posicion = columna 8, fila 19
+C 0x811e posicion
+C 0x8122 escribe " a: "
+C 0x812a p1 = control_a
+C 0x812d p1
+C 0x8130 p2 = 0xBD69
+C 0x8133 p2
+C 0x8136 p3 = 11
+C 0x8139 p3
+C 0x813c p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x813f posicion = columna 8, fila 20
+C 0x8145 posicion
+C 0x8149 escribe " b: "
+C 0x8151 p1 = control_b
+C 0x8154 p1
+C 0x8157 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x815a posicion = columna 6, fila 5
+C 0x8160 posicion
+C 0x8164 si control_b = control_a...
+C 0x8168 control b
+C 0x816c si no, a controles_buenos
+C 0x816f si control_a + control_b <> 0...
+C 0x8172 control b
+C 0x8178 si no, a controles_buenos
+C 0x817b los dos ordenadores no; los dos el mismo mando, tampoco
+C 0x8195 si demo <> 0...
+C 0x8199 si no, a ofrece_empezar
+C 0x819c la demostracion no espera
+C 0x81b0 espera(a=250)
+C 0x81b8 escribe "S Comenzar partido"
+C 0x81ce la S
+C 0x81d4 si no, a 0x81DA
+C 0x81da o RETURN
+C 0x81e0 si no, a mira_a
+C 0x81e6 si tecla(22) = 0...
+C 0x81ec si no, a mira_b
+C 0x81ef si quien_a <> 0...
+C 0x81f3 si no, a mira_b
+C 0x81f9 si tecla(23) = 0...
+C 0x81ff si no, a sigue_esperando
+C 0x8202 si quien_b <> 0...
+C 0x8206 si no, a sigue_esperando
+C 0x8212 control_a = control_a + 1
+C 0x8218 control a
+C 0x821b si control_a > 4...
+C 0x8222 si no, a apunta_control_a
+C 0x8225 control_a = 0
+C 0x8227 control a
+C 0x822a [0xB96B + quien_a - 1] = control_a
+C 0x822d quien a
+C 0x8239 control a
+C 0x8243 control_b = control_b + 1
+C 0x8249 control b
+C 0x824c si control_b > 4...
+C 0x8253 si no, a apunta_control_b
+C 0x8256 control_b = 0
+C 0x8258 control b
+C 0x825b [0xB96B + quien_b - 1] = control_b
+C 0x825e quien b
+C 0x826a control b
+C 0x826e si [tecla_n] <> 255...
+C 0x8276 si no, a vuelve_a_ofrecer
+C 0x827f [0xB822] = 0
+C 0x8286 posicion = columna 6, fila 5
+C 0x828c posicion
+C 0x8290 escribe "partido  automatico"
+C 0x82a7 [0xB822] = 1
+C 0x82ae posicion = columna 7, fila 19
+C 0x82b4 posicion
+C 0x82b8 escribe "ver partido ?  s/n"
+C 0x82d1 si [tecla_n] <> 255...
+C 0x82d9 si no, a ver_o_no
+C 0x82df si tecla(40) = 0...
+C 0x82e5 si no, a 0x82EB
+C 0x82e8 la S: se ve
+C 0x82eb si tecla(46) = 0...
+C 0x82f1 si no, a y_la_n
+C 0x82f4 la Y
+C 0x82f7 si tecla(35) <> 0...
+C 0x82fd si no, a no_se_ve
+C 0x8306 si control_a | control_b = 0...
+C 0x8309 control b
+C 0x830f si no, a pone_teclas_1
+C 0x8315 si control_a <> 0...
+C 0x831a si no, a si_es_ordenador_1
+C 0x831d copia 5 bytes de (control_a - 1) * 5 + 0xB826 a 0xB83A
+C 0x8321 control a
+C 0x8330 teclas control
+C 0x8339 si control_a = 0...
+C 0x833e si no, a pone_teclas_2
+C 0x8341 con_maquina = con_maquina | 1
+C 0x8347 con maquina
+C 0x834a si control_b <> 0...
+C 0x834f si no, a si_es_ordenador_2
+C 0x8352 copia 5 bytes de (control_b - 1) * 5 + 0xB826 a 0xB83F
+C 0x8356 control b
+C 0x8365 teclas control
+C 0x836e si control_b = 0...
+C 0x8373 si no, a reparte_camisetas
+C 0x8376 con_maquina = con_maquina | 2
+C 0x837c con maquina
+C 0x837f camiseta_a = [equipo_a + 0xB9DB]
+C 0x8382 camisetas paises
+C 0x8387 camiseta a
+C 0x838a color_a = [equipo_a + 0xB9DB + 8]
+C 0x838d camisetas paises
+C 0x8396 color a
+C 0x8399 camiseta_b = [equipo_b + 0xB9DB]
+C 0x839c camisetas paises
+C 0x83a1 camiseta b
+C 0x83a4 color_b = [equipo_b + 0xB9DB + 8]
+C 0x83a7 camisetas paises
+C 0x83b0 color b
+C 0x83b3 si camiseta_b = camiseta_a...
+C 0x83b7 camiseta b
+C 0x83bb si no, a banderas_y_colores
+C 0x83be camiseta_b = [equipo_b + 0xB9DB + 16]
+C 0x83c1 camisetas paises
+C 0x83ca camiseta b
+C 0x83cd color_b = [equipo_b + 0xB9DB + 24]
+C 0x83d0 camisetas paises
+C 0x83d9 color b
+C 0x83dc [0x480B + 128] = color_a + 34
+C 0x83e4 color a
+C 0x83eb [0x480B + 132] = color_b + 34
+C 0x83f3 color b
+C 0x83fa [0x480B + 136] = equipo_a + 39
+C 0x8402 equipo a
+C 0x8409 [0x480B + 140] = equipo_b + 39
+C 0x8411 equipo b
+C 0x8418 si demo = 0...
+C 0x841c si no, a pantalla_del_partido
+C 0x841f blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x8425 posicion = columna 7, fila 5
+C 0x842b posicion
+C 0x842f escribe " tiempo de juego "
+C 0x8444 [0xB822] = 1
+C 0x844b posicion = columna 12, fila 10
+C 0x8451 posicion
+C 0x8455 p1 = equipo_a
+C 0x8458 p1
+C 0x845b p2 = 0xBC6B
+C 0x845e p2
+C 0x8461 p3 = 10
+C 0x8464 p3
+C 0x8467 p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x846a posicion = columna 12, fila 13
+C 0x8470 posicion
+C 0x8474 p1 = equipo_b
+C 0x8477 p1
+C 0x847a p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x847d lista = 0
+C 0x8480 lista
+C 0x8483 i = minutos + minutos
+C 0x8486 minutos
+C 0x848b i
+C 0x848e ultimo = 90
+C 0x8490 ultimo
+C 0x8493 primero = 2
+C 0x8495 primero
+C 0x8498 con el espacio pasa al siguiente y con RETURN se queda
+C 0x849b minutos = i / 2
+C 0x84a3 minutos
+C 0x84a6 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x84a9 cual_pantalla = 4
+C 0x84ac cual pantalla
+C 0x84af la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x84b2 p1 = 1
+C 0x84b4 p1
+C 0x84ba p1 = 2
+C 0x84bc p1
+C 0x84c2 dificultad_p = 1
+C 0x84c4 dificultad p
+C 0x84c7 velocidad_p = 2
+C 0x84c9 velocidad p
+C 0x84cc borra el texto que hubiera en medio, de fuera adentro
+C 0x84cf los parametros
+C 0x84d2 p1
+C 0x84d5 p2 = dificultad_p
+C 0x84d8 p2
+C 0x84db p3 = dificultad
+C 0x84de p3
+C 0x84e1 p4 = camiseta_a
+C 0x84e4 p4
+C 0x84e7 p5 = camiseta_b
+C 0x84ea p5
+C 0x84ed ficha_i = no_repite_mando
+C 0x84f0 ficha i
+C 0x84f3 p_demo = demo
+C 0x84f6 p demo
+C 0x84f9 p_equipo_a = equipo_a
+C 0x84fc p equipo a
+C 0x84ff p_equipo_b = equipo_b
+C 0x8502 p equipo b
+C 0x8505 meta_y = velocidad_p
+C 0x8508 meta y
+C 0x850b p_saca = eliminatoria | es_la_final
+C 0x850e es la final
+C 0x8513 p saca
+C 0x8516 k = minutos
+C 0x8519 k
+C 0x851c [0xB822] = 1
+C 0x8523 las variables del partido, a cero
+C 0x8530 y las diez fichas
+C 0x853f goles_a = p7
+C 0x8542 goles a
+C 0x8545 goles_b = p8
+C 0x8548 goles b
+C 0x854b resultado = p1
+C 0x854e resultado
+C 0x8554 si eliminatoria | es_la_final <> 0...
+C 0x8557 es la final
+C 0x855d si no, a partido_finalizado
+C 0x8560 si goles_b = goles_a...
+C 0x8564 goles b
+C 0x8568 si no, a partido_finalizado
+C 0x856b goles_a = goles_a + 1
+C 0x8571 goles a
+C 0x8574 blanco sobre negro, sin sprites y con los 768 caracteres en su sitio
+C 0x8577 [0x4719 + 157] = equipo_a + 39
+C 0x857f equipo a
+C 0x8586 [0x4719 + 173] = equipo_b + 39
+C 0x858e equipo b
+C 0x8595 cual_pantalla = 2
+C 0x8598 cual pantalla
+C 0x859b la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x859e [0xB822] = 0
+C 0x85a5 posicion = columna 6, fila 5
+C 0x85ab posicion
+C 0x85af escribe "partido  finalizado"
+C 0x85c6 [0xB822] = 1
+C 0x85cd posicion = columna 8, fila 19
+C 0x85d3 posicion
+C 0x85d7 escribe "Pulsa una tecla"
+C 0x85ea [0xB823] = 5
+C 0x85f1 posicion = columna 12, fila 10
+C 0x85f7 posicion
+C 0x85fb p1 = equipo_a
+C 0x85fe p1
+C 0x8601 p2 = 0xBC6B
+C 0x8604 p2
+C 0x8607 p3 = 10
+C 0x860a p3
+C 0x860d p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x8610 escribe " "
+C 0x8615 escribe_byte(a=goles_a)
+C 0x861b posicion = columna 12, fila 13
+C 0x8621 posicion
+C 0x8625 p1 = equipo_b
+C 0x8628 p1
+C 0x862b p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x862e escribe " "
+C 0x8633 escribe_byte(a=goles_b)
+C 0x8639 los ocho huecos, con las ocho banderas
+C 0x863c si demo = 0...
+C 0x8640 si no, a espera_y_vuelve
+C 0x8643 espera(a=0)
+C 0x8649 espera(a=255)
+C 0x864f si p3 = 0...
+C 0x8653 si no, a barra_llena
+C 0x8659 pieza = color_a + 48
+C 0x8660 pieza
+C 0x8663 la del equipo que juega abajo al descanso
+C 0x8666 k
+C 0x866b k
+C 0x8670 p1
+C 0x8679 si no, a alto_de_la_barra
+C 0x867c pieza = color_b + 48
+C 0x8683 pieza
+C 0x8686 repite = 1
+C 0x8689 repite
+C 0x868c pieza_y = 72 - p3 - p3 - p3 - p3
+C 0x868f p3
+C 0x8696 p3
+C 0x869d p3
+C 0x86a4 p3
+C 0x86ab pieza y
+C 0x86b1 pieza = 20
+C 0x86b4 pieza
+C 0x86b7 repite = 7
+C 0x86ba repite
+C 0x86bd pieza_y = 16
+C 0x86c0 pieza y
+C 0x86c3 hacia_la_derecha = 128
+C 0x86c6 hacia la derecha
+C 0x86c9 si p1 = 1...
+C 0x86d0 si no, a tablas_de_piezas
+C 0x86d3 la del segundo, mas abajo
+C 0x86da pieza y
+C 0x86dd piezas_datos = 0x4F8D
+C 0x86e0 piezas datos
+C 0x86e3 piezas_tabla = 0x4F23
+C 0x86e6 piezas tabla
+C 0x86e9 pieza_x = 2
+C 0x86ec pieza x
+C 0x86f5 lista_piezas = [0x4BD7 + cual_pantalla] + 0x4719
+C 0x86f8 cual pantalla
+C 0x8701 pantalla portada
+C 0x8705 lista piezas
+C 0x8708 piezas_datos = 0x4F8D
+C 0x870b piezas datos
+C 0x870e piezas_tabla = 0x4F23
+C 0x8711 piezas tabla
+C 0x871b pieza = [lista_piezas].b
+C 0x8721 pieza
+C 0x8724 pieza_y = [lista_piezas + 1].b
+C 0x872e pieza y
+C 0x8731 pieza_x = [lista_piezas + 2].b
+C 0x873b pieza x
+C 0x873e hacia_la_derecha = [lista_piezas + 3].b
+C 0x8748 hacia la derecha
+C 0x874b si pieza = 255...
+C 0x8755 si no, a cuantas_veces
+C 0x8759 repite = hacia_la_derecha
+C 0x875c repite
+C 0x875f si hacia_la_derecha > 128...
+C 0x8769 si no, a ya_esta_repite
+C 0x876c repite = hacia_la_derecha - 128
+C 0x8775 repite
+C 0x8778 hacia_la_derecha = hacia_la_derecha - repite
+C 0x877b repite
+C 0x8782 hacia la derecha
+C 0x8785 si repite > 0...
+C 0x878f si no, a va_suelta
+C 0x879b lista_piezas = lista_piezas + 4
+C 0x87a2 lista piezas
+C 0x87a8 p8 = 1
+C 0x87ab p8
+C 0x87ae vE246 = repite + 1
+C 0x87b8 si hacia_la_derecha = 0...
+C 0x87c2 si no, a o_hacia_abajo
+C 0x87c5 a la derecha: su ancho
+C 0x87c8 p6
+C 0x87cd pieza x
+C 0x87d0 otra comparacion fija que siempre se cumple: el ancho va en caracteres de ocho puntos y la columna de cuatro en cuatro
+C 0x87d6 si no, a o_hacia_abajo
+C 0x87d9 pieza_x = pieza_x + p6
+C 0x87dc p6
+C 0x87e1 pieza x
+C 0x87e4 si hacia_la_derecha = 128...
+C 0x87ee si no, a cuenta_repeticion
+C 0x87f1 pieza_y = pieza_y + p5
+C 0x87f4 p5
+C 0x87f9 pieza y
+C 0x87fc p8 = p8 + 1
+C 0x8800 p8
+C 0x8803 si p8 >= vE246...
+C 0x880a si no, a otra_vez
+C 0x880e se_pinta = 1
+C 0x8810 se pinta
+C 0x8813 pieza_dir = [pieza + pieza + piezas_tabla]
+C 0x8816 pieza
+C 0x881b piezas tabla
+C 0x8824 pieza dir
+C 0x8827 pieza_dir = pieza_dir + piezas_datos
+C 0x882a piezas datos
+C 0x882f pieza dir
+C 0x8832 [0xE204] = pieza_y
+C 0x8836 pieza y
+C 0x883a [0xE204 + 1] = pieza_x
+C 0x8842 pieza x
+C 0x8846 p5 = [pieza_dir].b
+C 0x884c p5
+C 0x884f p6 = [pieza_dir + 1].b
+C 0x8859 p6
+C 0x885c p2 = pieza_dir + 2
+C 0x8863 p2
+C 0x8866 si se_pinta <> 1...
+C 0x886d si no, a la_pinta
+C 0x8870 p6 = p6 & 31
+C 0x887c p6
+C 0x887f p1 = linea y columna, p5 lineas, p6 bytes de ancho: llena de ceros
+C 0x8883 p1 = linea y columna (en medios caracteres), p2 = de donde, p5 lineas, p6 bytes de ancho
+C 0x8887 un 255 de primera tecla quiere decir otro mando:
+C 0x888f si no, a lee_cinco_teclas
+C 0x8892 lee el puerto 0xDF y sus cinco bits, que es donde el Spectrum tiene el joystick Kempston. En el MSX no hay nada ahi y ningun control empieza por 255
+C 0x889a p2
+C 0x889d p1 = (puerto(223) & 16) / 16
+C 0x88aa p1
+C 0x88ae cinco_teclas = p1
+C 0x88b1 cinco teclas
+C 0x88b4 p1 = 0
+C 0x88b7 p1
+C 0x88ba p2 = 0
+C 0x88bd p2
+C 0x88c0 t_accion = [cinco_teclas]
+C 0x88c4 t accion
+C 0x88c7 t_arriba = [cinco_teclas + 1]
+C 0x88cf t arriba
+C 0x88d2 t_abajo = [cinco_teclas + 2]
+C 0x88da t abajo
+C 0x88dd t_izquierda = [cinco_teclas + 3]
+C 0x88e5 t izquierda
+C 0x88e8 t_derecha = [cinco_teclas + 4]
+C 0x88f0 t derecha
+C 0x88f3 si tecla(t_accion) = 0...
+C 0x88fa si no, a mira_arriba
+C 0x88fd p1 = 1
+C 0x88ff p1
+C 0x8902 si tecla(t_arriba) = 0...
+C 0x8909 si no, a mira_abajo
+C 0x890c p2 = p2 | 8
+C 0x8912 p2
+C 0x8915 si tecla(t_abajo) = 0...
+C 0x891c si no, a mira_izquierda
+C 0x891f p2 = p2 | 4
+C 0x8925 p2
+C 0x8928 si tecla(t_izquierda) = 0...
+C 0x892f si no, a mira_derecha
+C 0x8932 p2 = p2 | 2
+C 0x8938 p2
+C 0x893b si tecla(t_derecha) = 0...
+C 0x8942 si no, a ya_leidas
+C 0x8945 p2 = p2 | 1
+C 0x894b p2
+C 0x894f saque_n = p6
+C 0x8952 saque n
+C 0x8955 p2 = (p6 - 1) * 32 + 0x4000
+C 0x8964 formaciones
+C 0x8968 p2
+C 0x896b j = p2 + 30
+C 0x8972 j
+C 0x8975 p1 = 0xE164
+C 0x8978 p1
+C 0x897b p7 = 12
+C 0x897d p7
+C 0x8980 mira_a = 8
+C 0x8982 mira a
+C 0x8985 i = 0
+C 0x8988 i
+C 0x898b fin_i = 1 + 1
+C 0x898f fin i
+C 0x8992 num = 1
+C 0x8995 num
+C 0x8998 fin_num = 5 + 1
+C 0x899c fin num
+C 0x899f p9 = 0
+C 0x89a2 p9
+C 0x89a5 si num <> [j + i]...
+C 0x89a8 i
+C 0x89af num
+C 0x89b3 si no, a en_su_sitio
+C 0x89b6 el que no saca se mueve un poco al azar
+C 0x89b9 num
+C 0x89be p9
+C 0x89c1 p9 = azar & p9 - num
+C 0x89c4 p9
+C 0x89ce num
+C 0x89d5 p9
+C 0x89d8 [p1].w = [p2] + p9
+C 0x89dc p2
+C 0x89e3 p9
+C 0x89eb [p1 + 2] = [p2 + 2] + p9
+C 0x89f3 p2
+C 0x89fb p9
+C 0x8a01 [p1 + 2+1] = 14
+C 0x8a05 [p1 + 2+1+1] = p4
+C 0x8a06 p4
+C 0x8a0a [p1 + 2+1+1+1] = mira_a
+C 0x8a0b mira a
+C 0x8a0f [p1 + 2+1+1+1+1] = p7
+C 0x8a10 p7
+C 0x8a14 p1 = p1 + 16
+C 0x8a1b p1
+C 0x8a1e p2 = p2 + 3
+C 0x8a25 p2
+C 0x8a28 num = num + 1
+C 0x8a2c num
+C 0x8a2f si num >= fin_num...
+C 0x8a36 si no, a coloca_jugador
+C 0x8a39 p7 = 140
+C 0x8a3b p7
+C 0x8a3e mira_a = 4
+C 0x8a40 mira a
+C 0x8a43 p4 = 128 | p5
+C 0x8a45 p5
+C 0x8a4a p4
+C 0x8a4d i = i + 1
+C 0x8a51 i
+C 0x8a54 si i >= fin_i...
+C 0x8a5b si no, a coloca_equipo
+C 0x8a5e p1 = 0xE164
+C 0x8a61 p1
+C 0x8a64 num = 1
+C 0x8a66 num
+C 0x8a69 fin_num = 10
+C 0x8a6b fin num
+C 0x8a6e [p1 + 7] = 0
+C 0x8a79 [p1 + 7+1] = 0
+C 0x8a7d [p1 + 7+1+1] = 0
+C 0x8a81 p1 = p1 + 16
+C 0x8a88 p1
+C 0x8a8b num = num + 1
+C 0x8a8f si fin_num < num...
+C 0x8a93 si no, a sin_accion
+C 0x8a96 p_puerta = 0
+C 0x8a98 p puerta
+C 0x8a9b si saque_n - 4 <= 1...
+C 0x8aa5 si no, a corner_del_otro
+C 0x8aa8 p_puerta = 1
+C 0x8aaa p puerta
+C 0x8aad si saque_n - 16 <= 1...
+C 0x8ab7 si no, a quien_saca
+C 0x8aba p_puerta = 1
+C 0x8abc p puerta
+C 0x8abf p_saca = 2
+C 0x8ac1 p saca
+C 0x8ac4 si saque_n > 14...
+C 0x8acb si no, a que_clase_de_saque
+C 0x8ace saque_n = saque_n - 14
+C 0x8ad4 saque n
+C 0x8ad7 p_saca = 1
+C 0x8ad9 p saca
+C 0x8adc p7 = 0
+C 0x8ade p7
+C 0x8ae1 si saque_n = 1...
+C 0x8ae8 si no, a es_penalti_o_no
+C 0x8aeb p7 = 3 - p_saca
+C 0x8aed p saca
+C 0x8af2 p7
+C 0x8af5 p_penalti = 0
+C 0x8af7 p penalti
+C 0x8afa si saque_n = 10...
+C 0x8b01 si no, a es_banda_o_no
+C 0x8b04 p_penalti = 3 - p_saca
+C 0x8b06 p saca
+C 0x8b0b p penalti
+C 0x8b0e p6 = 0
+C 0x8b10 p6
+C 0x8b13 si saque_n - 6 <= 3...
+C 0x8b1d si no, a pone_al_que_saca
+C 0x8b20 p6 = 1
+C 0x8b22 p6
+C 0x8b25 si saque_n & 1 <> 0...
+C 0x8b2c si no, a pone_al_que_saca
+C 0x8b2f p6 = 2
+C 0x8b31 p6
+C 0x8b34 si p6 = 0...
+C 0x8b38 si no, a busca_al_que_saca
+C 0x8b3c i = 0xE164
+C 0x8b3f i
+C 0x8b42 num = [p2]
+C 0x8b46 num
+C 0x8b49 si p_saca = 2...
+C 0x8b50 si no, a apunta_al_que_saca
+C 0x8b53 i = 0xE1B4
+C 0x8b56 i
+C 0x8b59 num = [p2 + 1]
+C 0x8b61 num
+C 0x8b64 p1 = (num - 1) * 16 + i
+C 0x8b73 i
+C 0x8b78 p1
+C 0x8b7b [p1].w = meta_y
+C 0x8b7f meta y
+C 0x8b85 p8 = [p1 + 2]
+C 0x8b8d p8
+C 0x8b91 p1 = 1
+C 0x8b93 p1
+C 0x8b99 p1 = 2
+C 0x8b9b p1
+C 0x8ba1 [0xB822] = 1
+C 0x8ba8 i = 0
+C 0x8baa i
+C 0x8bad fin_i = 4
+C 0x8baf fin i
+C 0x8bb2 [0xB81F] = 32
+C 0x8bb9 posicion = columna 5, fila 1 + i + i
+C 0x8bbb i
+C 0x8bc0 i
+C 0x8bc9 posicion
+C 0x8bcd escribe "                  "
+C 0x8be3 posicion = columna 5, fila 17 - i - i
+C 0x8be5 i
+C 0x8bea i
+C 0x8bf3 posicion
+C 0x8bf7 escribe "                  "
+C 0x8c0d espera(a=5)
+C 0x8c12 [0xB81F] = 240
+C 0x8c19 los minutos y los segundos que quedan, en la fila 2, columna 25
+C 0x8c1c i = i + 1
+C 0x8c20 si fin_i < i...
+C 0x8c24 si no, a borra_dos_filas
+C 0x8c27 [0xB822] = 1
+C 0x8c2f p1 = 0
+C 0x8c31 p1
+C 0x8c34 p2 = 0x4708
+C 0x8c37 p2
+C 0x8c3a p1 = lo que dura cada paso, p2 = los datos
+C 0x8c3e en_camino = 1
+C 0x8c40 en camino
+C 0x8c43 cual_pantalla = 2
+C 0x8c46 cual pantalla
+C 0x8c49 la de cual_pantalla: una lista de piezas de cuatro bytes acabada en 255
+C 0x8c4c [0xB822] = 0
+C 0x8c53 posicion = columna 7, fila 5
+C 0x8c59 posicion
+C 0x8c5d escribe "Selecciona pais "
+C 0x8c71 escribe_byte(a=num)
+C 0x8c77 se_pinta = 1
+C 0x8c79 se pinta
+C 0x8c7c cursor_x = 14
+C 0x8c7e cursor x
+C 0x8c81 cursor_y = 72
+C 0x8c83 cursor y
+C 0x8c86 pais_marcado = 0
+C 0x8c88 pais marcado
+C 0x8c8e cuatro esquinas: piezas 25 a 28
+C 0x8c91 si tecla(64) = 0...
+C 0x8c97 si no, a pisca_cursor
+C 0x8c9a si en_camino = 0...
+C 0x8c9e si no, a pisca_cursor
+C 0x8ca4 en_camino = 1
+C 0x8ca6 en camino
+C 0x8cac si se_pinta = 0...
+C 0x8cb0 si no, a mira_return
+C 0x8cb3 va solo hasta la bandera marcada, de cuatro en cuatro puntos
+C 0x8cb9 si tecla(63) = 0...
+C 0x8cbf si no, a parpadea
+C 0x8cc2 si en_camino = 0...
+C 0x8cc6 si no, a parpadea
+C 0x8cc9 si se_pinta <> 0...
+C 0x8ccd si no, a parpadea
+C 0x8cd0 [0xB973 + pais] = num
+C 0x8cd3 pais
+C 0x8cd9 num
+C 0x8cdd [0xB963 + num - 1] = pais
+C 0x8ce0 num
+C 0x8cec pais
+C 0x8cf3 espera(a=200)
+C 0x8cf8 se_pinta = 0
+C 0x8cfa se pinta
+C 0x8d00 se_pinta = se_pinta ^ 1
+C 0x8d06 se pinta
+C 0x8d09 espera(a=2)
+C 0x8d11 si cursor_y < a_y...
+C 0x8d15 cursor y
+C 0x8d19 si no, a a_la_derecha
+C 0x8d1c cursor_y = cursor_y + 3
+C 0x8d22 cursor y
+C 0x8d25 si cursor_x < a_x...
+C 0x8d29 cursor x
+C 0x8d2d si no, a a_la_izquierda
+C 0x8d30 cursor_x = cursor_x + 1
+C 0x8d36 cursor x
+C 0x8d39 si a_x < cursor_x...
+C 0x8d3d a x
+C 0x8d41 si no, a hacia_arriba
+C 0x8d44 cursor_x = cursor_x - 1
+C 0x8d4a cursor x
+C 0x8d4d si a_y < cursor_y...
+C 0x8d51 a y
+C 0x8d55 si no, a ha_llegado
+C 0x8d58 cursor_y = cursor_y - 3
+C 0x8d5e cursor y
+C 0x8d61 i = 0
+C 0x8d64 i
+C 0x8d67 fin_i = 7 + 1
+C 0x8d6b fin i
+C 0x8d6e p1 = i * 3 + 0xB94B
+C 0x8d77 banderas en fila
+C 0x8d7b p1
+C 0x8d7e si cursor_x = [p1 + 1]...
+C 0x8d87 cursor x
+C 0x8d8b si no, a no_es_esta
+C 0x8d8e si cursor_y = [p1 + 2]...
+C 0x8d97 cursor y
+C 0x8d9b si no, a no_es_esta
+C 0x8d9e pais = [p1]
+C 0x8da2 pais
+C 0x8da5 en_camino = 0
+C 0x8da7 en camino
+C 0x8dad i = i + 1
+C 0x8db1 i
+C 0x8db4 si i >= fin_i...
+C 0x8dbb si no, a sobre_cual_esta
+C 0x8dbe si en_camino = 0...
+C 0x8dc2 si no, a escribe_pais
+C 0x8dc5 si [0xB973 + pais] <> 0...
+C 0x8dc8 pais
+C 0x8dd2 si no, a escribe_pais
+C 0x8dd8 en_camino = 1
+C 0x8dda en camino
+C 0x8ddd si en_camino = 0...
+C 0x8de1 si no, a fin_del_cursor
+C 0x8de4 [0xB822] = 1
+C 0x8deb posicion = columna 10, fila 19
+C 0x8df1 posicion
+C 0x8df5 escribe " "
+C 0x8dfa p1 = pais
+C 0x8dfd p1
+C 0x8e00 p2 = 0xBC6B
+C 0x8e03 p2
+C 0x8e06 p3 = 10
+C 0x8e09 p3
+C 0x8e0c p1 = cual, p2 = la lista, p3 = letras de cada uno
+C 0x8e10 pais_marcado = pais_marcado + 1
+C 0x8e16 pais marcado
+C 0x8e19 si pais_marcado = 8...
+C 0x8e20 si no, a donde_esta_su_bandera
+C 0x8e23 pais_marcado = 0
+C 0x8e25 pais marcado
+C 0x8e28 p1 = pais_marcado * 3 + 0xB94B
+C 0x8e31 banderas en fila
+C 0x8e35 p1
+C 0x8e38 a_x = [p1 + 1]
+C 0x8e40 a x
+C 0x8e43 a_y = [p1 + 2]
+C 0x8e4b a y
+C 0x8e4f pieza_x = cursor_x
+C 0x8e52 pieza x
+C 0x8e55 pieza_y = cursor_y
+C 0x8e58 pieza y
+C 0x8e5b pieza = 25
+C 0x8e5e pieza
+C 0x8e61 con se_pinta a 0, la borra
+C 0x8e64 pieza_x = cursor_x + 8
+C 0x8e6b pieza x
+C 0x8e6e pieza = 26
+C 0x8e71 pieza
+C 0x8e74 con se_pinta a 0, la borra
+C 0x8e77 pieza_y = cursor_y + 24
+C 0x8e7e pieza y
+C 0x8e81 pieza = 28
+C 0x8e84 pieza
+C 0x8e87 con se_pinta a 0, la borra
+C 0x8e8a pieza_x = cursor_x
+C 0x8e8d pieza x
+C 0x8e90 pieza = 27
+C 0x8e93 pieza
+C 0x8e96 con se_pinta a 0, la borra
+C 0x8ec6 los parametros pasan a sus variables
+C 0x8ec9 maquinas
+C 0x8ecc saca = p2
+C 0x8ecf saca
+C 0x8ed2 nivel = p3
+C 0x8ed5 nivel
+C 0x8ed8 camiseta_1 = p4
+C 0x8edb camiseta 1
+C 0x8ede camiseta_2 = p5
+C 0x8ee1 camiseta 2
+C 0x8ee4 amistoso = ficha_i
+C 0x8ee7 amistoso
+C 0x8eea es_demo = p_demo
+C 0x8eed es demo
+C 0x8ef0 equipo_1 = p_equipo_a
+C 0x8ef3 equipo 1
+C 0x8ef6 equipo_2 = p_equipo_b
+C 0x8ef9 equipo 2
+C 0x8efc velocidad = meta_y
+C 0x8eff velocidad
+C 0x8f02 minutos_parte = k
+C 0x8f05 minutos parte
+C 0x8f08 hay_prorroga = p_saca
+C 0x8f0b hay prorroga
+C 0x8f0e y los comunes, a cero
+C 0x8f17 saque = 0
+C 0x8f1a saque
+C 0x8f1d en_vuelo = 0
+C 0x8f20 en vuelo
+C 0x8f23 activo_1 = 0
+C 0x8f26 activo 1
+C 0x8f29 activo_2 = 0
+C 0x8f2c activo 2
+C 0x8f2f boton = 0
+C 0x8f32 boton
+C 0x8f35 tecla_pausa = [teclas_partido].b
+C 0x8f3b tecla pausa
+C 0x8f3e tecla_velocidad = [0xB824 + 1].b
+C 0x8f44 0xB824 + 1
+C 0x8f48 tecla velocidad
+C 0x8f4b mandos_1 = 0xB83A
+C 0x8f4e mandos 1
+C 0x8f51 mandos_2 = 0xB83F
+C 0x8f54 mandos 2
+C 0x8f57 el mapa del campo y las fichas de 16 x 16
+C 0x8f5a p1
+C 0x8f5d p2 = 0x4BE3
+C 0x8f60 p2
+C 0x8f63 23 fichas de ancho
+C 0x8f65 p3
+C 0x8f68 p5 = 1
+C 0x8f6a p5
+C 0x8f6d p1 el mapa, p2 las fichas y p3 el ancho: lo escribe dentro de la rutina que monta el campo
+C 0x8f70 el saque 15: de centro, el equipo 1
+C 0x8f72 saque
+C 0x8f75 goles_2 = goles_2 - 1
+C 0x8f7b goles 2
+C 0x8f7e si en_prorroga = 0...
+C 0x8f82 si no, a coloca_el_balon
+C 0x8f85 los minutos elegidos
+C 0x8f89 minutos parte
+C 0x8f8d un segundo de propina
+C 0x8f93 0xBE05 + 1
+C 0x8f9b antes_y = 242
+C 0x8f9d antes y
+C 0x8fa0 antes_x = 88
+C 0x8fa2 antes x
+C 0x8fa5 meta_y = antes_y
+C 0x8fa8 meta y
+C 0x8fab p8 = antes_x
+C 0x8fae p8
+C 0x8fb1 p6 = saque
+C 0x8fb4 p6
+C 0x8fb7 p4 = camiseta_1
+C 0x8fba p4
+C 0x8fbd p5 = camiseta_2
+C 0x8fc0 p5
+C 0x8fc6 la formacion dice a quien se maneja en cada equipo
+C 0x8fca activo 1
+C 0x8fcd activo_2 = [j + 1]
+C 0x8fd5 activo 2
+C 0x8fd8 dueno = p_saca
+C 0x8fdb dueno
+C 0x8fde en_vuelo = 0
+C 0x8fe1 en vuelo
+C 0x8fe4 saque = 0
+C 0x8fe6 saque
+C 0x8fe9 falta = 0
+C 0x8feb falta
+C 0x8fee portero_1 = 88
+C 0x8ff0 portero 1
+C 0x8ff3 portero_2 = 88
+C 0x8ff5 portero 2
+C 0x8ff8 dibujo_portero = 128
+C 0x8ffa dibujo portero
+C 0x8ffd saca = p_saca
+C 0x9000 saca
+C 0x9003 ultimo_equipo = p_saca
+C 0x9006 ultimo equipo
+C 0x9009 banda = p6
+C 0x900c banda
+C 0x900f gol = p7
+C 0x9012 gol
+C 0x9015 tras_gol = gol
+C 0x9018 tras gol
+C 0x901b de_corner = p_puerta
+C 0x901e de corner
+C 0x9021 de_corner_2 = p_puerta
+C 0x9024 de corner 2
+C 0x9027 penalti = p_penalti
+C 0x902a penalti
+C 0x902d camara_y = meta_y
+C 0x9030 camara y
+C 0x9033 camara_x = p8
+C 0x9036 camara x
+C 0x9039 balon_y = meta_y
+C 0x903c balon y
+C 0x903f balon_x = p8
+C 0x9042 balon x
+C 0x9045 el reloj anda
+C 0x904b 0xBE05 + 3
+C 0x9050 si gol = 1...
+C 0x9057 si no, a o_del_otro
+C 0x905a gol del equipo 1
+C 0x9060 goles 1
+C 0x9063 si gol = 2...
+C 0x906a si no, a gol_de_oro
+C 0x906d goles_2 = goles_2 + 1
+C 0x9073 goles 2
+C 0x9076 si en_prorroga <> 0...
+C 0x907a si no, a escribe_marcador
+C 0x907d si goles_2 <> goles_1...
+C 0x9081 goles 2
+C 0x9085 si no, a escribe_marcador
+C 0x908b gol = 0
+C 0x908d gol
+C 0x9090 p1 = goles_1
+C 0x9093 p1
+C 0x9096 p2 = goles_2
+C 0x9099 p2
+C 0x909c si parte = 1...
+C 0x90a3 si no, a pone_los_goles
+C 0x90a6 en la segunda parte los equipos han cambiado de sitio y el marcador no
+C 0x90a9 p2
+C 0x90ac p1 = goles_2
+C 0x90af p1
+C 0x90b2 [0xB823] = 5
+C 0x90b9 posicion = columna 25, fila 13
+C 0x90bf posicion
+C 0x90c3 escribe_byte(a=p1)
+C 0x90c9 escribe ":"
+C 0x90ce escribe_byte(a=p2)
+C 0x90d4 [0xB823] = 0
+C 0x90db fin del tiempo: se cambia de campo
+C 0x90e2 en prorroga
+C 0x90ee si no, a sigue_la_parte
+C 0x90f1 avisado_tiempo = 0
+C 0x90f3 avisado tiempo
+C 0x90f6 espera(a=200)
+C 0x90fe el bucle del partido
+C 0x9104 i = 1
+C 0x9107 i
+C 0x910a fin_i = 10 + 1
+C 0x910e fin i
+C 0x9111 espera(a=20)
+C 0x9116 los minutos y los segundos que quedan, en la fila 2, columna 25
+C 0x9119 i = i + 1
+C 0x911d i
+C 0x9120 si i >= fin_i...
+C 0x9127 si no, a espera_un_poco
+C 0x912d p1 = goles_1
+C 0x9130 p1
+C 0x9133 goles_1 = goles_2
+C 0x9136 goles 1
+C 0x9139 goles_2 = p1
+C 0x913c goles 2
+C 0x913f p1 = equipo_1
+C 0x9142 p1
+C 0x9145 equipo_1 = equipo_2
+C 0x9148 equipo 1
+C 0x914b equipo_2 = p1
+C 0x914e equipo 2
+C 0x9151 p1 = camiseta_1
+C 0x9154 p1
+C 0x9157 camiseta_1 = camiseta_2
+C 0x915a camiseta 1
+C 0x915d camiseta_2 = p1
+C 0x9160 camiseta 2
+C 0x9163 p1 = mandos_1
+C 0x9166 p1
+C 0x9169 mandos_1 = mandos_2
+C 0x916c mandos 1
+C 0x916f mandos_2 = p1
+C 0x9172 mandos 2
+C 0x9175 parte = parte + 1
+C 0x917b parte
+C 0x917e si maquinas - 1 <= 1...
+C 0x9183 maquinas - 1
+C 0x9188 si no, a y_la_otra_parte
+C 0x918b y quien lleva cada uno
+C 0x9191 maquinas
+C 0x9194 si parte <= 1...
+C 0x919b si no, a fin_de_los_90
+C 0x91a1 p7 = goles_1
+C 0x91a4 p7
+C 0x91a7 p8 = goles_2
+C 0x91aa p8
+C 0x91ad si hay_prorroga = 0...
+C 0x91b1 si no, a hay_empate
+C 0x91b7 si hay_prorroga <> 0...
+C 0x91bb si no, a a_la_prorroga
+C 0x91be si p8 <> p7...
+C 0x91c2 p8
+C 0x91c6 si no, a a_la_prorroga
+C 0x91cc p1 = 6
+C 0x91ce p1
+C 0x91d1 p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x91d4 espera(a=200)
+C 0x91d9 en_prorroga = 1
+C 0x91db en prorroga
+C 0x91de parada = 0
+C 0x91e0 parada
+C 0x91e3 cuadro_parada = 0
+C 0x91e5 cuadro parada
+C 0x91e8 lo_tiene_portero = 0
+C 0x91ea lo tiene portero
+C 0x91f0 p1 = devuelve
+C 0x91f3 p1
+C 0x91f7 sigue al balon, un cuarto de lo que le falta por cuadro
+C 0x91fa si tecla(tecla_pausa) = 0...
+C 0x91fd tecla(tecla_pausa)
+C 0x9201 si no, a suelta_pausa
+C 0x9204 la pausa
+C 0x920a pausa
+C 0x920d [0xBE05 + 3] = 0
+C 0x9213 0xBE05 + 3
+C 0x9218 si tecla(tecla_pausa) = 0...
+C 0x921b tecla(tecla_pausa)
+C 0x921f si no, a 0x9225
+C 0x9225 si tecla(tecla_velocidad) = 0...
+C 0x9228 tecla(tecla_velocidad)
+C 0x922c si no, a suelta_velocidad
+C 0x922f de 1 a 2 y al reves
+C 0x9231 velocidad
+C 0x9236 velocidad
+C 0x9239 p1 = 7
+C 0x923b p1
+C 0x923e p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9241 [0xB823] = 0
+C 0x9248 posicion = columna 20, fila 20
+C 0x924e posicion
+C 0x9252 escribe_byte(a=velocidad)
+C 0x9258 p1 = 0
+C 0x925b p1
+C 0x925e p2 = 0x4708
+C 0x9261 p2
+C 0x9264 p1 = lo que dura cada paso, p2 = los datos
+C 0x9267 espera(a=200)
+C 0x926c si tecla(tecla_velocidad) = 0...
+C 0x926f tecla(tecla_velocidad)
+C 0x9273 si no, a esta_en_pausa
+C 0x9279 si pausa <> 0...
+C 0x927d si no, a si_se_saca
+C 0x9280 [0xBE05 + 3] = 201
+C 0x9286 0xBE05 + 3
+C 0x928e si saca <> 0...
+C 0x9292 si no, a balon_suelto
+C 0x9295 vueltas_saque = vueltas_saque + 1
+C 0x9298 el que saca lleva el balon
+C 0x929b vueltas saque
+C 0x929e dueno = saca
+C 0x92a1 dueno
+C 0x92a4 altura = 0
+C 0x92a6 altura
+C 0x92a9 dibujo_balon = 104
+C 0x92ab dibujo balon
+C 0x92ae si dueno = 0...
+C 0x92b2 si no, a mueve_al_1
+C 0x92b5 un cuadro del chut: la altura sale de la lista de 0xB8E8
+C 0x92b8 fichas = 0xE164
+C 0x92bb fichas
+C 0x92be fichas_rival = 0xE1B4
+C 0x92c1 fichas rival
+C 0x92c4 mandos = mandos_1
+C 0x92c7 mandos
+C 0x92ca equipo = 1
+C 0x92cc equipo
+C 0x92cf hacia arriba
+C 0x92d1 ataca
+C 0x92d4 portero_y = 450
+C 0x92d7 portero y
+C 0x92da gol_y = 30 - 5
+C 0x92e3 gol y
+C 0x92e6 portero_x = portero_1
+C 0x92e9 portero x
+C 0x92ec portero_rival_x = portero_2
+C 0x92ef portero rival x
+C 0x92f2 camiseta = camiseta_1
+C 0x92f5 camiseta
+C 0x92f8 activo = activo_1
+C 0x92fb activo
+C 0x92fe activo_rival = activo_2
+C 0x9301 activo rival
+C 0x9304 los cinco jugadores y el portero
+C 0x9307 activo_1 = activo
+C 0x930a activo 1
+C 0x930d portero_1 = portero_x
+C 0x9310 portero 1
+C 0x9313 pose_portero_1 = dibujo_portero
+C 0x9316 pose portero 1
+C 0x9319 fichas = 0xE1B4
+C 0x931c fichas
+C 0x931f fichas_rival = 0xE164
+C 0x9322 fichas rival
+C 0x9325 mandos = mandos_2
+C 0x9328 mandos
+C 0x932b equipo = 2
+C 0x932d equipo
+C 0x9330 ataca = 4
+C 0x9332 ataca
+C 0x9335 portero_y = 30
+C 0x9338 portero y
+C 0x933b gol_y = 450 + 5
+C 0x9342 gol y
+C 0x9345 portero_x = portero_2
+C 0x9348 portero x
+C 0x934b portero_rival_x = portero_1
+C 0x934e portero rival x
+C 0x9351 camiseta = camiseta_2
+C 0x9354 camiseta
+C 0x9357 activo = activo_2
+C 0x935a activo
+C 0x935d activo_rival = activo_1
+C 0x9360 activo rival
+C 0x9363 los cinco jugadores y el portero
+C 0x9366 activo_2 = activo
+C 0x9369 activo 2
+C 0x936c portero_2 = portero_x
+C 0x936f portero 2
+C 0x9372 pose_portero_2 = dibujo_portero
+C 0x9375 pose portero 2
+C 0x9378 p_equipo_a = 255
+C 0x937a p equipo a
+C 0x937d si dueno <> 0...
+C 0x9382 si no, a 0x939B
+C 0x9385 p_equipo_a = equipo_1
+C 0x9388 p equipo a
+C 0x938b si dueno = 2...
+C 0x9392 si no, a 0x939B
+C 0x9395 p_equipo_a = equipo_2
+C 0x9398 p equipo a
+C 0x939b num = activo_1
+C 0x939e num
+C 0x93a1 si dueno = 2...
+C 0x93a8 si no, a escribe_nombre_y_reloj
+C 0x93ab num = activo_2
+C 0x93ae num
+C 0x93b1 p6 = saque
+C 0x93b4 p6
+C 0x93b7 num = el jugador y p_equipo_a = el pais: el nombre del que lleva el balon, en la fila 20 y la columna 8
+C 0x93ba los minutos y los segundos que quedan, en la fila 2, columna 25
+C 0x93bd si dibujo_balon <= 110...
+C 0x93c4 si no, a y_los_jugadores
+C 0x93ca primero el equipo que lleva el balon, para que quede debajo
+C 0x93cd p1 = p2 & 2 + 450 - 4
+C 0x93d7 p2 & 2
+C 0x93dc p2 & 2 + 450
+C 0x93e3 p1
+C 0x93e6 p2 = portero_1
+C 0x93e9 p2
+C 0x93ec p4 = 0
+C 0x93ef p4
+C 0x93f2 dibujo = pose_portero_1
+C 0x93f5 dibujo
+C 0x93f8 el numero dibujo de la tabla 0x55E8
+C 0x93fb p1 = 30 + 4
+C 0x9402 p1
+C 0x9405 p2 = portero_2
+C 0x9408 p2
+C 0x940b p4 = 128
+C 0x940e p4
+C 0x9411 dibujo = pose_portero_2
+C 0x9414 dibujo
+C 0x9417 el numero dibujo de la tabla 0x55E8
+C 0x941a si dibujo_balon > 110...
+C 0x9421 si no, a la_porteria_de_arriba
+C 0x9427 si camara_y <= 50...
+C 0x9431 si no, a la_porteria_de_abajo
+C 0x9434 dibujo = 120
+C 0x9437 dibujo
+C 0x943a p1 = 8
+C 0x943d p1
+C 0x9440 p2 = 68
+C 0x9443 p2
+C 0x9446 p4 = 0
+C 0x9449 p4
+C 0x944c el numero dibujo de la tabla 0x55E8
+C 0x944f si camara_y > 320...
+C 0x9459 si no, a vuelca
+C 0x945c dibujo = 120
+C 0x945f dibujo
+C 0x9462 p1 = 464
+C 0x9465 p1
+C 0x9468 p2 = 68
+C 0x946b p2
+C 0x946e p4 = 128
+C 0x9471 p4
+C 0x9474 el numero dibujo de la tabla 0x55E8
+C 0x9477 144 x 144 puntos del bufer al VDP: 18 filas de 18 caracteres, desde la fila 1 y la columna 5
+C 0x947a si [reloj_minutos] | avisado_tiempo = 0...
+C 0x9481 avisado tiempo
+C 0x948d si no, a se_acabo_el_tiempo
+C 0x9490 se avisa una vez
+C 0x9492 p1
+C 0x9495 p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9498 avisado_tiempo = 1
+C 0x949a avisado tiempo
+C 0x949d si [reloj_minutos] = 0...
+C 0x94a6 si no, a hay_que_sacar
+C 0x94a9 ni en la prorroga
+C 0x94ac saque
+C 0x94b0 penalti | saque
+C 0x94b1 en prorroga
+C 0x94b5 penalti | saque | en_prorroga
+C 0x94b7 si no, a hay_que_sacar
+C 0x94ba saque = 255
+C 0x94bc saque
+C 0x94bf si saque <> 0...
+C 0x94c3 si no, a otro_cuadro
+C 0x94c6 cuadros_fuera = cuadros_fuera + 1
+C 0x94cc cuadros fuera
+C 0x94cf si cuadros_fuera = 10...
+C 0x94d6 si no, a otro_cuadro
+C 0x94d9 cuadros_fuera = 0
+C 0x94db cuadros fuera
+C 0x94e2 detras = 0xE164
+C 0x94e5 detras
+C 0x94e8 delante = 0xE1B4
+C 0x94eb delante
+C 0x94ee si dueno = 1...
+C 0x94f5 si no, a los_dos_equipos
+C 0x94f8 detras = 0xE1B4
+C 0x94fb detras
+C 0x94fe delante = 0xE164
+C 0x9501 delante
+C 0x9504 ficha_i = detras
+C 0x9507 ficha i
+C 0x950a i = 1
+C 0x950c i
+C 0x950f fin_i = 2
+C 0x9511 fin i
+C 0x9514 num = 1
+C 0x9516 num
+C 0x9519 fin_num = 5
+C 0x951b fin num
+C 0x951e p1 = [ficha_i]
+C 0x9525 p1
+C 0x9528 p2 = [ficha_i + 2].b
+C 0x952e ficha_i + 2
+C 0x9532 p2
+C 0x9535 dibujo = [ficha_i + 3].b
+C 0x953b ficha_i + 3
+C 0x953f dibujo
+C 0x9542 p4 = [ficha_i + 4]
+C 0x9548 ficha_i + 4
+C 0x954a p4
+C 0x954d si camara_y >= p1 + 16...
+C 0x9554 los que no se ven: una flecha en el borde
+C 0x9555 camara y
+C 0x955b si no, a por_abajo
+C 0x955e p1 = camara_y - 4
+C 0x9567 p1
+C 0x956a dibujo = 132
+C 0x956d dibujo
+C 0x9570 si 1 = 3...
+C 0x957a si no, a por_abajo
+C 0x957d p1 = camara_y
+C 0x9580 p1
+C 0x9583 si camara_y + 136 < p1...
+C 0x9587 camara y
+C 0x958d camara_y + 136
+C 0x9591 si no, a por_la_izquierda
+C 0x9594 p1 = camara_y + 140
+C 0x959b p1
+C 0x959e dibujo = 132
+C 0x95a1 dibujo
+C 0x95a4 si 1 = 3...
+C 0x95ae si no, a por_la_izquierda
+C 0x95b1 p1 = camara_y + 141
+C 0x95b8 p1
+C 0x95bb si camara_x >= p2 + 8...
+C 0x95c1 p2 + 8
+C 0x95c3 camara x
+C 0x95c9 si no, a por_la_derecha
+C 0x95cc dibujo = 132
+C 0x95cf dibujo
+C 0x95d2 p2 = (camara_x + 0xFFFE) & 0xFFFF + 1
+C 0x95d8 camara_x + 0xFFFE
+C 0x95e0 (camara_x + 0xFFFE) & 0xFFFF
+C 0x95e6 p2
+C 0x95e9 si camara_x + 68 < p2...
+C 0x95ed camara x
+C 0x95f3 camara_x + 68
+C 0x95f7 si no, a pintalo
+C 0x95fa dibujo = 132
+C 0x95fd dibujo
+C 0x9600 p2 = (camara_x + 70) & 0xFFFF + 0
+C 0x9606 camara_x + 70
+C 0x960e (camara_x + 70) & 0xFFFF
+C 0x9614 p2
+C 0x9617 el numero dibujo de la tabla 0x55E8
+C 0x961a ficha_i = ficha_i + 16
+C 0x9621 ficha i
+C 0x9624 num = num + 1
+C 0x9628 si fin_num < num...
+C 0x962c si no, a pinta_uno
+C 0x962f ficha_i = delante
+C 0x9632 ficha i
+C 0x9635 i = i + 1
+C 0x9639 si fin_i < i...
+C 0x963d si no, a uno_a_uno
+C 0x9640 si en_vuelo = 0...
+C 0x9644 si no, a marca_donde_cae
+C 0x9648 p1 = cae_y + 8
+C 0x964f p1
+C 0x9652 p2 = cae_x + 4
+C 0x9659 p2
+C 0x965c dibujo = 132
+C 0x965f dibujo
+C 0x9662 p4 = 68
+C 0x9664 p4
+C 0x9667 si 1 < 3...
+C 0x966d si no, a pinta_cruz
+C 0x9670 dibujo = 134
+C 0x9673 dibujo
+C 0x9676 p4 = 0
+C 0x9678 p4
+C 0x967e dibujo_giro = [mando + tabla_giro]
+C 0x9681 tabla giro
+C 0x9685 mando + tabla_giro
+C 0x9687 dibujo giro
+C 0x968a si dibujo_giro = 255...
+C 0x9691 si no, a giro_bueno
+C 0x9694 dibujo_giro = giro_antes
+C 0x9697 dibujo giro
+C 0x969a giro_antes = dibujo_giro
+C 0x969d giro antes
+C 0x96a0 espejo = dibujo_giro & 128
+C 0x96a6 espejo
+C 0x96a9 dibujo_giro = dibujo_giro & 127
+C 0x96af dibujo giro
+C 0x96b2 p4 = camiseta + espejo
+C 0x96b5 espejo
+C 0x96ba p4
+C 0x96be p3 = [0x55E8 + dibujo] + 0x5670
+C 0x96c1 dibujo
+C 0x96c5 0x55E8 + dibujo
+C 0x96ca dibujos
+C 0x96ce p3
+C 0x96d1 p1 = linea, p2 = columna, p3 = el dibujo (lineas, bytes y datos: cada byte de mascara lleva detras el suyo), p4 bit 7: de abajo arriba; bits 0 y 6: camiseta del color del campo
+C 0x96d5 si balon_y - 1 > 480...
+C 0x96dc balon_y - 1
+C 0x96e5 si no, a dentro_a_lo_ancho
+C 0x96e9 si balon_x - 1 > 188...
+C 0x96ee balon_x - 1
+C 0x96f3 si no, a esta_en_el_aire
+C 0x96f7 si banda | lo_tiene_portero <> 0...
+C 0x96fa lo tiene portero
+C 0x96fe banda | lo_tiene_portero
+C 0x9700 si no, a con_sombra
+C 0x9704 si dibujo_balon > 110...
+C 0x970b si no, a el_balon
+C 0x970e p1 = dibujo_balon - 110 + balon_y
+C 0x9715 dibujo_balon - 110
+C 0x9717 balon y
+C 0x971c p1
+C 0x971f p2 = dibujo_balon - 110 + balon_x
+C 0x9726 dibujo_balon - 110
+C 0x9728 balon x
+C 0x972d p2
+C 0x9730 dibujo = 118
+C 0x9732 dibujo
+C 0x9735 p4 = 0
+C 0x9738 p4
+C 0x973b el numero dibujo de la tabla 0x55E8
+C 0x973e si dibujo_balon > 116...
+C 0x9745 si no, a el_balon
+C 0x9748 dibujo_balon = 116
+C 0x974a dibujo balon
+C 0x974d p1 = balon_y
+C 0x9750 p1
+C 0x9753 p2 = balon_x
+C 0x9756 p2
+C 0x9759 dibujo = dibujo_balon
+C 0x975c dibujo
+C 0x975f p4 = 0
+C 0x9762 p4
+C 0x9765 el numero dibujo de la tabla 0x55E8
+C 0x9769 altura = [vuelo]
+C 0x976d altura
+C 0x9770 si altura = 0...
+C 0x9777 si no, a sigue_volando
+C 0x977a en_vuelo = 0
+C 0x977c en vuelo
+C 0x9780 vuelo = vuelo + 1
+C 0x9787 vuelo
+C 0x978a dibujo_balon = 104 + altura
+C 0x978c altura
+C 0x9791 dibujo balon
+C 0x9794 si gol <> 0...
+C 0x9798 si no, a cuanto_avanza
+C 0x979b con un gol, el balon se queda dentro de la porteria
+C 0x979e mando = rumbo_balon
+C 0x97a1 mando
+C 0x97a4 paso_y = 8
+C 0x97a7 paso y
+C 0x97aa paso_x = 4
+C 0x97ad paso x
+C 0x97b0 si altura <= 2...
+C 0x97ba si no, a va_alto
+C 0x97bd paso_y = 4
+C 0x97c0 paso y
+C 0x97c3 paso_x = 2
+C 0x97c6 paso x
+C 0x97c9 si altura > 6...
+C 0x97d0 si no, a primer_cuadro
+C 0x97d3 paso_y = 16
+C 0x97d6 paso y
+C 0x97d9 paso_x = 8
+C 0x97db paso x
+C 0x97de si en_vuelo = 2...
+C 0x97e2 2: recien chutado
+C 0x97e5 si no, a si_cae_fuera_frena
+C 0x97e8 en_vuelo = 1
+C 0x97ea en vuelo
+C 0x97ed paso_y = 16
+C 0x97f0 paso y
+C 0x97f3 paso_x = 8
+C 0x97f5 paso x
+C 0x97f8 si balon_y - 40 > 392...
+C 0x97ff balon_y - 40
+C 0x9808 si no, a y_a_lo_ancho
+C 0x980b si cae_y - 24 > 432...
+C 0x9812 cae_y - 24
+C 0x981b si no, a y_a_lo_ancho
+C 0x981e paso_y = 4
+C 0x9821 paso y
+C 0x9824 paso_x = 2
+C 0x9827 paso x
+C 0x982a si balon_x - 15 > 227...
+C 0x9831 balon_x - 15
+C 0x983a si no, a cae_dentro
+C 0x983d si cae_x - 12 > 230...
+C 0x9842 cae_x - 12
+C 0x9847 si no, a cae_dentro
+C 0x984a paso_y = 4
+C 0x984d paso y
+C 0x9850 paso_x = 2
+C 0x9853 paso x
+C 0x9856 si cae_y - 24 > 432...
+C 0x985d cae_y - 24
+C 0x9866 si no, a en_corner
+C 0x9869 si cae_x - 60 <= 56...
+C 0x986e cae_x - 60
+C 0x9873 si no, a en_corner
+C 0x9876 si altura > 10...
+C 0x987d si no, a en_corner
+C 0x9880 altura = altura & 2 + 8
+C 0x9885 altura & 2
+C 0x9889 altura
+C 0x988c si de_corner_2 <> 0...
+C 0x9890 si no, a en_penalti
+C 0x9893 paso_y = paso_x
+C 0x9896 paso y
+C 0x9899 si penalti <> 0...
+C 0x989e si no, a lo_mueve
+C 0x98a1 paso_x = paso_x / 2
+C 0x98a9 paso x
+C 0x98af balon_y = balon_y + vel_y
+C 0x98b2 vel y
+C 0x98b7 balon y
+C 0x98ba si balon_y > 480...
+C 0x98c4 si no, a y_de_lado
+C 0x98c7 balon_y = 480
+C 0x98ca balon y
+C 0x98cd si vel_y es negativo...
+C 0x98d7 si no, a y_de_lado
+C 0x98da balon_y = 0
+C 0x98dd balon y
+C 0x98e0 balon_x = balon_x + vel_x
+C 0x98e3 vel x
+C 0x98e8 balon x
+C 0x98eb si balon_x > 190...
+C 0x98f2 si no, a mira_si_sale
+C 0x98f5 balon_x = 190
+C 0x98f7 balon x
+C 0x98fa si vel_x > 128...
+C 0x9901 si no, a mira_si_sale
+C 0x9904 balon_x = 0
+C 0x9906 balon x
+C 0x990c si balon_y - 10 > 460...
+C 0x9913 balon_y - 10
+C 0x991c si no, a y_en_los_lados
+C 0x991f rumbo_balon = rumbo_balon ^ 12
+C 0x9925 rumbo balon
+C 0x9928 si balon_x - 71 > 34...
+C 0x992d balon_x - 71
+C 0x9932 si no, a fin_del_rebote
+C 0x9935 rumbo_balon = rumbo_balon ^ 3
+C 0x993b rumbo balon
+C 0x993f si banda <> 0...
+C 0x9943 si no, a a_los_pies_del_jugador
+C 0x9946 balon_y = y
+C 0x9949 balon y
+C 0x994c balon_x = x
+C 0x994f balon x
+C 0x9953 en_vuelo = 0
+C 0x9955 en vuelo
+C 0x9958 si saca <> 0...
+C 0x995c si no, a limpia_marcas
+C 0x995f altura = 0
+C 0x9961 altura
+C 0x9964 si saca = 0...
+C 0x9968 si no, a que_lado
+C 0x996b de_corner_2 = 0
+C 0x996d de corner 2
+C 0x9970 si cuadros_fuera = 0...
+C 0x9974 si no, a que_lado
+C 0x9977 penalti = 0
+C 0x9979 penalti
+C 0x997c giro = mando + mando
+C 0x997f mando
+C 0x9984 giro
+C 0x9987 si saca <> 0...
+C 0x998c si no, a sitio_segun_giro
+C 0x998f giro = ataca + ataca
+C 0x9992 ataca
+C 0x9997 giro
+C 0x999a si de_corner <> 0...
+C 0x999f si no, a sitio_segun_giro
+C 0x99a2 giro = (mando + mando) & 6
+C 0x99a5 mando
+C 0x99ad giro
+C 0x99b0 a_los_pies = giro - 2
+C 0x99b6 a los pies
+C 0x99b9 si accion = 3...
+C 0x99bd 3: entra al suelo
+C 0x99c3 si no, a segun_la_accion
+C 0x99c6 a_los_pies = giro + 78
+C 0x99cc a los pies
+C 0x99cf si accion = 1...
+C 0x99d3 1: se para
+C 0x99d6 si no, a pone_el_balon
+C 0x99d9 a_los_pies = cuadro * 20 + giro - 2
+C 0x99de cuadro * 20
+C 0x99e1 giro
+C 0x99e5 cuadro * 20 + giro
+C 0x99e9 a los pies
+C 0x99ec si accion = 3...
+C 0x99f0 3: entra al suelo
+C 0x99f6 si no, a pone_el_balon
+C 0x99f9 a_los_pies = giro + 78
+C 0x99ff a los pies
+C 0x9a02 balon_x = [0xB8E7 + a_los_pies] + x - 16
+C 0x9a05 a los pies
+C 0x9a09 0xB8E7 + a_los_pies
+C 0x9a0b x
+C 0x9a0f [0xB8E7 + a_los_pies] + x
+C 0x9a13 balon x
+C 0x9a16 balon_y = [0xB8E7 + a_los_pies + 1].b + y - 16
+C 0x9a19 a los pies
+C 0x9a1d 0xB8E7 + a_los_pies
+C 0x9a21 0xB8E7 + a_los_pies + 1
+C 0x9a25 y
+C 0x9a29 [0xB8E7 + a_los_pies + 1].b + y
+C 0x9a30 balon y
+C 0x9a33 conduce = 0
+C 0x9a35 conduce
+C 0x9a38 si vel_y + vel_x <> 0...
+C 0x9a3b vel x
+C 0x9a3f vel_y + vel_x
+C 0x9a42 si no, a mira_fuera
+C 0x9a45 da un botecito
+C 0x9a4a altura + 2
+C 0x9a4e altura
+C 0x9a51 conduce = 1
+C 0x9a53 conduce
+C 0x9a56 si cuadro_parada > 10...
+C 0x9a5d si no, a nadie_lo_saca
+C 0x9a63 si banda | parada <> 0...
+C 0x9a66 parada
+C 0x9a6a banda | parada
+C 0x9a6c si no, a sigue_en_juego
+C 0x9a70 dibujo_balon = 104 + altura
+C 0x9a72 altura
+C 0x9a77 dibujo balon
+C 0x9a7a balon_vx = vel_x
+C 0x9a7d balon vx
+C 0x9a80 balon_vy = vel_y
+C 0x9a83 balon vy
+C 0x9a86 si falta <> 0...
+C 0x9a8a si no, a si_no_hay_saque
+C 0x9a90 si saque <> 0...
+C 0x9a94 si no, a linea_de_gol
+C 0x9a98 si balon_y - 22 > 435...
+C 0x9a9f balon_y - 22
+C 0x9aa8 si no, a linea_de_banda
+C 0x9ab1 si balon_x - 11 > 154...
+C 0x9ab8 balon_x - 11
+C 0x9ac1 si no, a recuerda_donde
+C 0x9ac4 FUERA
+C 0x9ac7 p1
+C 0x9aca p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9ad0 antes_x = balon_x
+C 0x9ad3 antes x
+C 0x9ad6 antes_y = balon_y
+C 0x9ad9 antes y
+C 0x9add saque = 6
+C 0x9adf saque
+C 0x9ae2 si balon_y > 242...
+C 0x9aec si no, a de_que_lado
+C 0x9aef saque = 8
+C 0x9af1 saque
+C 0x9af4 si balon_x > 88...
+C 0x9afb si no, a saca_de_banda
+C 0x9afe saque = saque + 1
+C 0x9b04 saque
+C 0x9b0a si balon_x - 62 > 52...
+C 0x9b11 balon_x - 62
+C 0x9b1a si no, a a_la_altura_de_la_porteria
+C 0x9b20 p2 = dueno
+C 0x9b23 p2
+C 0x9b26 dueno = 0
+C 0x9b28 dueno
+C 0x9b2b si antes_x - 70 > 36...
+C 0x9b32 antes_x - 70
+C 0x9b3b si no, a es_gol
+C 0x9b41 gol = (balon_y + 1) / 256 + 1
+C 0x9b47 balon_y + 1
+C 0x9b4b (balon_y + 1) / 256
+C 0x9b52 gol
+C 0x9b55 p1 = 2
+C 0x9b57 p1
+C 0x9b5a G O O O L
+C 0x9b5d saque = (balon_y / 242) * 14 + 1
+C 0x9b63 balon_y / 242
+C 0x9b69 (balon_y / 242) * 14
+C 0x9b70 saque
+C 0x9b73 el rugido
+C 0x9b75 p1
+C 0x9b78 p2 = 0x4658
+C 0x9b7b p2
+C 0x9b7e p1 = lo que dura cada paso, p2 = los datos
+C 0x9b81 si rumbo_balon & 3 = 0...
+C 0x9b86 rumbo_balon & 3
+C 0x9b88 si no, a fin_del_gol
+C 0x9b8b se para en la red
+C 0x9b91 rumbo balon
+C 0x9b95 si equipo = p2...
+C 0x9b99 equipo
+C 0x9b9d si no, a rebota
+C 0x9ba0 al que lo ha tirado se le quita el susto
+C 0x9ba6 ficha + 7
+C 0x9bab [ficha + 7+1] = 0
+C 0x9baf [ficha + 7+1+1] = 5
+C 0x9bb3 rumbo_balon = rumbo_balon ^ 12
+C 0x9bb9 rumbo balon
+C 0x9bbc balon_y = antes_y - balon_vy
+C 0x9bbf balon vy
+C 0x9bc6 balon y
+C 0x9bc9 si nivel > 4...
+C 0x9bd0 si no, a suena_el_poste
+C 0x9bd3 con dificultad 5 o mas, los tiros del ordenador al palo entran un poco mas hacia dentro
+C 0x9bd6 maquinas
+C 0x9bda ultimo_equipo & maquinas
+C 0x9bdc si no, a suena_el_poste
+C 0x9bdf rumbo_balon = rumbo_balon ^ 15
+C 0x9be5 rumbo balon
+C 0x9be8 balon_y = antes_y + balon_vy + balon_vy
+C 0x9beb balon vy
+C 0x9bef antes_y + balon_vy
+C 0x9bf0 balon vy
+C 0x9bf5 balon y
+C 0x9bf8 balon_x = antes_x - balon_vx - balon_vx - balon_vx
+C 0x9bfb balon vx
+C 0x9bff antes_x - balon_vx
+C 0x9c00 balon vx
+C 0x9c04 antes_x - balon_vx - balon_vx
+C 0x9c05 balon vx
+C 0x9c0a balon x
+C 0x9c0d p1 = 0
+C 0x9c10 p1
+C 0x9c13 p2 = 0x4649
+C 0x9c16 p2
+C 0x9c19 p1 = lo que dura cada paso, p2 = los datos
+C 0x9c1d si balon_y > 242...
+C 0x9c27 si no, a arriba_igual
+C 0x9c2a si ultimo_equipo = 1...
+C 0x9c31 si no, a arriba_igual
+C 0x9c37 si balon_y <= 242...
+C 0x9c41 si no, a a_puerta
+C 0x9c44 si ultimo_equipo = 2...
+C 0x9c4b si no, a a_puerta
+C 0x9c54 si antes_x - 36 > 100...
+C 0x9c59 antes_x - 36
+C 0x9c5e si no, a en_el_centro
+C 0x9c64 si falta = 1...
+C 0x9c6b si no, a o_en_la_otra
+C 0x9c6e si antes_y > 380...
+C 0x9c78 si no, a o_en_la_otra
+C 0x9c7e si falta = 2...
+C 0x9c85 si no, a es_falta
+C 0x9c88 si antes_y <= 104...
+C 0x9c92 si no, a es_falta
+C 0x9c98 falta = 0
+C 0x9c9a falta
+C 0x9c9d p1 = 3
+C 0x9ca0 p1
+C 0x9ca3 p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9ca6 saque = (antes_y / 242) * 2 + 11
+C 0x9cac antes_y / 242
+C 0x9cb2 (antes_y / 242) * 2
+C 0x9cb9 saque
+C 0x9cbf falta = 0
+C 0x9cc1 falta
+C 0x9cc4 p1 = 4
+C 0x9cc7 p1
+C 0x9cca p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9ccd saque = 10
+C 0x9cd0 saque
+C 0x9cd3 el reloj se para
+C 0x9cd9 0xBE05 + 3
+C 0x9ce1 p1 = 1
+C 0x9ce4 p1
+C 0x9ce7 p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9cea saque = ultimo_equipo + ultimo_equipo
+C 0x9ced ultimo equipo
+C 0x9cf2 saque
+C 0x9cf5 si balon_x > 88...
+C 0x9cfc si no, a y_es_de_quien
+C 0x9cff saque = saque + 1
+C 0x9d05 saque
+C 0x9d0b saque = 4
+C 0x9d0d saque
+C 0x9d10 p1 = 5
+C 0x9d13 p1
+C 0x9d16 p1 = cual: TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA o VELOCIDAD
+C 0x9d19 si balon_x > 88...
+C 0x9d20 si no, a corner_para_el_1
+C 0x9d23 saque = saque + 1
+C 0x9d29 saque
+C 0x9d2c si ultimo_equipo = 2...
+C 0x9d33 si no, a fin_del_corner
+C 0x9d36 saque = saque + 12
+C 0x9d3c saque
+C 0x9d40 si ultimo_equipo = 2...
+C 0x9d47 si no, a fin_del_saque
+C 0x9d4a saque = saque + 14
+C 0x9d50 saque
+C 0x9d54 el jugador mas cerca del balon, o de donde va a caer
+C 0x9d57 la linea del rival mas adelantado, para no pasarse
+C 0x9d5a ficha = fichas
+C 0x9d5d ficha
+C 0x9d60 num = 1
+C 0x9d62 num
+C 0x9d65 fin_num = 5
+C 0x9d67 fin num
+C 0x9d6a si es_demo <> 0...
+C 0x9d6f si no, a mira_abandonar
+C 0x9d72 en la demostracion, el espacio vuelve al menu
+C 0x9d74 tecla(64)
+C 0x9d78 si no, a mira_abandonar
+C 0x9d7b tabla de saltos de esta mitad
+C 0x9d7e si tecla(0) = 0...
+C 0x9d80 tecla(0)
+C 0x9d84 si no, a mira_pausa
+C 0x9d87 si tecla(63) = 0...
+C 0x9d89 tecla(63)
+C 0x9d8d si no, a mira_pausa
+C 0x9d90 [0xBE05 + 3] = 201
+C 0x9d96 0xBE05 + 3
+C 0x9d9e [0xBE05 + 3] = 0
+C 0x9da4 0xBE05 + 3
+C 0x9da9 si tecla(tecla_pausa) = 0...
+C 0x9dac tecla(tecla_pausa)
+C 0x9db0 si no, a suelta_la_pausa
+C 0x9db3 pausa = pausa ^ 1
+C 0x9db9 pausa
+C 0x9dbc si tecla(tecla_pausa) = 0...
+C 0x9dbf tecla(tecla_pausa)
+C 0x9dc3 si no, a saca_su_ficha
+C 0x9dc9 ficha_y = [ficha]
+C 0x9dd0 ficha y
+C 0x9dd3 ficha_x = [ficha + 2]
+C 0x9dd9 ficha + 2
+C 0x9ddb ficha x
+C 0x9dde ficha_mando = [ficha + 5]
+C 0x9de4 ficha + 5
+C 0x9de6 ficha mando
+C 0x9de9 giro_antes = [ficha + 6]
+C 0x9def ficha + 6
+C 0x9df1 giro antes
+C 0x9df4 cuadro = [ficha + 7]
+C 0x9dfa ficha + 7
+C 0x9dfc cuadro
+C 0x9dff fuerza = [ficha + 8]
+C 0x9e05 ficha + 8
+C 0x9e07 fuerza
+C 0x9e0a accion = [ficha + 9]
+C 0x9e10 ficha + 9
+C 0x9e12 accion
+C 0x9e15 ficha_vx = [ficha + 10]
+C 0x9e1b ficha + 10
+C 0x9e1d ficha vx
+C 0x9e20 ficha_vy = [ficha + 11]
+C 0x9e26 ficha + 11
+C 0x9e2b ficha vy
+C 0x9e2e y = ficha_y
+C 0x9e31 y
+C 0x9e34 x = ficha_x
+C 0x9e37 x
+C 0x9e3a mando = ficha_mando
+C 0x9e3d mando
+C 0x9e40 vel_y = ficha_vy
+C 0x9e43 vel y
+C 0x9e46 vel_x = ficha_vx
+C 0x9e49 vel x
+C 0x9e4c boton = 0
+C 0x9e4e boton
+C 0x9e51 si equipo <> saca...
+C 0x9e55 equipo
+C 0x9e59 si no, a no_saca
+C 0x9e5f si activo <> num...
+C 0x9e63 activo
+C 0x9e67 si no, a es_el_que_saca
+C 0x9e6d accion = 7
+C 0x9e6f accion
+C 0x9e72 altura = 0
+C 0x9e74 altura
+C 0x9e77 si de_corner <> 0...
+C 0x9e7b si no, a saca_con_la_mano
+C 0x9e7e accion = 6
+C 0x9e80 accion
+C 0x9e83 si banda <> 0...
+C 0x9e87 si no, a ya_se_sabe
+C 0x9e8a accion = banda + 7
+C 0x9e90 accion
+C 0x9e99 posicion = columna 7, fila 6
+C 0x9e9f posicion
+C 0x9ea3 escribe " a abandonar"
+C 0x9eb3 posicion = columna 7, fila 12
+C 0x9eb9 posicion
+C 0x9ebd escribe " c Continuar "
+C 0x9ed1 si tecla(22) = 0...
+C 0x9ed3 tecla(22)
+C 0x9ed7 si no, a mira_c
+C 0x9eda A: al menu principal
+C 0x9edd si tecla(24) = 0...
+C 0x9edf tecla(24)
+C 0x9ee3 si no, a ninguna_de_las_dos
+C 0x9eed paso_y = velocidad + velocidad + velocidad + velocidad
+C 0x9ef0 velocidad
+C 0x9ef5 velocidad
+C 0x9ef9 velocidad + velocidad + velocidad
+C 0x9efa velocidad
+C 0x9eff paso y
+C 0x9f02 paso_x = velocidad + velocidad
+C 0x9f05 velocidad
+C 0x9f0a paso x
+C 0x9f0d si equipo = saca...
+C 0x9f11 equipo
+C 0x9f15 si no, a si_no_juega
+C 0x9f18 dueno = equipo
+C 0x9f1b dueno
+C 0x9f1e paso_y = 0
+C 0x9f20 paso y
+C 0x9f23 paso_x = 0
+C 0x9f25 paso x
+C 0x9f28 si parada | gol <> 0...
+C 0x9f2b gol
+C 0x9f2f parada | gol
+C 0x9f31 si no, a segun_lo_que_hace
+C 0x9f37 si accion > 0...
+C 0x9f3b 0: corre
+C 0x9f3e si no, a saca_el_otro
+C 0x9f44 si 3 - equipo = saca...
+C 0x9f4a equipo
+C 0x9f4e 3 - equipo
+C 0x9f50 si no, a esperan_al_saque
+C 0x9f53 p4 = camiseta
+C 0x9f56 p4
+C 0x9f5c si saca | cuadros_fuera <> 0...
+C 0x9f5f cuadros fuera
+C 0x9f63 saca | cuadros_fuera
+C 0x9f65 si no, a corre
+C 0x9f68 si activo <> num...
+C 0x9f6c activo
+C 0x9f70 si no, a corre
+C 0x9f76 que mando lleva, segun quien ha tocado el balon el ultimo
+C 0x9f79 si vel_y | vel_x <> 0...
+C 0x9f7c vel x
+C 0x9f88 si no, a se_ha_parado
+C 0x9f8b si accion = 0...
+C 0x9f8f si no, a se_ha_parado
+C 0x9f92 accion = 1
+C 0x9f94 accion
+C 0x9f97 si accion <> 0...
+C 0x9f9b si no, a quieto
+C 0x9f9e cuadro = 0
+C 0x9fa0 cuadro
+C 0x9fa6 vel_x = 0
+C 0x9fa8 vel x
+C 0x9fab vel_y = 0
+C 0x9fae vel y
+C 0x9fb1 mando = ficha_mando
+C 0x9fb4 mando
+C 0x9fb7 tabla_giro = 0xB864
+C 0x9fba tabla giro
+C 0x9fbd dibujo = [0xB89F + 1]
+C 0x9fc3 0xB89F + 1
+C 0x9fc5 dibujo
+C 0x9fcb si accion <> 1...
+C 0x9fcf 1: se para
+C 0x9fd2 si no, a a_medio_camino
+C 0x9fd5 accion = 1
+C 0x9fd7 accion
+C 0x9fda cuadro = 0
+C 0x9fdc cuadro
+C 0x9fdf meta_y = 480 - balon_y
+C 0x9fe2 balon y
+C 0x9fe9 meta y
+C 0x9fec p8 = x
+C 0x9fef p8
+C 0x9ff2 p1 = equipo - dueno
+C 0x9ff5 dueno
+C 0x9ffc p1
+C 0x9fff hL sin signo, en p1
+C 0xa002 p1 = p1 + 1
+C 0xa009 p1
+C 0xa00c paso_y = (p1 + p1 + p1 + p1) * velocidad
+C 0xa00f p1
+C 0xa014 p1
+C 0xa018 p1 + p1 + p1
+C 0xa019 p1
+C 0xa01d p1 + p1 + p1 + p1
+C 0xa01e velocidad
+C 0xa025 paso y
+C 0xa028 el mando que acerca a meta_y, p8
+C 0xa031 si parada | gol <> 0...
+C 0xa034 gol
+C 0xa038 parada | gol
+C 0xa03a si no, a de_que_equipo
+C 0xa03e si ultimo_equipo <> equipo...
+C 0xa042 ultimo equipo
+C 0xa046 si no, a ataca_su_equipo
+C 0xa052 mando_antes = mando
+C 0xa055 mando antes
+C 0xa058 si azar() & 7 = 0...
+C 0xa062 azar & 7
+C 0xa066 si no, a prueba_a_chutar
+C 0xa069 si maquinas & equipo <> 0...
+C 0xa06c equipo
+C 0xa070 maquinas & equipo
+C 0xa072 si no, a prueba_a_chutar
+C 0xa075 boton = 1
+C 0xa077 boton
+C 0xa07a mira si llega al balon y que hace con el
+C 0xa07d si chuta <> 0...
+C 0xa081 si no, a suelta_el_boton
+C 0xa084 accion = 2
+C 0xa086 accion
+C 0xa089 cuadro = 0
+C 0xa08b cuadro
+C 0xa08e si maquinas & equipo <> 0...
+C 0xa091 equipo
+C 0xa095 maquinas & equipo
+C 0xa097 si no, a mando_a_velocidades
+C 0xa09a boton = 0
+C 0xa09c boton
+C 0xa09f mando = [0xB844 + mando]
+C 0xa0a2 mando
+C 0xa0a6 0xB844 + mando
+C 0xa0a8 mando
+C 0xa0af si accion > 1...
+C 0xa0b3 1: se para
+C 0xa0b6 si no, a aun_se_mueve
+C 0xa0bc si activo = num...
+C 0xa0c0 activo
+C 0xa0c4 si no, a o_el_mas_cercano
+C 0xa0c7 que mando lleva, segun quien ha tocado el balon el ultimo
+C 0xa0cd si cercano = num...
+C 0xa0d1 cercano
+C 0xa0d5 si no, a sigue_andando
+C 0xa0d8 que mando lleva, segun quien ha tocado el balon el ultimo
+C 0xa0db y = y + vel_y
+C 0xa0de vel y
+C 0xa0e3 y
+C 0xa0e6 x = x + vel_x
+C 0xa0e9 vel x
+C 0xa0ee x
+C 0xa0f1 si activo = num...
+C 0xa0f5 activo
+C 0xa0f9 si no, a dibujo_parado
+C 0xa0fc si equipo & maquinas = 0...
+C 0xa0ff maquinas
+C 0xa103 equipo & maquinas
+C 0xa105 si no, a dibujo_parado
+C 0xa108 si lo_tiene_portero = 0...
+C 0xa10c si no, a dibujo_parado
+C 0xa115 tabla_giro = 0xB864
+C 0xa118 tabla giro
+C 0xa11b dibujo = [0xB89F + cuadro]
+C 0xa11e cuadro
+C 0xa122 0xB89F + cuadro
+C 0xa124 dibujo
+C 0xa127 si cuadro > 2...
+C 0xa12e si no, a lo_puede_parar
+C 0xa131 accion = 0
+C 0xa133 accion
+C 0xa136 si dueno <> 0...
+C 0xa13a si no, a 0xA140
+C 0xa140 alcance = 2
+C 0xa142 alcance
+C 0xa145 si ultimo_equipo = equipo...
+C 0xa149 ultimo equipo
+C 0xa14d si no, a alcance_normal
+C 0xa150 si ultimo_jugador <> num...
+C 0xa154 ultimo jugador
+C 0xa158 si no, a alcance_normal
+C 0xa15b alcance = 6
+C 0xa15d alcance
+C 0xa160 si en_vuelo = 0...
+C 0xa164 si no, a lo_intenta
+C 0xa167 alcance = 8
+C 0xa169 alcance
+C 0xa16c mira si llega al balon y que hace con el
+C 0xa16f si chuta <> 0...
+C 0xa173 si no, a no_llega
+C 0xa176 accion = 2
+C 0xa178 accion
+C 0xa17b cuadro = 0
+C 0xa17d cuadro
+C 0xa186 si accion > 2...
+C 0xa18a 2: chuta
+C 0xa18d si no, a dibujo_de_chut
+C 0xa193 tabla_giro = 0xB874
+C 0xa196 tabla giro
+C 0xa199 dibujo = 30
+C 0xa19b dibujo
+C 0xa19e si cuadro > 3...
+C 0xa1a5 si no, a sigue_en_ello
+C 0xa1a8 accion = 0
+C 0xa1aa accion
+C 0xa1b0 si accion > 3...
+C 0xa1b4 3: entra al suelo
+C 0xa1b7 si no, a la_entrada
+C 0xa1bd si equipo = dueno...
+C 0xa1c1 equipo
+C 0xa1c5 si no, a hasta_donde_llega
+C 0xa1cb p1 = 2
+C 0xa1cd p1
+C 0xa1d0 alcance = 10 - nivel
+C 0xa1d3 nivel
+C 0xa1da alcance
+C 0xa1dd si maquinas & equipo <> 0...
+C 0xa1e0 equipo
+C 0xa1e4 maquinas & equipo
+C 0xa1e6 si no, a con_el_balon_parado
+C 0xa1e9 p1 = 7 + nivel
+C 0xa1eb nivel
+C 0xa1f0 p1
+C 0xa1f3 a / 2, con signo, en p1
+C 0xa1f6 alcance = p1
+C 0xa1f9 alcance
+C 0xa1fc si conduce = 0...
+C 0xa200 si no, a ha_tocado
+C 0xa203 alcance = 4
+C 0xa205 alcance
+C 0xa208 si maquinas & equipo <> 0...
+C 0xa20b equipo
+C 0xa20f maquinas & equipo
+C 0xa211 si no, a ha_tocado
+C 0xa214 alcance = 20
+C 0xa216 alcance
+C 0xa219 dueno_antes = dueno
+C 0xa21c dueno antes
+C 0xa222 si lo_toca <> 0...
+C 0xa226 si no, a resbala
+C 0xa229 p1 = 0
+C 0xa22b p1
+C 0xa22e p2 = 0x4649
+C 0xa231 p2
+C 0xa234 p1 = lo que dura cada paso, p2 = los datos
+C 0xa237 dueno = equipo
+C 0xa23a dueno
+C 0xa23d altura = 0
+C 0xa23f altura
+C 0xa242 activo = num
+C 0xa245 activo
+C 0xa248 si 3 - equipo = dueno_antes...
+C 0xa24e equipo
+C 0xa252 3 - equipo
+C 0xa254 si no, a resbala
+C 0xa257 por detras o de frente, falta; de lado, no
+C 0xa25d y = ficha_y + vel_y + vel_y
+C 0xa260 vel y
+C 0xa264 ficha_y + vel_y
+C 0xa265 vel y
+C 0xa26a y
+C 0xa26d x = ficha_x + vel_x + vel_x
+C 0xa270 vel x
+C 0xa274 ficha_x + vel_x
+C 0xa275 vel x
+C 0xa27a x
+C 0xa27d el ordenador se levanta si se sale del campo
+C 0xa280 equipo
+C 0xa284 maquinas & equipo
+C 0xa286 si no, a dibujo_de_entrada
+C 0xa289 si y - 22 > 422...
+C 0xa290 y - 22
+C 0xa299 si no, a dibujo_de_entrada
+C 0xa29c y = ficha_y
+C 0xa29f y
+C 0xa2a2 accion = 0
+C 0xa2a4 accion
+C 0xa2a7 tabla_giro = 0xB874
+C 0xa2aa tabla giro
+C 0xa2ad dibujo = 40
+C 0xa2af dibujo
+C 0xa2b2 si cuadro > 3...
+C 0xa2b9 si no, a sigue_en_el_suelo
+C 0xa2bc accion = 0
+C 0xa2be accion
+C 0xa2c4 p1 = (activo_rival - 1) * 16 + fichas_rival
+C 0xa2cb activo_rival - 1
+C 0xa2d0 (activo_rival - 1) * 16
+C 0xa2d3 fichas rival
+C 0xa2d8 p1
+C 0xa2db si mando = [p1 + 5]...
+C 0xa2e4 mando
+C 0xa2e8 si no, a de_frente
+C 0xa2eb si cuadro <= 2...
+C 0xa2f2 si no, a de_frente
+C 0xa2f8 si [0xB854 + mando] <> [p1 + 5]...
+C 0xa301 mando contrario
+C 0xa304 mando
+C 0xa308 0xB854 + mando
+C 0xa30b si no, a la_pita
+C 0xa30f si maquinas & equipo <> 0...
+C 0xa312 equipo
+C 0xa316 maquinas & equipo
+C 0xa318 si no, a cae_el_rival
+C 0xa31b si nivel >= azar() & 7...
+C 0xa325 azar & 7
+C 0xa328 nivel
+C 0xa32e si no, a cae_el_rival
+C 0xa331 dueno = dueno_antes
+C 0xa334 dueno
+C 0xa338 [p1 + 7] = 0
+C 0xa33e p1 + 7
+C 0xa343 [p1 + 7+1] = 0
+C 0xa347 [p1 + 7+1+1] = 5
+C 0xa34b falta = equipo
+C 0xa34e falta
+C 0xa352 si accion > 4...
+C 0xa356 4: salta a rematar de cabeza
+C 0xa359 si no, a salta
+C 0xa35f si altura > 4...
+C 0xa366 si no, a dibujo_del_salto
+C 0xa369 boton = 1
+C 0xa36b boton
+C 0xa36e con el balon alto y cerca, lo remata
+C 0xa371 si lo_toca <> 0...
+C 0xa375 si no, a dibujo_del_salto
+C 0xa378 meta_y = gol_y
+C 0xa37b meta y
+C 0xa37e p8 = sin_uso_E42C
+C 0xa381 p8
+C 0xa384 hacia la porteria
+C 0xa387 fuerza = 8
+C 0xa389 fuerza
+C 0xa38c dibujo = 74
+C 0xa38e dibujo
+C 0xa391 dibujo_salto = 8
+C 0xa393 dibujo salto
+C 0xa396 si balon_x <= 88...
+C 0xa3a0 si no, a cuadro_del_salto
+C 0xa3a3 dibujo = 82
+C 0xa3a5 dibujo
+C 0xa3a8 dibujo_salto = 20
+C 0xa3aa dibujo salto
+C 0xa3ad dibujo = [0xB8A3 + cuadro - 1] + dibujo
+C 0xa3b0 cuadro
+C 0xa3b4 0xB8A3 + cuadro
+C 0xa3b9 0xB8A3 + cuadro - 1
+C 0xa3bc dibujo
+C 0xa3c1 dibujo
+C 0xa3c4 si cuadro > 4...
+C 0xa3cb si no, a hacia_donde_salta
+C 0xa3ce dibujo = dibujo_salto
+C 0xa3d1 dibujo
+C 0xa3d4 si cuadro > 12...
+C 0xa3db si no, a hacia_donde_salta
+C 0xa3de accion = 0
+C 0xa3e0 accion
+C 0xa3e3 cuadro = 0
+C 0xa3e5 cuadro
+C 0xa3e8 p4 = camiseta
+C 0xa3eb p4
+C 0xa3ee si equipo = 2...
+C 0xa3f2 2: el que ataca hacia abajo
+C 0xa3f5 si no, a fin_del_salto
+C 0xa3f8 p4 = camiseta | 128
+C 0xa404 p4
+C 0xa40a si accion > 5...
+C 0xa40e 5: en el suelo
+C 0xa411 si no, a dibujo_del_caido
+C 0xa417 tabla_giro = 0xB88F
+C 0xa41a tabla giro
+C 0xa41d dibujo = 66
+C 0xa41f dibujo
+C 0xa422 si cuadro > 2...
+C 0xa429 si no, a sigue_caido
+C 0xa42c dibujo = 68
+C 0xa42e dibujo
+C 0xa431 si cuadro > 8...
+C 0xa438 si no, a sigue_caido
+C 0xa43b dibujo = 66
+C 0xa43d dibujo
+C 0xa440 si cuadro > 9...
+C 0xa447 si no, a sigue_caido
+C 0xa44a accion = 0
+C 0xa44c accion
+C 0xa452 si accion > 6...
+C 0xa456 6: saca
+C 0xa459 si no, a apunta_con_el_mando
+C 0xa45f el ordenador, 20 cuadros; un jugador, hasta que quiera, pero a los 60 sale solo
+C 0xa462 si saca = 1...
+C 0xa469 si no, a apunta_el_2
+C 0xa46c mando = mando & 4
+C 0xa46f 4: abajo
+C 0xa472 mando
+C 0xa475 si saca = 2...
+C 0xa47c si no, a hacia_dentro
+C 0xa47f mando = mando & 8
+C 0xa482 8: arriba
+C 0xa485 mando
+C 0xa488 si balon_x <= 88...
+C 0xa48f si no, a o_al_reves
+C 0xa492 mando = mando | 1
+C 0xa498 mando
+C 0xa49b si balon_x > 88...
+C 0xa4a2 si no, a dibujo_del_que_saca
+C 0xa4a5 mando = mando | 2
+C 0xa4ab mando
+C 0xa4ae tabla_giro = 0xB864
+C 0xa4b1 tabla giro
+C 0xa4b4 dibujo = 2
+C 0xa4b6 dibujo
+C 0xa4bc si accion > 7...
+C 0xa4c0 7: saca en largo
+C 0xa4c3 si no, a solo_a_los_lados
+C 0xa4c9 el ordenador, 20 cuadros; un jugador, hasta que quiera, pero a los 60 sale solo
+C 0xa4cc mando = mando & 3 | ataca
+C 0xa4cf 3: de lado
+C 0xa4d2 ataca
+C 0xa4d7 mando
+C 0xa4da tabla_giro = 0xB864
+C 0xa4dd tabla giro
+C 0xa4e0 dibujo = 2
+C 0xa4e2 dibujo
+C 0xa4e8 si accion > 9...
+C 0xa4ec 9: saca de banda
+C 0xa4ef si no, a con_las_manos
+C 0xa4f5 el ordenador, 20 cuadros; un jugador, hasta que quiera, pero a los 60 sale solo
+C 0xa4f8 mando = mando & 12 | banda
+C 0xa4fb 12: de largo
+C 0xa4fd mando & 12
+C 0xa4fe banda
+C 0xa503 mando
+C 0xa506 tabla_giro = 0xB884
+C 0xa509 tabla giro
+C 0xa50c dibujo = 50
+C 0xa50e dibujo
+C 0xa514 tabla_giro = 0xB884
+C 0xa517 tabla giro
+C 0xa51a mando = ficha_mando & 12 + accion - 9
+C 0xa51f ficha_mando & 12
+C 0xa520 accion
+C 0xa524 ficha_mando & 12 + accion
+C 0xa528 mando
+C 0xa52b dibujo = 52
+C 0xa52d dibujo
+C 0xa530 si cuadro > 5...
+C 0xa537 si no, a y_se_queda
+C 0xa53a tabla_giro = 0xB864
+C 0xa53d tabla giro
+C 0xa540 dibujo = 2
+C 0xa542 dibujo
+C 0xa545 si cuadro > 10...
+C 0xa54c si no, a y_se_queda
+C 0xa54f accion = 0
+C 0xa551 accion
+C 0xa557 si equipo & maquinas <> 0...
+C 0xa55a maquinas
+C 0xa55e equipo & maquinas
+C 0xa560 si no, a lee_al_que_saca
+C 0xa563 si cuadro > 20...
+C 0xa56a si no, a lee_al_que_saca
+C 0xa570 si equipo & maquinas = 0...
+C 0xa573 maquinas
+C 0xa577 equipo & maquinas
+C 0xa579 si no, a se_acabo_la_espera
+C 0xa57f si cuadro > 60...
+C 0xa586 si no, a todavia_no
+C 0xa589 fuerza = 8
+C 0xa58b fuerza
+C 0xa58e boton = 0
+C 0xa590 boton
+C 0xa594 mando = [0xB844 + mando]
+C 0xa597 mando
+C 0xa59b 0xB844 + mando
+C 0xa59d mando
+C 0xa5a0 segun el mando que lleva; 255 es el de antes
+C 0xa5a3 dibujo = dibujo_giro + dibujo
+C 0xa5a6 dibujo
+C 0xa5ab dibujo
+C 0xa5ae si tras_gol <> 0...
+C 0xa5b2 si no, a si_no_se_mueve
+C 0xa5b5 si mando & 3 <> 0...
+C 0xa5b8 3: de lado
+C 0xa5bc si no, a si_no_se_mueve
+C 0xa5bf mando = mando & 3
+C 0xa5c2 3: de lado
+C 0xa5c5 mando
+C 0xa5c8 rumbo_balon = mando
+C 0xa5cb rumbo balon
+C 0xa5ce si mando = 0...
+C 0xa5d2 si no, a guarda_ficha
+C 0xa5d5 mando = ficha_mando
+C 0xa5d8 mando
+C 0xa5db cuadro = cuadro + 1
+C 0xa5e1 cuadro
+C 0xa5e4 con el boton apretado
+C 0xa5e8 si no, a suelta_y_chuta
+C 0xa5eb si activo = num...
+C 0xa5ef activo
+C 0xa5f3 si no, a suelta_y_chuta
+C 0xa5f6 la fuerza sube de dos en dos y da la vuelta al llegar a 15
+C 0xa5fb fuerza + 2
+C 0xa5ff fuerza
+C 0xa602 p3 = fuerza
+C 0xa605 p3
+C 0xa608 p1 = equipo
+C 0xa60b p1
+C 0xa60e k = parte
+C 0xa611 k
+C 0xa617 si boton = 0...
+C 0xa61b si no, a no_se_sale
+C 0xa61e si fuerza <> 0...
+C 0xa622 si no, a no_se_sale
+C 0xa625 suelta el boton: con el balon, chuta o pasa; sin el, entra al suelo
+C 0xa628 ha sacado de banda
+C 0xa62c si no, a no_se_sale
+C 0xa62f accion = banda + 9
+C 0xa635 accion
+C 0xa638 dibujo = dibujo + 2
+C 0xa63e dibujo
+C 0xa641 banda = 0
+C 0xa643 banda
+C 0xa646 cuadro = 0
+C 0xa648 cuadro
+C 0xa64b si 0xEA60 < y...
+C 0xa655 si no, a ni_de_lado
+C 0xa658 y = 0
+C 0xa65b y
+C 0xa65e si x > 200...
+C 0xa665 si no, a a_su_ficha
+C 0xa668 x = 0
+C 0xa66a x
+C 0xa66d [ficha].w = y
+C 0xa671 y
+C 0xa677 [ficha + 2] = x
+C 0xa67d ficha + 2
+C 0xa67f x
+C 0xa683 [ficha + 2+1] = dibujo
+C 0xa684 dibujo
+C 0xa688 [ficha + 2+1+1] = p4
+C 0xa689 p4
+C 0xa68d [ficha + 2+1+1+1] = mando
+C 0xa68e mando
+C 0xa692 [ficha + 2+1+1+1+1] = giro_antes
+C 0xa693 giro antes
+C 0xa697 [ficha + 2+1+1+1+1+1] = cuadro
+C 0xa698 cuadro
+C 0xa69c [ficha + 2+1+1+1+1+1+1] = fuerza
+C 0xa69d fuerza
+C 0xa6a1 [ficha + 2+1+1+1+1+1+1+1] = accion
+C 0xa6a2 accion
+C 0xa6a6 [ficha + 2+1+1+1+1+1+1+1+1] = vel_x
+C 0xa6a7 vel x
+C 0xa6ab [ficha + 11].w = vel_y
+C 0xa6b1 ficha + 11
+C 0xa6b3 vel y
+C 0xa6b9 si num <> activo...
+C 0xa6bd num
+C 0xa6c1 si no, a lleva_el_balon_o_no
+C 0xa6c7 si equipo <> dueno...
+C 0xa6cb equipo
+C 0xa6cf si no, a conduce_el_balon
+C 0xa6d2 los dos triangulos del que se maneja
+C 0xa6d8 ultimo_equipo = equipo
+C 0xa6db ultimo equipo
+C 0xa6de ultimo_jugador = num
+C 0xa6e1 ultimo jugador
+C 0xa6e4 rumbo_balon = mando
+C 0xa6e7 rumbo balon
+C 0xa6ea va por delante de los pies del que lo tiene
+C 0xa6f0 ficha = ficha + 16
+C 0xa6f7 ficha
+C 0xa6fa num = num + 1
+C 0xa6fe si fin_num < num...
+C 0xa702 si no, a mueve_jugador
+C 0xa705 y = portero_y
+C 0xa708 y
+C 0xa70b x = portero_x + 1
+C 0xa711 x
+C 0xa717 si activo = 6...
+C 0xa71b 6: el portero
+C 0xa71e si no, a suelta_al_portero
+C 0xa721 si equipo = dueno...
+C 0xa725 equipo
+C 0xa729 si no, a suelta_al_portero
+C 0xa72c balon_y = y
+C 0xa72f balon y
+C 0xa732 balon_x = x + 2
+C 0xa738 balon x
+C 0xa73b p4 = camiseta
+C 0xa73e p4
+C 0xa744 si activo = 6...
+C 0xa748 6: el portero
+C 0xa74b si no, a marca_al_portero
+C 0xa74e si penalti = 0...
+C 0xa752 si no, a marca_al_portero
+C 0xa755 activo = cercano
+C 0xa758 activo
+C 0xa75b si activo = 6...
+C 0xa75f 6: el portero
+C 0xa762 si no, a fin_del_equipo
+C 0xa765 p4 = camiseta
+C 0xa768 p4
+C 0xa76f parpadeo = parpadeo ^ 1
+C 0xa775 parpadeo
+C 0xa778 si parpadeo = 0...
+C 0xa77c si no, a pinta_marca
+C 0xa780 p1 = y + 3
+C 0xa787 p1
+C 0xa78a p2 = x - 6
+C 0xa793 p2
+C 0xa796 dibujo = 102
+C 0xa799 dibujo
+C 0xa79c p4 = p4 & 127
+C 0xa7a2 p4
+C 0xa7a5 el numero dibujo de la tabla 0x55E8
+C 0xa7a8 p2 = x + 10
+C 0xa7af p2
+C 0xa7b2 dibujo = 100
+C 0xa7b5 dibujo
+C 0xa7b8 el numero dibujo de la tabla 0x55E8
+C 0xa7bc si dueno = 0...
+C 0xa7c3 si no, a va_por_el_balon
+C 0xa7c6 el mas cercano va adonde va a caer
+C 0xa7ca cercano
+C 0xa7ce si no, a va_por_el_balon
+C 0xa7d1 si en_vuelo <> 0...
+C 0xa7d5 si no, a va_por_el_balon
+C 0xa7d8 si cae_y - 24 <= 432...
+C 0xa7df cae_y - 24
+C 0xa7e8 si no, a va_por_el_balon
+C 0xa7eb si cae_x - 12 <= 152...
+C 0xa7f0 cae_x - 12
+C 0xa7f5 si no, a va_por_el_balon
+C 0xa7f8 meta_y = cae_y
+C 0xa7fb meta y
+C 0xa7fe p8 = cae_x
+C 0xa801 p8
+C 0xa807 si dueno = 0...
+C 0xa80e si no, a los_demas
+C 0xa811 si cercano = num...
+C 0xa815 cercano
+C 0xa819 si no, a los_demas
+C 0xa81c meta_y = balon_y
+C 0xa81f meta y
+C 0xa822 p8 = balon_x
+C 0xa825 p8
+C 0xa82b si activo = num...
+C 0xa82f activo
+C 0xa833 si no, a remata
+C 0xa839 si boton <> 0...
+C 0xa83e si no, a se_coloca
+C 0xa841 si dueno = 0...
+C 0xa845 si no, a se_coloca
+C 0xa848 si altura > 2...
+C 0xa84f si no, a se_coloca
+C 0xa852 si accion <> 4...
+C 0xa856 4: salta a rematar de cabeza
+C 0xa859 si no, a se_coloca
+C 0xa85c si x - balon_x - balon_vx + 20 <= 40...
+C 0xa85f balon x
+C 0xa864 x - balon_x
+C 0xa866 balon vx
+C 0xa86b x - balon_x - balon_vx
+C 0xa870 x - balon_x - balon_vx + 20
+C 0xa878 si no, a se_coloca
+C 0xa87b si y - balon_y - balon_vy + 40 <= 80...
+C 0xa87e balon y
+C 0xa883 y - balon_y
+C 0xa885 balon vy
+C 0xa88a y - balon_y - balon_vy
+C 0xa88f y - balon_y - balon_vy + 40
+C 0xa897 si no, a se_coloca
+C 0xa89a accion = 4
+C 0xa89c accion
+C 0xa89f cuadro = 0
+C 0xa8a1 cuadro
+C 0xa8a4 si saca <> 0...
+C 0xa8a8 si no, a el_2
+C 0xa8ac si num = 2...
+C 0xa8b3 si no, a el_3
+C 0xa8b6 meta_y = balon_y + portero_y + portero_y + portero_y
+C 0xa8b9 portero y
+C 0xa8bd balon_y + portero_y
+C 0xa8be portero y
+C 0xa8c2 balon_y + portero_y + portero_y
+C 0xa8c3 portero y
+C 0xa8c8 meta y
+C 0xa8cb hL / 2, con signo, en p1
+C 0xa8ce hL / 2, con signo, en p1
+C 0xa8d1 meta_y = p1
+C 0xa8d4 meta y
+C 0xa8d7 p8 = balon_x + 88
+C 0xa8de p8
+C 0xa8e1 hL / 2, con signo, en p1
+C 0xa8e4 p8 = p1 - 2
+C 0xa8ed p8
+C 0xa8f3 si num = 3...
+C 0xa8fa si no, a el_4
+C 0xa8fd meta_y = balon_y + 8
+C 0xa904 meta y
+C 0xa907 p8 = 180 - balon_x
+C 0xa909 balon x
+C 0xa90e p8
+C 0xa914 si num = 4...
+C 0xa91b si no, a el_1_y_el_5
+C 0xa91e meta_y = balon_y + ultimo_rival
+C 0xa921 ultimo rival
+C 0xa926 meta y
+C 0xa929 hL / 2, con signo, en p1
+C 0xa92c meta_y = p1
+C 0xa92f meta y
+C 0xa932 p8 = x
+C 0xa935 p8
+C 0xa93b meta_y = balon_y + ultimo_rival + ultimo_rival + ultimo_rival
+C 0xa93e ultimo rival
+C 0xa943 ultimo rival
+C 0xa947 balon_y + ultimo_rival + ultimo_rival
+C 0xa948 ultimo rival
+C 0xa94d meta y
+C 0xa950 hL / 2, con signo, en p1
+C 0xa953 hL / 2, con signo, en p1
+C 0xa956 meta_y = p1
+C 0xa959 meta y
+C 0xa95c p8 = x
+C 0xa95f p8
+C 0xa965 si nivel <= 3...
+C 0xa96c si no, a quien_manda
+C 0xa96f si maquinas & equipo <> 0...
+C 0xa972 equipo
+C 0xa976 maquinas & equipo
+C 0xa978 si no, a quien_manda
+C 0xa97b si cuadro & 2 = 0...
+C 0xa980 cuadro & 2
+C 0xa982 si no, a quien_manda
+C 0xa985 con dificultad 3 o menos, el ordenador que lleva el balon va a la mitad cada dos cuadros
+C 0xa988 velocidad
+C 0xa98d paso y
+C 0xa990 paso_x = velocidad
+C 0xa993 paso x
+C 0xa996 si maquinas & equipo = 0...
+C 0xa999 equipo
+C 0xa99d maquinas & equipo
+C 0xa99f si no, a manda_el_ordenador
+C 0xa9a8 si activo = num...
+C 0xa9ac activo
+C 0xa9b0 si no, a presiona
+C 0xa9b3 si maquinas & equipo = 0...
+C 0xa9b6 equipo
+C 0xa9ba maquinas & equipo
+C 0xa9bc si no, a presiona
+C 0xa9c2 si activo = num...
+C 0xa9c6 activo
+C 0xa9ca si no, a ayuda
+C 0xa9cd meta_y = balon_y
+C 0xa9d0 meta y
+C 0xa9d3 p8 = balon_x
+C 0xa9d6 p8
+C 0xa9dc si cercano = num...
+C 0xa9e0 cercano
+C 0xa9e4 si no, a el_1_se_coloca
+C 0xa9e7 si d_activo >= d_cercano...
+C 0xa9eb d activo
+C 0xa9f1 si no, a el_1_se_coloca
+C 0xa9f4 si maquinas & equipo = 0...
+C 0xa9f7 equipo
+C 0xa9fb maquinas & equipo
+C 0xa9fd si no, a el_1_se_coloca
+C 0xaa00 meta_y = balon_y
+C 0xaa03 meta y
+C 0xaa06 p8 = balon_x
+C 0xaa09 p8
+C 0xaa0f si num = 1...
+C 0xaa16 si no, a y_el_5
+C 0xaa1c si num = 5...
+C 0xaa23 si no, a marca_a_su_par
+C 0xaa29 p4 = (6 - num) * 16 + fichas_rival
+C 0xaa2c num
+C 0xaa31 6 - num
+C 0xaa36 (6 - num) * 16
+C 0xaa39 fichas rival
+C 0xaa3e p4
+C 0xaa41 meta_y = [p4] + portero_y
+C 0xaa48 portero y
+C 0xaa4d meta y
+C 0xaa50 hL / 2, con signo, en p1
+C 0xaa53 meta_y = p1
+C 0xaa56 meta y
+C 0xaa59 p8 = [p4 + 2].b + 88
+C 0xaa5f p4 + 2
+C 0xaa67 p8
+C 0xaa6a hL / 2, con signo, en p1
+C 0xaa6d p8 = p1 + num + num + num - 12
+C 0xaa70 num
+C 0xaa74 p1 + num
+C 0xaa75 num
+C 0xaa79 p1 + num + num
+C 0xaa7a num
+C 0xaa7e p1 + num + num + num
+C 0xaa85 p8
+C 0xaa8b si saque <> 0...
+C 0xaa8f si no, a portero_en_juego
+C 0xaa93 si cuadro_parada <> 0...
+C 0xaa97 si no, a si_la_tiene
+C 0xaa9d si equipo = lo_tiene_portero...
+C 0xaaa1 equipo
+C 0xaaa5 si no, a no_en_un_saque
+C 0xaaab si saca <> 0...
+C 0xaaaf si no, a sigue_el_balon
+C 0xaab3 dibujo_portero = 128
+C 0xaab5 dibujo portero
+C 0xaab8 p8 = balon_x
+C 0xaabb p8
+C 0xaabe alcance = 3
+C 0xaac0 alcance
+C 0xaac3 si maquinas = 0...
+C 0xaaca si no, a segun_la_dificultad
+C 0xaacd alcance = 4
+C 0xaacf alcance
+C 0xaad2 si maquinas & equipo <> 0...
+C 0xaad5 equipo
+C 0xaad9 maquinas & equipo
+C 0xaadb si no, a en_el_penalti
+C 0xaade alcance = nivel
+C 0xaae1 alcance
+C 0xaae4 si nivel > 3...
+C 0xaaeb si no, a en_el_penalti
+C 0xaaee alcance = 3
+C 0xaaf0 alcance
+C 0xaaf3 si nivel > 4...
+C 0xaafa si no, a en_el_penalti
+C 0xaafd alcance = 4
+C 0xaaff alcance
+C 0xab02 si maquinas = 4...
+C 0xab09 si no, a en_el_penalti
+C 0xab0c alcance = 3
+C 0xab0e alcance
+C 0xab11 si penalti & equipo <> 0...
+C 0xab14 equipo
+C 0xab18 penalti & equipo
+C 0xab1a si no, a a_la_derecha_portero
+C 0xab1d en el penalti va a un lado u otro: el del ordenador, segun los segundos del reloj
+C 0xab20 si portero_x + alcance < p8...
+C 0xab24 portero x
+C 0xab27 alcance
+C 0xab2d si no, a a_la_izquierda_portero
+C 0xab30 si portero_x <= 100...
+C 0xab37 si no, a a_la_izquierda_portero
+C 0xab3a portero_x = portero_x + alcance
+C 0xab3d alcance
+C 0xab42 portero x
+C 0xab45 dibujo_portero = azar & 2 + 128
+C 0xab4e dibujo portero
+C 0xab54 si portero_x - alcance >= p8...
+C 0xab58 portero x
+C 0xab5b alcance
+C 0xab61 si no, a la_para
+C 0xab64 si portero_x > 70...
+C 0xab6b si no, a la_para
+C 0xab6e portero_x = portero_x - alcance
+C 0xab71 alcance
+C 0xab76 portero x
+C 0xab79 dibujo_portero = azar & 2 + 128
+C 0xab82 dibujo portero
+C 0xab85 si portero_x + 2 - balon_x + 5 <= 10...
+C 0xab8a portero_x + 2
+C 0xab8b balon x
+C 0xab8f portero_x + 2 - balon_x
+C 0xab92 portero_x + 2 - balon_x + 5
+C 0xab97 si no, a fin_del_portero
+C 0xab9a si portero_y - balon_y + 8 <= 16...
+C 0xab9d balon y
+C 0xaba2 portero_y - balon_y
+C 0xaba7 portero_y - balon_y + 8
+C 0xabaf si no, a fin_del_portero
+C 0xabb2 portero_x = balon_x - 2
+C 0xabb8 portero x
+C 0xabbb penalti = 0
+C 0xabbd penalti
+C 0xabc0 de_corner_2 = 0
+C 0xabc2 de corner 2
+C 0xabc5 y ya la tiene
+C 0xabc8 lo tiene portero
+C 0xabcb cuadro_parada = 11
+C 0xabcd cuadro parada
+C 0xabd0 parada = equipo
+C 0xabd3 parada
+C 0xabd6 dueno = equipo
+C 0xabd9 dueno
+C 0xabdc ultimo_equipo = equipo
+C 0xabdf ultimo equipo
+C 0xabe2 ultimo_jugador = 6
+C 0xabe4 ultimo jugador
+C 0xabe7 activo = 6
+C 0xabe9 activo
+C 0xabf0 p1 = [0xBE05 + 1]
+C 0xabf6 0xBE05 + 1
+C 0xabf8 p1
+C 0xabfb a / 2, con signo, en p1
+C 0xabfe mando = p1 & 15
+C 0xac04 mando
+C 0xac07 p8 = portero_x + alcance
+C 0xac0a alcance
+C 0xac0f p8
+C 0xac12 si maquinas & equipo = 0...
+C 0xac15 equipo
+C 0xac19 maquinas & equipo
+C 0xac1b si no, a hacia_un_lado
+C 0xac21 si mando & 1 <> 0...
+C 0xac24 1: derecha
+C 0xac26 mando & 1
+C 0xac28 si no, a o_al_otro
+C 0xac2b p8 = 200
+C 0xac2d p8
+C 0xac30 si mando & 2 <> 0...
+C 0xac33 2: izquierda
+C 0xac35 mando & 2
+C 0xac37 si no, a fin_se_tira
+C 0xac3a p8 = 0
+C 0xac3c p8
+C 0xac40 cuadro_parada = cuadro_parada - 1
+C 0xac46 cuadro parada
+C 0xac49 dibujo_portero = 124
+C 0xac4b dibujo portero
+C 0xac4e si cuadro_parada > 9...
+C 0xac55 si no, a se_levanta
+C 0xac58 si dibujo_balon > 110...
+C 0xac5f si no, a se_levanta
+C 0xac62 dibujo_portero = 122
+C 0xac64 dibujo portero
+C 0xac68 si cuadro_parada <= 7...
+C 0xac6f si no, a sigue_levantandose
+C 0xac72 dibujo_portero = 126
+C 0xac74 dibujo portero
+C 0xac77 si cuadro_parada = 0...
+C 0xac7b si no, a sigue_levantandose
+C 0xac7e parada = 0
+C 0xac80 parada
+C 0xac83 saca = equipo
+C 0xac86 saca
+C 0xac89 vueltas_portero = 0
+C 0xac8b vueltas portero
+C 0xac92 vueltas_portero = vueltas_portero + 1
+C 0xac98 vueltas portero
+C 0xac9b si vueltas_portero > 60...
+C 0xaca2 si no, a carga_fuerza
+C 0xaca5 fuerza_portero = 8
+C 0xaca7 fuerza portero
+C 0xacaa boton = 0
+C 0xacac boton
+C 0xacaf si boton <> 0...
+C 0xacb3 si no, a y_la_suelta
+C 0xacb6 fuerza_portero = (fuerza_portero + 2) & 15
+C 0xacbb fuerza_portero + 2
+C 0xacbf fuerza portero
+C 0xacc2 p3 = fuerza_portero
+C 0xacc5 p3
+C 0xacc8 p1 = equipo
+C 0xaccb p1
+C 0xacce k = parte
+C 0xacd1 k
+C 0xacd7 dibujo_portero = 122
+C 0xacd9 dibujo portero
+C 0xacdc si boton = 0...
+C 0xace0 si no, a fin_saca_portero
+C 0xace3 dibujo_portero = 126
+C 0xace5 dibujo portero
+C 0xace8 si fuerza_portero <> 0...
+C 0xacec si no, a fin_saca_portero
+C 0xacef mando = ataca
+C 0xacf2 mando
+C 0xacf5 fuerza = fuerza_portero
+C 0xacf8 fuerza
+C 0xacfb suelta el boton: con el balon, chuta o pasa; sin el, entra al suelo
+C 0xacfe fuerza_portero = 0
+C 0xad00 fuerza portero
+C 0xad03 dibujo_portero = 124
+C 0xad05 dibujo portero
+C 0xad09 si cuadros_fuera | parada <> 0...
+C 0xad0c parada
+C 0xad10 cuadros_fuera | parada
+C 0xad12 si no, a si_va_suelto
+C 0xad16 chuta = 0
+C 0xad18 chuta
+C 0xad1b si dueno = 0...
+C 0xad1f si no, a si_va_bajo
+C 0xad22 si en_vuelo <= 1...
+C 0xad26 1: en el aire
+C 0xad29 si no, a si_va_bajo
+C 0xad2c el del equipo que lo acaba de chutar llega menos
+C 0xad2f si lo_toca <> 0...
+C 0xad33 si no, a si_va_bajo
+C 0xad39 si dueno = 0...
+C 0xad3d si no, a presiona_y_roba
+C 0xad40 si altura > 4...
+C 0xad47 si no, a presiona_y_roba
+C 0xad4a si boton <> 0...
+C 0xad4e si no, a presiona_y_roba
+C 0xad51 si x - balon_x - balon_vx + 8 <= 16...
+C 0xad54 balon x
+C 0xad59 x - balon_x
+C 0xad5b balon vx
+C 0xad60 x - balon_x - balon_vx
+C 0xad65 x - balon_x - balon_vx + 8
+C 0xad6d si no, a presiona_y_roba
+C 0xad70 si y - balon_y - balon_vy + 16 <= 32...
+C 0xad73 balon y
+C 0xad78 y - balon_y
+C 0xad7a balon vy
+C 0xad7f y - balon_y - balon_vy
+C 0xad84 y - balon_y - balon_vy + 16
+C 0xad8c si no, a presiona_y_roba
+C 0xad8f accion = 4
+C 0xad91 accion
+C 0xad94 cuadro = 0
+C 0xad96 cuadro
+C 0xad99 si 3 - equipo = dueno...
+C 0xad9f equipo
+C 0xada3 3 - equipo
+C 0xada5 si no, a nada_que_hacer
+C 0xada8 si maquinas & equipo <> 0...
+C 0xadab equipo
+C 0xadaf maquinas & equipo
+C 0xadb1 si no, a nada_que_hacer
+C 0xadb4 si cercano = num...
+C 0xadb8 cercano
+C 0xadbc si no, a nada_que_hacer
+C 0xadbf si nivel >= azar() & 7...
+C 0xadc9 azar & 7
+C 0xadcc nivel
+C 0xadd0 si no, a nada_que_hacer
+C 0xadd3 si distancia <= 16...
+C 0xadda si no, a nada_que_hacer
+C 0xaddd fuerza = azar & 7 + 5
+C 0xade2 azar & 7
+C 0xade6 fuerza
+C 0xadea si maquinas & equipo = 0...
+C 0xaded equipo
+C 0xadf1 maquinas & equipo
+C 0xadf3 si no, a lo_controla
+C 0xadf6 p3 = mando
+C 0xadf9 p3
+C 0xadff mando = p3
+C 0xae02 mando
+C 0xae05 si boton <> 0...
+C 0xae09 si no, a lo_controla
+C 0xae12 si en_vuelo = 0...
+C 0xae16 si no, a fin_del_control
+C 0xae19 dueno = equipo
+C 0xae1c dueno
+C 0xae1f altura = 0
+C 0xae21 altura
+C 0xae24 activo = num
+C 0xae27 activo
+C 0xae2a fuerza = 0
+C 0xae2c fuerza
+C 0xae30 si accion <> 4...
+C 0xae34 4: salta a rematar de cabeza
+C 0xae37 si no, a con_que_fuerza
+C 0xae3a chuta = 1
+C 0xae3c chuta
+C 0xae3f rumbo_balon = mando
+C 0xae42 rumbo balon
+C 0xae45 dueno = equipo
+C 0xae48 dueno
+C 0xae4e boton = 0
+C 0xae50 boton
+C 0xae53 ultimo_equipo = equipo
+C 0xae56 ultimo equipo
+C 0xae59 ultimo_jugador = num
+C 0xae5c ultimo jugador
+C 0xae5f fuerza = 14
+C 0xae61 fuerza
+C 0xae64 si accion = 4...
+C 0xae68 4: salta a rematar de cabeza
+C 0xae6b si no, a fin_primer_toque
+C 0xae6e fuerza = 6
+C 0xae70 fuerza
+C 0xae74 alcance = 8
+C 0xae77 alcance
+C 0xae7a p1 = 4
+C 0xae7c p1
+C 0xae7f si ultimo_equipo <> equipo...
+C 0xae83 ultimo equipo
+C 0xae87 si no, a saltando_llega_mas
+C 0xae8a alcance = 4
+C 0xae8d alcance
+C 0xae90 p1 = 2
+C 0xae92 p1
+C 0xae95 si accion = 4...
+C 0xae99 4: salta a rematar de cabeza
+C 0xae9c si no, a mira_si_llega
+C 0xae9f alcance = 4
+C 0xaea2 alcance
+C 0xaea5 p1 = 20
+C 0xaea7 p1
+C 0xaeaa lo_toca = 0
+C 0xaeac lo toca
+C 0xaeaf si p1 >= altura...
+C 0xaeb3 p1
+C 0xaeb7 si no, a fin_mira
+C 0xaeba si alcance + alcance >= x - balon_x + alcance...
+C 0xaebd balon x
+C 0xaec2 x - balon_x
+C 0xaec4 alcance
+C 0xaec8 x - balon_x + alcance
+C 0xaeca alcance
+C 0xaecd alcance
+C 0xaed1 alcance + alcance
+C 0xaed5 si no, a fin_mira
+C 0xaed8 si alcance + alcance + alcance + alcance >= y - balon_y + alcance + alcance...
+C 0xaedb balon y
+C 0xaee0 y - balon_y
+C 0xaee2 alcance
+C 0xaee6 y - balon_y + alcance
+C 0xaee7 alcance
+C 0xaeeb y - balon_y + alcance + alcance
+C 0xaeed alcance
+C 0xaef0 alcance
+C 0xaef4 alcance + alcance
+C 0xaef5 alcance
+C 0xaef9 alcance + alcance + alcance
+C 0xaefa alcance
+C 0xaefe alcance + alcance + alcance + alcance
+C 0xaf02 si no, a fin_mira
+C 0xaf05 lo_toca = 1
+C 0xaf07 lo toca
+C 0xaf0b i = fichas_rival
+C 0xaf0e i
+C 0xaf11 ultimo_rival = 0
+C 0xaf14 ultimo rival
+C 0xaf17 si equipo = 1...
+C 0xaf1b 1: el que ataca hacia arriba
+C 0xaf1e si no, a recorre_rivales
+C 0xaf21 ultimo_rival = 0xFFFF
+C 0xaf24 ultimo rival
+C 0xaf27 num = 1
+C 0xaf29 num
+C 0xaf2c fin_num = 5
+C 0xaf2e fin num
+C 0xaf31 p1 = [i]
+C 0xaf38 p1
+C 0xaf3b si equipo = 2...
+C 0xaf3f 2: el que ataca hacia abajo
+C 0xaf42 si no, a cual_es_del_1
+C 0xaf45 si ultimo_rival < p1...
+C 0xaf49 ultimo rival
+C 0xaf4f si no, a cual_es_del_1
+C 0xaf52 ultimo_rival = p1
+C 0xaf55 ultimo rival
+C 0xaf58 si equipo = 1...
+C 0xaf5c 1: el que ataca hacia arriba
+C 0xaf5f si no, a siguiente_rival
+C 0xaf62 si ultimo_rival >= p1...
+C 0xaf66 ultimo rival
+C 0xaf6c si no, a siguiente_rival
+C 0xaf6f ultimo_rival = p1
+C 0xaf72 ultimo rival
+C 0xaf75 i = i + 16
+C 0xaf7c i
+C 0xaf7f num = num + 1
+C 0xaf83 si fin_num < num...
+C 0xaf87 si no, a uno_de_ellos
+C 0xaf8b mira_y = balon_y
+C 0xaf8e mira y
+C 0xaf91 mira_x = balon_x
+C 0xaf94 mira x
+C 0xaf97 si en_vuelo <> 0...
+C 0xaf9c si no, a desde_cero
+C 0xaf9f mira_y = cae_y
+C 0xafa2 mira y
+C 0xafa5 mira_x = cae_x
+C 0xafa8 mira x
+C 0xafab desmarcado = 0
+C 0xafad desmarcado
+C 0xafb0 cercano = 99
+C 0xafb2 cercano
+C 0xafb5 distancia = 0xFFFF
+C 0xafb8 distancia
+C 0xafbb i = fichas
+C 0xafbe i
+C 0xafc1 num = 1
+C 0xafc3 num
+C 0xafc6 fin_num = 5
+C 0xafc8 fin num
+C 0xafcb p1 = [i] - mira_y
+C 0xafd2 mira y
+C 0xafd9 p1
+C 0xafdc hL sin signo, en p1
+C 0xafdf p2 = p1
+C 0xafe2 p2
+C 0xafe5 p1 = [i + 2].b - mira_x
+C 0xafeb i + 2
+C 0xafef mira x
+C 0xaff6 p1
+C 0xaff9 hL sin signo, en p1
+C 0xaffc si activo = num...
+C 0xb000 activo
+C 0xb004 si no, a si_es_mas_corta
+C 0xb007 d_activo = p1 + p2
+C 0xb00a p2
+C 0xb00f d activo
+C 0xb012 si distancia < p1 + p2...
+C 0xb015 p2
+C 0xb01b distancia
+C 0xb021 si no, a el_activo_no_cuenta
+C 0xb027 si activo = num...
+C 0xb02b activo
+C 0xb02f si no, a ni_el_que_lo_lleva
+C 0xb032 si maquinas & equipo = 0...
+C 0xb035 equipo
+C 0xb039 maquinas & equipo
+C 0xb03b si no, a ni_el_que_lo_lleva
+C 0xb041 si activo = num...
+C 0xb045 activo
+C 0xb049 si no, a va_por_delante
+C 0xb04c si equipo = dueno...
+C 0xb050 equipo
+C 0xb054 si no, a va_por_delante
+C 0xb05a alcance = 0
+C 0xb05d alcance
+C 0xb060 si ataca = 8...
+C 0xb067 si no, a o_por_delante_el_2
+C 0xb06a si balon_y + alcance < [i]...
+C 0xb072 balon y
+C 0xb075 alcance
+C 0xb079 balon_y + alcance
+C 0xb07d si no, a o_por_delante_el_2
+C 0xb083 si ataca = 4...
+C 0xb08a si no, a lo_apunta_desmarcado
+C 0xb08d si balon_y >= [i] + alcance...
+C 0xb094 alcance
+C 0xb098 [i] + alcance
+C 0xb09a balon y
+C 0xb0a0 si no, a lo_apunta_desmarcado
+C 0xb0a6 desmarcado = num
+C 0xb0a9 desmarcado
+C 0xb0ac cercano = num
+C 0xb0af cercano
+C 0xb0b2 distancia = p1 + p2
+C 0xb0b5 p2
+C 0xb0ba distancia
+C 0xb0bd i = i + 16
+C 0xb0c4 i
+C 0xb0c7 num = num + 1
+C 0xb0cb si fin_num < num...
+C 0xb0cf si no, a mide_uno
+C 0xb0d2 d_cercano = distancia
+C 0xb0d5 d cercano
+C 0xb0d8 si d_activo < distancia...
+C 0xb0dc d activo
+C 0xb0e2 si no, a fin_busca
+C 0xb0e5 distancia = d_activo
+C 0xb0e8 distancia
+C 0xb0ec si parada <> 0...
+C 0xb0f0 si no, a cambia_de_jugador
+C 0xb0f4 p1 = equipo
+C 0xb0f7 p1
+C 0xb0fd si d_cercano < d_activo...
+C 0xb101 d cercano
+C 0xb107 si no, a entra_o_chuta
+C 0xb10a p1 = activo
+C 0xb10d p1
+C 0xb110 activo = cercano
+C 0xb113 activo
+C 0xb116 cercano = p1
+C 0xb119 cercano
+C 0xb11c p1 = d_activo
+C 0xb11f p1
+C 0xb122 d_activo = d_cercano
+C 0xb125 d activo
+C 0xb128 d_cercano = p1
+C 0xb12b d cercano
+C 0xb12e si equipo <> dueno...
+C 0xb132 equipo
+C 0xb136 si no, a lo_golpea
+C 0xb139 p1 = 1
+C 0xb13b p1
+C 0xb13e p2 = 0x46B5
+C 0xb141 p2
+C 0xb144 p1 = lo que dura cada paso, p2 = los datos
+C 0xb147 accion = 3
+C 0xb149 accion
+C 0xb14c la entrada dura mas cuanta mas fuerza
+C 0xb14e fuerza
+C 0xb153 p1
+C 0xb156 a / 2, con signo, en p1
+C 0xb159 a / 2, con signo, en p1
+C 0xb15c cuadro = p1
+C 0xb15f cuadro
+C 0xb162 fuerza = 0
+C 0xb164 fuerza
+C 0xb168 si equipo = dueno...
+C 0xb16c equipo
+C 0xb170 si no, a que_golpe_suena
+C 0xb173 dueno = 0
+C 0xb175 dueno
+C 0xb178 en_vuelo = 2
+C 0xb17a en vuelo
+C 0xb17d rumbo_balon = mando
+C 0xb180 rumbo balon
+C 0xb183 si banda | lo_tiene_portero <> 0...
+C 0xb186 lo tiene portero
+C 0xb18a banda | lo_tiene_portero
+C 0xb18c si no, a golpe_normal
+C 0xb18f p1 = 0
+C 0xb191 p1
+C 0xb194 p2 = 0x46CC
+C 0xb197 p2
+C 0xb19a p1 = lo que dura cada paso, p2 = los datos
+C 0xb1a0 p1 = 1
+C 0xb1a2 p1
+C 0xb1a5 p2 = 0x4649
+C 0xb1a8 p2
+C 0xb1ab p1 = lo que dura cada paso, p2 = los datos
+C 0xb1ae potencia = (fuerza / 2) & 6
+C 0xb1b9 potencia
+C 0xb1bc vuelo = [potencia + 0xB8A7]
+C 0xb1bf vuelos
+C 0xb1c2 potencia + 0xB8A7
+C 0xb1c7 vuelo
+C 0xb1ca paso_y = [potencia + 0xB8AF].b
+C 0xb1cd velocidades chut
+C 0xb1d0 potencia + 0xB8AF
+C 0xb1d4 paso y
+C 0xb1d7 hL / 2, con signo, en p1
+C 0xb1da paso_x = [potencia + 0xB8AF + 1]
+C 0xb1dd velocidades chut
+C 0xb1e0 potencia + 0xB8AF
+C 0xb1e4 potencia + 0xB8AF + 1
+C 0xb1e6 paso x
+C 0xb1e9 si de_corner_2 <> 0...
+C 0xb1ed si no, a ya_ha_chutado
+C 0xb1f0 paso_y = p1
+C 0xb1f3 paso y
+C 0xb1f6 si accion <> 4...
+C 0xb1fa 4: salta a rematar de cabeza
+C 0xb1fd si no, a mas_despacio_en_penalti
+C 0xb200 accion = 2
+C 0xb202 accion
+C 0xb205 si penalti <> 0...
+C 0xb209 si no, a calcula_donde_cae
+C 0xb20c paso_x = paso_x / 2
+C 0xb214 paso x
+C 0xb21a cae_x = balon_x + vel_x
+C 0xb21d vel x
+C 0xb222 cae x
+C 0xb225 cae_y = balon_y + vel_y
+C 0xb228 vel y
+C 0xb22d cae y
+C 0xb230 fuerza = 0
+C 0xb232 fuerza
+C 0xb235 lo_tiene_portero = 0
+C 0xb237 lo tiene portero
+C 0xb23a saca = 0
+C 0xb23c saca
+C 0xb23f tras_gol = 0
+C 0xb241 tras gol
+C 0xb244 ultimo_en_chutar = equipo
+C 0xb247 ultimo en chutar
+C 0xb24a de_corner = 0
+C 0xb24c de corner
+C 0xb250 p1 = mandos
+C 0xb253 p1
+C 0xb259 boton = p1
+C 0xb25c boton
+C 0xb25f mando = p2
+C 0xb262 mando
+C 0xb266 mando = 0
+C 0xb268 mando
+C 0xb26b p2 = meta_y - y
+C 0xb26e y
+C 0xb275 p2
+C 0xb278 hL sin signo, en p1
+C 0xb27b p2 = p1
+C 0xb27e p2
+C 0xb281 p1 = p8 - x
+C 0xb284 x
+C 0xb28b p1
+C 0xb28e hL sin signo, en p1
+C 0xb291 p1 = p1 + p1
+C 0xb294 p1
+C 0xb299 p1
+C 0xb29c si balon_x = p8...
+C 0xb2a0 balon x
+C 0xb2a4 si no, a cerca_ya
+C 0xb2a7 si balon_y <> meta_y...
+C 0xb2ab balon y
+C 0xb2af si no, a cerca_ya
+C 0xb2b5 si activo <> num...
+C 0xb2b9 activo
+C 0xb2bd si no, a si_lo_lleva_alguien
+C 0xb2c0 si cercano <> num...
+C 0xb2c4 cercano
+C 0xb2c8 si no, a si_lo_lleva_alguien
+C 0xb2cb si 16 * velocidad >= p1 + p2...
+C 0xb2ce p2
+C 0xb2d7 velocidad
+C 0xb2db 16 * velocidad
+C 0xb2e1 si no, a si_lo_lleva_alguien
+C 0xb2e5 si dueno <> 0...
+C 0xb2ea si no, a primero_de_largo
+C 0xb2ed si activo <> num...
+C 0xb2f1 activo
+C 0xb2f5 si no, a primero_de_largo
+C 0xb2f8 si 16 * velocidad >= p1 + p2...
+C 0xb2fb p2
+C 0xb304 velocidad
+C 0xb308 16 * velocidad
+C 0xb30e si no, a primero_de_largo
+C 0xb312 si p2 >= p1 - p2...
+C 0xb315 p2
+C 0xb31a p1 - p2
+C 0xb31d p2
+C 0xb323 si no, a o_de_lado
+C 0xb329 si parada = 0...
+C 0xb32d si no, a lo_mismo_al_reves
+C 0xb330 si sin_uso_E448 = 0...
+C 0xb334 si no, a lo_mismo_al_reves
+C 0xb337 si p1 >= p1 - p2...
+C 0xb33a p2
+C 0xb33f p1 - p2
+C 0xb342 p1
+C 0xb348 si no, a lo_mismo_al_reves
+C 0xb34b meta_y = y
+C 0xb34e meta y
+C 0xb354 si primero_de_lado = 0...
+C 0xb358 si no, a pone_el_mando
+C 0xb35b si p1 < p2 - p1...
+C 0xb35e p1
+C 0xb363 p2 - p1
+C 0xb366 p1
+C 0xb36c si no, a pone_el_mando
+C 0xb36f p8 = x
+C 0xb372 p8
+C 0xb375 primero_de_lado = 0
+C 0xb377 primero de lado
+C 0xb37a sin_uso_E448 = 0
+C 0xb37c sin uso E448
+C 0xb37f alcance = velocidad + velocidad
+C 0xb382 velocidad
+C 0xb387 alcance
+C 0xb38a si meta_y - alcance - alcance < y...
+C 0xb38e meta y
+C 0xb391 alcance
+C 0xb396 meta_y - alcance
+C 0xb398 alcance
+C 0xb39d meta_y - alcance - alcance
+C 0xb3a2 si no, a y_abajo
+C 0xb3a5 mando = mando | 8
+C 0xb3ab mando
+C 0xb3ae si meta_y + alcance + alcance >= y...
+C 0xb3b2 meta y
+C 0xb3b5 alcance
+C 0xb3b9 meta_y + alcance
+C 0xb3ba alcance
+C 0xb3be meta_y + alcance + alcance
+C 0xb3c2 si no, a a_su_izquierda
+C 0xb3c5 mando = mando | 4
+C 0xb3cb mando
+C 0xb3ce si p8 - alcance < x...
+C 0xb3d2 p8
+C 0xb3d5 alcance
+C 0xb3da p8 - alcance
+C 0xb3df si no, a y_a_su_derecha
+C 0xb3e2 mando = mando | 2
+C 0xb3e8 mando
+C 0xb3eb si p8 + alcance >= x...
+C 0xb3ef p8
+C 0xb3f2 alcance
+C 0xb3f6 p8 + alcance
+C 0xb3fa si no, a fin_ve_hacia
+C 0xb3fd mando = mando | 1
+C 0xb403 mando
+C 0xb407 vel_y = 0
+C 0xb40a vel y
+C 0xb40d vel_x = 0
+C 0xb410 vel x
+C 0xb413 si mando & 8 <> 0...
+C 0xb416 8: arriba
+C 0xb41a si no, a baja
+C 0xb41d vel_y = 0 - paso_y
+C 0xb420 paso y
+C 0xb427 vel y
+C 0xb42a si mando & 4 <> 0...
+C 0xb42d 4: abajo
+C 0xb431 si no, a izquierda_o
+C 0xb434 vel_y = vel_y + paso_y
+C 0xb437 paso y
+C 0xb43c vel y
+C 0xb43f si mando & 2 <> 0...
+C 0xb442 2: izquierda
+C 0xb444 mando & 2
+C 0xb446 si no, a derecha_y
+C 0xb449 vel_x = 0 - paso_x
+C 0xb44b paso x
+C 0xb450 vel x
+C 0xb453 si mando & 1 <> 0...
+C 0xb456 1: derecha
+C 0xb458 mando & 1
+C 0xb45a si no, a fin_velocidad
+C 0xb45d vel_x = vel_x + paso_x
+C 0xb460 paso x
+C 0xb465 vel x
+C 0xb469 si falta <> 0...
+C 0xb46d si no, a la_sigue_o_no
+C 0xb473 mando = 0
+C 0xb476 mando
+C 0xb479 si pausa <> 0...
+C 0xb47d si no, a en_pausa
+C 0xb480 mandos = 0xB83A
+C 0xb483 mandos
+C 0xb489 mando_uno = mando
+C 0xb48c mando uno
+C 0xb48f mandos = 0xB83F
+C 0xb492 mandos
+C 0xb498 mando = mando | mando_uno
+C 0xb49b mando uno
+C 0xb4a0 mando
+C 0xb4a3 si mando <> 0...
+C 0xb4a7 si no, a sigue_al_balon
+C 0xb4aa paso_x = 8
+C 0xb4ac paso x
+C 0xb4af paso_y = 16
+C 0xb4b2 paso y
+C 0xb4bb vel_y = balon_y - 62 - camara_y
+C 0xb4c2 balon_y - 62
+C 0xb4c4 camara y
+C 0xb4cb vel y
+C 0xb4ce hL / 2, con signo, en p1
+C 0xb4d1 hL / 2, con signo, en p1
+C 0xb4d4 vel_y = p1
+C 0xb4d7 vel y
+C 0xb4da vel_x = balon_x - 32 - camara_x
+C 0xb4e1 balon_x - 32
+C 0xb4e3 camara x
+C 0xb4ea vel x
+C 0xb4ed hL / 2, con signo, en p1
+C 0xb4f0 hL / 2, con signo, en p1
+C 0xb4f3 vel_x = p1
+C 0xb4f6 vel x
+C 0xb4f9 camara_x = camara_x + vel_x
+C 0xb4fc vel x
+C 0xb501 camara x
+C 0xb504 si camara_x > 200...
+C 0xb50b si no, a tope_derecho
+C 0xb50e camara_x = 0
+C 0xb510 camara x
+C 0xb513 si camara_x > 113...
+C 0xb51d si no, a y_de_largo
+C 0xb520 camara_x = 113
+C 0xb523 camara x
+C 0xb526 camara_y = camara_y + vel_y
+C 0xb529 vel y
+C 0xb52e camara y
+C 0xb531 si camara_y es negativo...
+C 0xb53b si no, a tope_de_abajo
+C 0xb53e camara_y = 0
+C 0xb541 camara y
+C 0xb544 si camara_y > 352...
+C 0xb54e si no, a compone_el_campo
+C 0xb551 camara_y = 352
+C 0xb554 camara y
+C 0xb557 p1 = camara_y
+C 0xb55a p1
+C 0xb55d p2 = camara_x
+C 0xb560 p2
+C 0xb563 p1 = la linea y p2 = la columna de la esquina que se ve
+C 0xb567 si equipo <> dueno...
+C 0xb56b equipo
+C 0xb56f si no, a con_el_balon
+C 0xb572 sin el, a por el
+C 0xb575 meta y
+C 0xb578 p8 = balon_x
+C 0xb57b p8
+C 0xb581 si saca <> 0...
+C 0xb585 si no, a espera_un_cuadro
+C 0xb58b si cuadro <> 0...
+C 0xb592 si no, a va_a_la_banda
+C 0xb596 meta_y = 242
+C 0xb599 meta y
+C 0xb59c p8 = 30
+C 0xb59f p8
+C 0xb5a2 si x > 88...
+C 0xb5a9 si no, a lo_que_falta
+C 0xb5ac p8 = 146
+C 0xb5ae p8
+C 0xb5b1 p1 = gol_y - y
+C 0xb5b4 y
+C 0xb5bb p1
+C 0xb5be hL sin signo, en p1
+C 0xb5c1 p1 = p1 - 5
+C 0xb5ca p1
+C 0xb5cd si p1 <= 242...
+C 0xb5d7 si no, a ya_cerca
+C 0xb5da meta_y = gol_y
+C 0xb5dd meta y
+C 0xb5e0 si p1 <= 120...
+C 0xb5ea si no, a esta_para_tirar
+C 0xb5ed p8 = 88
+C 0xb5f0 p8
+C 0xb5f3 meta_y = 60
+C 0xb5f6 meta y
+C 0xb5f9 si equipo = 2...
+C 0xb5fd 2: el que ataca hacia abajo
+C 0xb600 si no, a esta_para_tirar
+C 0xb603 meta_y = 420
+C 0xb606 meta y
+C 0xb609 si p1 - 38 <= 34...
+C 0xb610 p1 - 38
+C 0xb619 si no, a muy_cerca
+C 0xb61c si x - 73 <= 30...
+C 0xb623 x - 73
+C 0xb62c si no, a muy_cerca
+C 0xb632 si p1 <= 38...
+C 0xb63c si no, a pasa_a_veces
+C 0xb63f primero_de_lado = 1
+C 0xb641 primero de lado
+C 0xb644 si x - portero_rival_x + 10 <= 20...
+C 0xb647 portero rival x
+C 0xb64c x - portero_rival_x
+C 0xb651 x - portero_rival_x + 10
+C 0xb659 si no, a pasa_a_veces
+C 0xb65f si nivel >= azar() & 31...
+C 0xb669 azar & 31
+C 0xb66c nivel
+C 0xb670 si no, a sigue_corriendo
+C 0xb679 si maquinas & equipo <> 0...
+C 0xb67c equipo
+C 0xb680 maquinas & equipo
+C 0xb682 si no, a elige_lado
+C 0xb685 en un corner
+C 0xb689 si no, a elige_lado
+C 0xb68c p1 = [0xBE05 + 1]
+C 0xb692 0xBE05 + 1
+C 0xb694 p1
+C 0xb697 a / 2, con signo, en p1
+C 0xb69a mando = (p1 & 3) ^ 3
+C 0xb69f p1 & 3
+C 0xb6a3 mando
+C 0xb6a7 meta_y = gol_y
+C 0xb6aa meta y
+C 0xb6ad p8 = 75
+C 0xb6af p8
+C 0xb6b2 si portero_rival_x <= 88...
+C 0xb6b9 si no, a a_veces_se_equivoca
+C 0xb6bc p8 = 100
+C 0xb6be p8
+C 0xb6c1 si maquinas <> 3...
+C 0xb6c8 si no, a y_chuta
+C 0xb6cb si nivel < azar() & 7...
+C 0xb6d5 azar & 7
+C 0xb6d8 nivel
+C 0xb6dc si no, a y_chuta
+C 0xb6df si azar() & 1 = 0...
+C 0xb6e9 azar & 1
+C 0xb6ed si no, a y_chuta
+C 0xb6f0 p8 = 175 - p8
+C 0xb6f2 p8
+C 0xb6f7 p8
+C 0xb6fa primero_de_lado = 1
+C 0xb6fc primero de lado
+C 0xb6ff el mando que acerca a meta_y, p8
+C 0xb702 rumbo_balon = mando
+C 0xb705 rumbo balon
+C 0xb708 fuerza = 14
+C 0xb70a fuerza
+C 0xb70e si desmarcado <> 0...
+C 0xb712 si no, a hacia_el
+C 0xb715 cercano = desmarcado
+C 0xb718 cercano
+C 0xb71b p4 = (cercano - 1) * 16 + fichas
+C 0xb722 cercano - 1
+C 0xb727 (cercano - 1) * 16
+C 0xb72a fichas
+C 0xb72f p4
+C 0xb732 meta_y = [p4]
+C 0xb739 meta y
+C 0xb73c p8 = [p4 + 2].b
+C 0xb742 p4 + 2
+C 0xb746 p8
+C 0xb749 el mando que acerca a meta_y, p8
+C 0xb74c rumbo_balon = mando
+C 0xb74f rumbo balon
+C 0xb752 fuerza = 8
+C 0xb754 fuerza
+C 0xb757 si sin_uso_E44E <= 100...
+C 0xb761 si no, a si_es_el_portero
+C 0xb764 fuerza = 6
+C 0xb766 fuerza
+C 0xb769 si lo_tiene_portero <> 0...
+C 0xb76d si no, a fin_del_pase
+C 0xb770 fuerza_portero = fuerza
+C 0xb773 fuerza portero
+C 0xbe08 nop, o ret con el reloj parado
+C 0xbe09 reloj cuadros
+C 0xbe0c un cuadro mas
+C 0xbe0e minutos y segundos
+C 0xbe11 a cero?
+C 0xbe14 los cuadros contados por la interrupcion
+C 0xbe18 cincuenta son un segundo
+C 0xbe1a todavia no
+C 0xbe1c los segundos
+C 0xbe1e quedan
+C 0xbe21 59
+C 0xbe25 y un minuto menos
+C 0xbe26 la posicion de escribir se guarda para nada
+C 0xbe29 cambia la instruccion de 0xBE4C
+C 0xbe2c fila 2, columna 25
+C 0xbe2f posicion
+C 0xbe32 con ceros delante
+C 0xbe34 modo cifras
+C 0xbe37 los minutos
+C 0xbe3d :
+C 0xbe42 y los segundos
+C 0xbe49 modo cifras
+C 0xbe4c deja la posicion a cero
+C 0xbe4f posicion
+C 0xbe55 con el juego parado no se toca
+C 0xbe59 si p6 no es 0
+C 0xbe5a el jugador
+C 0xbe5e y el pais
+C 0xbe62 el que hay escrito
+C 0xbe66 nombre puesto
+C 0xbe69 es el mismo?
+C 0xbe6d fila 20, columna 8
+C 0xbe70 posicion
+C 0xbe73 p equipo a
+C 0xbe79 255: nadie
+C 0xbe7d seis nombres de 13 letras por pais
+C 0xbe84 el jugador, desde 0
+C 0xbe88 13 letras
+C 0xbe8f la lista de nombres
+C 0xbe93 las letras
+C 0xbea5 en el sitio del nombre
+C 0xbea8 posicion
+C 0xbeab p1
+C 0xbeb0 13 letras cada uno
+C 0xbeb6 la lista de avisos
+C 0xbebc lo escribe
+C 0xbebf y tres pitidos
+C 0xbec1 p1
+C 0xbec4 el silbato
+C 0xbec7 p2
+C 0xbecd p1
+C 0xbed2 cuantas letras
+C 0xbed9 la lista
+C 0xbede sus letras
+C 0xbee8 p1
+C 0xbef8 p1
+C 0xbefc positivo?
+C 0xbf00 0 - HL
+C 0xbf07 p1
+C 0xbf0b del final de mich2
+C 0xbf0e a su sitio
+C 0xbf11 mil bytes
+C 0xbfe3 donde
+C 0xbfe6 cuantas lineas
+C 0xbfea p6
+C 0xbfed el bit 7 de p6 no cuenta
+C 0xbff0 columna / 2...
+C 0xbff2 ...x 8
+C 0xbff8 la linea dentro del caracter
+C 0xbffd linea / 8: la fila
+C 0xc004 bit 6: para escribir
+C 0xc007 una columna de ocho puntos
+C 0xc00a la direccion
+C 0xc00c al VDP: el byte bajo de la direccion, o el valor
+C 0xc00f y el alto, o el numero de registro
+C 0xc012 un cero
+C 0xc014 a la VRAM
+C 0xc016 la linea de abajo
+C 0xc01a sigue en el mismo caracter
+C 0xc01c una fila mas abajo
+C 0xc01e y vuelve a la primera linea
+C 0xc022 al VDP: el byte bajo de la direccion, o el valor
+C 0xc025 y el alto, o el numero de registro
+C 0xc028 las que quedan
+C 0xc02c la columna de la derecha
+C 0xc033 donde
+C 0xc036 la columna, en caracteres
+C 0xc038 de donde
+C 0xc03c las lineas
+C 0xc040 los bytes de ancho
+C 0xc049 BC = de donde
+C 0xc04a E = lo que hay entre una linea y la siguiente
+C 0xc04e la columna x 8
+C 0xc055 la linea dentro del caracter
+C 0xc059 linea / 8: la fila
+C 0xc062 bit 6 puesto: escribir
+C 0xc063 una columna de ocho puntos
+C 0xc067 la proxima columna empieza un byte mas alla
+C 0xc06b la direccion
+C 0xc06d al VDP: el byte bajo de la direccion, o el valor
+C 0xc070 y el alto, o el numero de registro
+C 0xc074 el dibujo
+C 0xc075 a la VRAM
+C 0xc077 su linea siguiente
+C 0xc079 la linea de abajo
+C 0xc07d sigue en el mismo caracter
+C 0xc07f una fila mas abajo
+C 0xc085 al VDP: el byte bajo de la direccion, o el valor
+C 0xc088 y el alto, o el numero de registro
+C 0xc08b las que quedan
+C 0xc08f la columna de la derecha
+C 0xc095 bit 7: lleva colores detras del dibujo?
+C 0xc09a no
+C 0xc09c HL queda en el ultimo byte: uno menos de lo avanzado
+C 0xc0a1 lineas / 8: filas de colores
+C 0xc0ad la columna
+C 0xc0b0 x 8
+C 0xc0b4 sin las tres lineas bajas
+C 0xc0b8 la linea
+C 0xc0bb la fila
+C 0xc0bf entre ocho
+C 0xc0c1 x 256
+C 0xc0c6 256 bytes por fila de caracteres
+C 0xc0cd mas la columna
+C 0xc0d0 la columna
+C 0xc0d1 la tabla de colores
+C 0xc0d4 en la tabla
+C 0xc0d6 de atributo a color
+C 0xc0dc las columnas
+C 0xc0e0 un caracter
+C 0xc0e1 el atributo
+C 0xc0e2 sin brillo
+C 0xc0e4 al indice del ld de 0xC0E7
+C 0xc0e7 el color del MSX
+C 0xc0ea sus ocho lineas
+C 0xc0f1 a la tabla de colores
+C 0xc0f6 el atributo siguiente
+C 0xc0f7 y el caracter de la derecha
+C 0xc102 la fila de debajo
+C 0xc104 la fila de caracteres
+C 0xc1c7 apaga el aviso del VDP
+C 0xc1c9 a donde volver
+C 0xc1ca y a donde el que lo llamo
+C 0xc1cb la pila, a su sitio
+C 0xc1ce las dos direcciones, en la pila nueva
+C 0xc1d0 la pagina de 0x4000
+C 0xc1d5 su ranura
+C 0xc1da la pagina donde se busca
+C 0xc1dd RAM en ella
+C 0xc1e0 no hay
+C 0xc1e3 donde la ha encontrado
+C 0xc1e9 el contador de cuadros
+C 0xc1ec cinco bytes. La copia arreglada que circula borra aqui 0xE200-0xE500, las variables de los menus
+C 0xc1f2 los ocho registros
+C 0xc1f5 la tabla de la interrupcion: 257 bytes iguales
+C 0xc1fb a 0xFD: salta a 0xFDFD
+C 0xc200 y alli, un jp
+C 0xc205 a la interrupcion del juego
+C 0xc20b la tabla esta en 0xFE00
+C 0xc20f modo 2
+C 0xc211 pantalla limpia
+C 0xc215 y el juego
+C 0xc219 un ret
+C 0xc21b encima de esta misma instruccion: la proxima vez no hara nada
+C 0xc21e las primeras lineas de 0x8000
+C 0xc221 al menu; no vuelve
+C 0xc22f el texto
+C 0xc232 una letra
+C 0xc233 hasta un 255
+C 0xc237 con la BIOS
+C 0xc23d un buen rato
+C 0xc242 desde el principio
+C 0xc243 las cuatro ranuras
+C 0xc247 dos bits por pagina
+C 0xc24b la pagina siguiente
+C 0xc24e la primaria
+C 0xc253 tiene subranuras?
+C 0xc256 0xFCC1 mas la ranura
+C 0xc259 el bit 7 lo dice
+C 0xc261 la secundaria
+C 0xc263 dos bits por pagina
+C 0xc26c a los bits 2 y 3
+C 0xc26e junta las dos
+C 0xc270 desde la 0
+C 0xc27a 0xFCC1 mas la ranura
+C 0xc27b con subranuras?
+C 0xc27f la pagina
+C 0xc283 y la ranura
+C 0xc289 la pone
+C 0xc28c hay RAM?
+C 0xc293 la siguiente
+C 0xc297 cuatro
+C 0xc29b ninguna
+C 0xc29d desde la subranura 0
+C 0xc29e la que se prueba
+C 0xc2a5 bit 7: con subranura
+C 0xc2ab con su primaria
+C 0xc2b5 la pone
+C 0xc2b8 hay RAM?
+C 0xc2bf la siguiente
+C 0xc2c3 cuatro
+C 0xc2cc el principio de la pagina
+C 0xc2cf dieciseis bytes
+C 0xc2d2 al reves
+C 0xc2d3 lo cambia
+C 0xc2d4 se ha quedado?
+C 0xc2d6 como estaba
+C 0xc2d7 y lo devuelve
+C 0xc2de la causa
+C 0xc2e1 no es del VDP: nada
+C 0xc2eb (no hace nada)
+C 0xc2ee el contador
+C 0xc2f1 el teclado
+C 0xc2f4 el reloj del partido, si esta en marcha
+C 0xc2f7 los efectos: 0xC817 pone aqui 0xC85E
+C 0xc304 el contador
+C 0xc308 cuenta cuadros
+C 0xc30b y la semilla del azar
+C 0xc30f semilla del azar
+C 0xc313 apaga la pantalla
+C 0xc316 la tabla de colores
+C 0xc319 32 x 24 caracteres
+C 0xc31c blanco sobre negro
+C 0xc31e y asi se escribira
+C 0xc321 la pinta
+C 0xc324 HL a cero
+C 0xc325 escribe desde arriba
+C 0xc328 B = 24: 6.144 bytes
+C 0xc32a los dibujos, en blanco
+C 0xc32d los 32 sprites
+C 0xc330 cuatro bytes por sprite
+C 0xc334 fuera
+C 0xc337 la tabla de nombres
+C 0xc33a tres tercios
+C 0xc33e 0, 1, 2...
+C 0xc341 el registro 1
+C 0xc344 el bit de ver la pantalla
+C 0xc346 el registro 1
+C 0xc34a el valor
+C 0xc34d bit 7: es un registro
+C 0xc34f y el alto, o el numero de registro
+C 0xc352 el registro 1
+C 0xc355 sin ver la pantalla
+C 0xc359 desde el ultimo
+C 0xc35f lo escribe
+C 0xc36a la direccion
+C 0xc36b parte baja
+C 0xc370 y alta
+C 0xc373 el byte
+C 0xc374 al VDP
+C 0xc37d la direccion
+C 0xc37e parte baja
+C 0xc383 y alta
+C 0xc385 el numero
+C 0xc386 al VDP
+C 0xc388 y el siguiente
+C 0xc38f el primero, y los demas se copian de el
+C 0xc3b8 las lee
+C 0xc3bd donde se guardan
+C 0xc3c2 el registro que elige la fila
+C 0xc3c4 sin tocar los otros bits
+C 0xc3c7 la fila C
+C 0xc3c9 sus ocho teclas
+C 0xc3cb la guarda
+C 0xc3cf nueve
+C 0xc3d3 mando del puerto 1
+C 0xc3d6 sus botones y su palanca
+C 0xc3d9 y el del puerto 2
+C 0xc3dc registro 15 del PSG
+C 0xc3de elige el 15
+C 0xc3e2 el puerto
+C 0xc3e4 que mando
+C 0xc3e6 registro 14
+C 0xc3e8 elige el 14
+C 0xc3ea la palanca y los botones
+C 0xc3ec los bits que sobran
+C 0xc3ee lo guarda
+C 0xc3f1 todas las filas
+C 0xc3f4 la letra de antes
+C 0xc3f9 que hay ahora
+C 0xc405 sin cambios: la repeticion, desde cero
+C 0xc40e lo que hay que esperar
+C 0xc412 lo que lleva
+C 0xc419 no pasa del tope
+C 0xc421 ya repetia?
+C 0xc424 una espera menos
+C 0xc43b una menos
+C 0xc440 cada cuanto
+C 0xc448 las filas
+C 0xc44b once
+C 0xc44d alguna pulsada?
+C 0xc44e ninguna en esta fila
+C 0xc455 tecla n
+C 0xc45a que bit
+C 0xc45d el que este a cero
+C 0xc460 la fila
+C 0xc463 x 8
+C 0xc466 mas el bit
+C 0xc467 el numero de tecla
+C 0xc46d su letra
+C 0xc470 en la tabla
+C 0xc472 la guarda
+C 0xc477 la fila: A / 8
+C 0xc47b entre ocho
+C 0xc47d las filas leidas
+C 0xc482 en las filas leidas
+C 0xc483 el bit
+C 0xc488 monta un bit n,(hl)...
+C 0xc48a ...en la instruccion de abajo
+C 0xc48d el bit lo pone 0xC48A
+C 0xc490 la mira
+C 0xc496 si esta pulsada
+C 0xc49c la semilla, que sube con cada interrupcion
+C 0xc49f el contador de refresco del Z80
+C 0xc4a3 x 1
+C 0xc4a5 x 4
+C 0xc4a6 x 2
+C 0xc4a7 x 5
+C 0xc4a8 x 40
+C 0xc4aa x 32
+C 0xc4ab x 41
+C 0xc4ac para la proxima
+C 0xc4e3 los dos bytes
+C 0xc54c cuantas
+C 0xc550 las que quedan, mas una
+C 0xc552 sin tecla nueva
+C 0xc557 donde se guardan
+C 0xc55a el cursor
+C 0xc55d hay tecla nueva?
+C 0xc560 espera
+C 0xc563 y la da por vista
+C 0xc567 cual es
+C 0xc56a una letra
+C 0xc56c si tecla letra >= 32
+C 0xc56e la de borrar
+C 0xc570 si tecla letra es 16
+C 0xc572 RETURN
+C 0xc574 si tecla letra no es 13
+C 0xc576 quita el cursor
+C 0xc578 con un espacio
+C 0xc57e las que se han escrito
+C 0xc582 a p1
+C 0xc586 no hay nada que borrar?
+C 0xc58b una letra atras
+C 0xc58d un espacio en su sitio
+C 0xc593 y el cursor, atras
+C 0xc59a hasta la Z
+C 0xc59e cabe?
+C 0xc5a1 la guarda
+C 0xc5a3 y la escribe
+C 0xc5ac pitar al no caber?
+C 0xc5b2 siempre a cero: no pita
+C 0xc5b7 el contador de cuadros
+C 0xc5bc apagado, un espacio
+C 0xc5c0 encendido
+C 0xc5c5 y vuelve a su columna
+C 0xc5cf dieciseis bits
+C 0xc5d2 el doble
+C 0xc5d3 el multiplicador, por BC...
+C 0xc5d5 ...y A
+C 0xc5d6 si toca, suma
+C 0xc5dc se ha pasado
+C 0xc5e1 se ha pasado
+C 0xc5e6 desde cero
+C 0xc5e7 ocho bits
+C 0xc5e9 el doble
+C 0xc5ec si toca, suma
+C 0xc5f7 el cociente
+C 0xc5fb dieciseis bits
+C 0xc5fd un bit al resto
+C 0xc601 al resto
+C 0xc603 cabe?
+C 0xc607 no: lo deja como estaba
+C 0xc608 el bit del cociente
+C 0xc60e el ultimo bit
+C 0xc610 el resto
+C 0xc616 lo que se divide
+C 0xc618 ocho bits
+C 0xc61a un bit al resto
+C 0xc61d cabe?
+C 0xc620 no: lo deja como estaba
+C 0xc624 el ultimo bit
+C 0xc626 el resto
+C 0xc62f mil vueltas
+C 0xc634 mil
+C 0xc63a mientras haya una pulsada
+C 0xc63d ninguna?
+C 0xc641 mientras no haya ninguna
+C 0xc644 ninguna?
+C 0xc649 mil vueltas
+C 0xc64e las filas
+C 0xc654 modo cifras
+C 0xc65a un 0
+C 0xc65f nada
+C 0xc662 un espacio
+C 0xc670 con signo?
+C 0xc673 negativo?
+C 0xc677 sin signo
+C 0xc67a el menos
+C 0xc682 que hacer con los ceros
+C 0xc685 y con el signo
+C 0xc688 desde las centenas
+C 0xc69c modo cifras
+C 0xc69f sin decenas?
+C 0xc6a3 cuantas decenas
+C 0xc6a9 cuantas centenas
+C 0xc6b3 resta hasta pasarse
+C 0xc6b7 devuelve la ultima
+C 0xc6ba un cero: puede ser de los de delante
+C 0xc6bc desde aqui, ceros de verdad
+C 0xc6bf nada que escribir
+C 0xc6c3 la vuelta apunta al texto
+C 0xc6c4 una letra
+C 0xc6c9 la escribe
+C 0xc6ce sigue detras de el
+C 0xc6dd un pitido
+C 0xc6e2 donde
+C 0xc6e5 salto de linea
+C 0xc6ea tabulador
+C 0xc6ee atras
+C 0xc6f6 una columna
+C 0xc6fa al final de la fila anterior
+C 0xc704 lo que salta
+C 0xc708 cabe?
+C 0xc710 el espacio
+C 0xc714 minusculas...
+C 0xc718 hasta la z
+C 0xc71c ...a mayusculas
+C 0xc71e las letras empiezan en el +
+C 0xc720 ocho bytes por letra
+C 0xc725 por ocho
+C 0xc726 la letra, desde 0xC974
+C 0xc72b la columna x 8
+C 0xc731 HL = donde va
+C 0xc732 la direccion en el VDP
+C 0xc733 parte baja
+C 0xc735 posicion
+C 0xc73b y alta
+C 0xc73e letra doble?
+C 0xc742 ocho lineas
+C 0xc744 una
+C 0xc745 al VDP
+C 0xc747 doble: cada linea, dos veces
+C 0xc74b repetida
+C 0xc755 y sigue en el caracter de debajo
+C 0xc757 parte baja
+C 0xc75b la fila de debajo
+C 0xc75e las otras cuatro
+C 0xc761 dos veces
+C 0xc764 a la VRAM
+C 0xc769 el color
+C 0xc76b parte baja
+C 0xc76e en la tabla de colores
+C 0xc770 y alta
+C 0xc773 ocho lineas
+C 0xc775 colores texto
+C 0xc778 al VDP
+C 0xc781 y el del caracter de debajo
+C 0xc783 parte baja
+C 0xc788 la fila de debajo
+C 0xc78d colores texto
+C 0xc790 al VDP
+C 0xc795 la columna siguiente
+C 0xc79a cabe?
+C 0xc79e al principio de la fila de abajo
+C 0xc7a2 25 filas
+C 0xc7a7 lo guarda
+C 0xc7af lo toca
+C 0xc7b8 tono y espera
+C 0xc7bb muy corto
+C 0xc7bd lo toca
+C 0xc7c5 tono 90
+C 0xc7c8 seis tandas
+C 0xc7cb solo el canal A
+C 0xc7cf al PSG
+C 0xc7d2 calla los tres
+C 0xc7d5 parte baja del tono
+C 0xc7da y la alta
+C 0xc7e0 el volumen
+C 0xc7e2 volumen 10
+C 0xc7e7 lo que dura
+C 0xc7eb y calla
+C 0xc7f0 canal A
+C 0xc7f5 canal B
+C 0xc7fa canal C
+C 0xc7fc volumen 0
+C 0xc803 el canal que toca
+C 0xc806 los tres, parados
+C 0xc809 el B
+C 0xc80c el C
+C 0xc80f el mezclador
+C 0xc811 solo tonos
+C 0xc814 los efectos...
+C 0xc817 ...al call de 0xC2F7
+C 0xc81e al PSG
+C 0xc821 el ruido, lo mas grave
+C 0xc825 al PSG
+C 0xc828 y calla
+C 0xc82d el canal, escrito por 0xC841
+C 0xc831 canal A
+C 0xc837 o canal B
+C 0xc83b el otro, para la proxima
+C 0xc841 de los dos primeros
+C 0xc844 los datos
+C 0xc848 en marcha
+C 0xc84c sin esperar
+C 0xc850 desde aqui
+C 0xc853 por donde va
+C 0xc856 interrupciones por paso
+C 0xc859 en su canal
+C 0xc85e el canal A
+C 0xc862 tres
+C 0xc865 parado
+C 0xc86b todavia dura el paso?
+C 0xc871 una interrupcion menos
+C 0xc876 la duracion
+C 0xc879 la espera
+C 0xc87c por donde va
+C 0xc87f por donde va
+C 0xc882 el paso
+C 0xc883 0xFF: se acabo
+C 0xc887 canal parado
+C 0xc88b volumen 0
+C 0xc890 bit 2: tono; si no, ruido
+C 0xc892 el mezclador, escrito por 0xC89F
+C 0xc896 abre el tono
+C 0xc89b lo cierra
+C 0xc89f para la proxima
+C 0xc8a4 al PSG
+C 0xc8a8 el tono, parte baja
+C 0xc8aa el siguiente
+C 0xc8ad para la proxima
+C 0xc8b0 el registro del tono
+C 0xc8b4 al PSG
+C 0xc8b7 la parte alta
+C 0xc8b8 dos bits
+C 0xc8bd el registro siguiente
+C 0xc8c0 el volumen, en los cuatro bits de arriba
+C 0xc8c7 los cuatro bits altos, abajo
+C 0xc8c9 su registro
+C 0xc8cc al PSG
+C 0xc8cf el canal siguiente
+C 0xc8d2 nueve bytes por canal
+C 0xcb1e el mapa
+C 0xcb21 a la instruccion de 0xCB79
+C 0xcb24 las fichas
+C 0xcb27 a la de 0xCBB2
+C 0xcb2a el ancho
+C 0xcb2d para multiplicar
+C 0xcb30 y para bajar una fila
+C 0xcb34 la linea
+C 0xcb37 para los dibujos
+C 0xcb3b las lineas que sobran de la ficha
+C 0xcb3d para luego
+C 0xcb40 linea / 16: la fila de fichas
+C 0xcb50 en DE
+C 0xcb51 por el ancho del mapa
+C 0xcb53 el ancho, escrito por 0xCB2D
+C 0xcb5a si toca, suma
+C 0xcb60 la columna
+C 0xcb63 de cuatro en cuatro: caracteres
+C 0xcb6b para los dibujos
+C 0xcb6f impar: un caracter mas
+C 0xcb71 cambia la instruccion de 0xCC46
+C 0xcb74 de dos en dos: fichas
+C 0xcb78 mas la fila
+C 0xcb79 el mapa, escrito por 0xCB21
+C 0xcb7d la lista de lo que se ve: tres bytes por ficha
+C 0xcb82 diez filas
+C 0xcb88 diez fichas
+C 0xcb8b la ficha
+C 0xcb8c de la 26 a la 33 son todas el cesped liso
+C 0xcb90 y las que siguen
+C 0xcb96 las mismas, del reves
+C 0xcba0 el dibujo, sin el bit 7
+C 0xcba3 por 32 bytes
+C 0xcbb2 las fichas, escrito por 0xCB27
+C 0xcbb6 bit 7: hacia abajo o hacia arriba
+C 0xcbb8 se empieza por su primera linea
+C 0xcbba el 127, o de la 128 en adelante
+C 0xcbbe este trozo no llega a hacer nada: solo entra con el bit 7 puesto
+C 0xcbc6 se empieza por la ultima
+C 0xcbca la guarda
+C 0xcbd0 y hacia donde va
+C 0xcbd3 las fichas se apuntan por columnas
+C 0xcbd8 las que faltan de la fila
+C 0xcbdc la fila siguiente de la lista
+C 0xcbe4 la fila siguiente del mapa
+C 0xcbe5 el ancho, escrito por 0xCB30
+C 0xcbea diez filas
+C 0xcbee el bufer del campo
+C 0xcbf1 la lista
+C 0xcbf5 diez columnas de fichas
+C 0xcbf8 diez fichas hacia abajo
+C 0xcbfb de donde sale
+C 0xcc05 del derecho o del reves
+C 0xcc0b 4: el jr de 0xCC19 se salta lo que retrocede
+C 0xcc0f 0: no se lo salta
+C 0xcc10 lo escribe en el jr
+C 0xcc13 dieciseis lineas
+C 0xcc15 dos bytes
+C 0xcc19 lo escribe 0xCC10
+C 0xcc1b cuatro atras: la linea de encima
+C 0xcc20 la linea siguiente del bufer: 21 bytes
+C 0xcc28 la ficha de abajo
+C 0xcc2d vuelve arriba, dos bytes a la derecha
+C 0xcc33 la columna de fichas siguiente
+C 0xcc37 las lineas que sobran, escritas por 0xCB3D
+C 0xcc39 lo que hay que saltarse
+C 0xcc3f 21 bytes por linea
+C 0xcc46 y un byte mas si la columna es impar, escrito por 0xCB71
+C 0xcc4a el bufer
+C 0xcc4e donde empieza lo que se ve
+C 0xcc51 lo que falta de lado
+C 0xcc54 0 a 3, de dos puntos
+C 0xcc56 para los dibujos
+C 0xcc59 nada: ya esta
+C 0xcc5a uno, dos o tres
+C 0xcc5e cuatro puntos
+C 0xcc5f desde el final del bufer
+C 0xcc62 160 lineas
+C 0xcc65 21 bytes
+C 0xcc67 medio byte a la izquierda
+C 0xcc71 o de dos en dos puntos
+C 0xcc73 desde el final
+C 0xcc78 21 bytes
+C 0xcc7b un punto
+C 0xcc83 dos veces
+C 0xcc87 el dibujo
+C 0xcc8a lineas
+C 0xcc8c bytes, contando la mascara
+C 0xcc8e donde empiezan los datos
+C 0xcc92 lineas menos una
+C 0xcc93 para empezar por la ultima
+C 0xcc97 a los ldir
+C 0xcc9a y a las cuentas
+C 0xcc9e dos lineas atras
+C 0xcca0 cambia la instruccion de 0xCE39
+C 0xcca3 cambia la instruccion de 0xCE54
+C 0xcca6 la mitad: bytes de ancho
+C 0xcca9 cambia la instruccion de 0xCE41
+C 0xccac el salto de la mascara al dibujo
+C 0xccaf la columna
+C 0xccb3 par: los dibujos van de cuatro en cuatro puntos
+C 0xccb6 p2
+C 0xccb9 lo que se ha corrido el campo, escrito por 0xCC56
+C 0xccbf cambia la instruccion de 0xCD74
+C 0xccc2 lo que hay que correrlo
+C 0xccc5 cambia la instruccion de 0xCE59
+C 0xccc8 sin correr
+C 0xcccd corrido: un byte mas de ancho
+C 0xccce la otra copia
+C 0xccd1 uno, dos o tres
+C 0xccd3 la mascara de lo que entra por la izquierda
+C 0xccdd el jp de 0xCE2E
+C 0xcce0 y su mascara
+C 0xcce4 el ancho, a la cuenta del bufer
+C 0xcce7 la camiseta: blanca, o del color del campo
+C 0xccea los dos bits que cuentan
+C 0xcced la otra camiseta: el and de 0xCE8A mira tambien la mascara, y donde el dibujo es blanco se ve el campo
+C 0xccf0 al and de 0xCE8A
+C 0xccf4 bytes en total
+C 0xccf5 cambia la instruccion de 0xCE64
+C 0xccf8 cambia la instruccion de 0xCE73
+C 0xccfb bit 7: del reves
+C 0xcd00 del derecho
+C 0xcd03 la otra rama
+C 0xcd08 si el bit 7 de p4 es 0
+C 0xcd0a del reves
+C 0xcd12 el jp de 0xCE36
+C 0xcd15 y el de 0xCE51
+C 0xcd19 sumar o restar
+C 0xcd1c el recuadro que se ve
+C 0xcd20 la linea
+C 0xcd23 menos la de la camara
+C 0xcd2a cae por encima?
+C 0xcd2e del todo fuera
+C 0xcd33 asoma algo?
+C 0xcd37 por debajo?
+C 0xcd3a la linea dentro de lo que se ve
+C 0xcd3b por encima del recuadro?
+C 0xcd40 por debajo?
+C 0xcd48 recorta por arriba
+C 0xcd4a la primera linea que se ve
+C 0xcd4d nada a la vista
+C 0xcd51 las que se pierden
+C 0xcd54 empieza en el borde
+C 0xcd57 L = la primera linea
+C 0xcd58 y por abajo
+C 0xcd5c lo que se sale
+C 0xcd61 la ultima linea que se ve
+C 0xcd68 lo quita
+C 0xcd6d la primera linea, a 0xCDC3
+C 0xcd71 las que se saltan, a 0xCDC5
+C 0xcd74 la columna, escrita por 0xCCBF
+C 0xcd77 menos la de la camara
+C 0xcd7b de cuatro en cuatro: caracteres
+C 0xcd86 cae a la izquierda?
+C 0xcd8a del todo fuera
+C 0xcd93 a la derecha?
+C 0xcd99 por la izquierda del recuadro?
+C 0xcd9e o por la derecha?
+C 0xcda6 recorta por la izquierda
+C 0xcda8 la primera columna que se ve
+C 0xcdab nada a la vista
+C 0xcdb2 empieza en el borde
+C 0xcdb6 y por la derecha
+C 0xcdb8 la ultima columna que se ve
+C 0xcdbf lo quita
+C 0xcdc3 la primera linea, escrita por 0xCD6D
+C 0xcdc5 las que se saltan, escritas por 0xCD71
+C 0xcdc8 la columna, a 0xCE20
+C 0xcdcc el ancho, a 0xCE85
+C 0xcdd0 las lineas, a 0xCE28
+C 0xcdd4 y la linea, a 0xCE0A
+C 0xcdd8 el trozo de dibujo
+C 0xcddf su principio, en 0xCE81
+C 0xcde2 los datos, escritos por 0xCC8E
+C 0xcde5 bytes por linea
+C 0xcde7 las lineas que se saltan
+C 0xcdec add o sbc, lo que haya puesto 0xCD19
+C 0xcdf1 del reves?
+C 0xcdf6 si el bit 7 de p4 es 0
+C 0xcdf8 empieza por la ultima linea
+C 0xcdfb lineas menos una, escrito por 0xCC93
+C 0xce00 por el ancho
+C 0xce0a la linea x 21
+C 0xce0f 21 bytes por linea
+C 0xce1b lo que se ve del bufer
+C 0xce20 mas la columna
+C 0xce28 las lineas
+C 0xce2b la linea se prepara aparte
+C 0xce2e el salto lo escribe 0xCCDD: con o sin correr
+C 0xce31 el ancho
+C 0xce36 el salto lo escribe 0xCD12: del derecho o del reves
+C 0xce39 dos lineas atras
+C 0xce41 media linea: la mascara
+C 0xce46 lo que entra por la izquierda, sin tapar
+C 0xce4a la otra media: el dibujo
+C 0xce4e y su byte de mas
+C 0xce51 el salto lo escribe 0xCD15
+C 0xce54 lo escribe 0xCCA3
+C 0xce59 cuanto, escrito por 0xCCC5
+C 0xce5b uno, dos o tres
+C 0xce5f cuatro puntos
+C 0xce60 linea preparada
+C 0xce64 lo escribe 0xCCF5
+C 0xce66 medio byte a la derecha
+C 0xce6c y ya esta?
+C 0xce6e dos puntos
+C 0xce70 linea preparada
+C 0xce73 lo escribe 0xCCF8
+C 0xce76 uno
+C 0xce81 la linea preparada, escrita por 0xCDDF
+C 0xce85 el ancho que se ve
+C 0xce87 la mascara del color, escrita por 0xCCF0: la misma o la siguiente
+C 0xce8a lo escribe 0xCCF0
+C 0xce8d el dibujo con su camiseta
+C 0xce90 lo que hay
+C 0xce91 por la mascara
+C 0xce94 mas el dibujo
+C 0xce9d la linea de abajo del bufer
+C 0xcea2 las que quedan
+C 0xcea7 lo que se ve
+C 0xceaa cambia la instruccion de 0xCEF0
+C 0xcead 21 bytes por linea
+C 0xceb0 18 filas
+C 0xceb2 la fila 1
+C 0xceb6 la columna 5
+C 0xceb8 x 8
+C 0xcebb la direccion
+C 0xcec0 y el alto, o el numero de registro
+C 0xcec3 donde va por el bufer
+C 0xcec7 18 caracteres
+C 0xcecc sus ocho lineas, seguidas
+C 0xcecd a la VRAM
+C 0xced1 a la VRAM
+C 0xced5 a la VRAM
+C 0xced9 a la VRAM
+C 0xcedd a la VRAM
+C 0xcee1 a la VRAM
+C 0xcee5 a la VRAM
+C 0xcee9 a la VRAM
+C 0xceeb el caracter de la derecha
+C 0xcef0 la fila siguiente
+C 0xcef3 ocho lineas
+C 0xcef7 cambia la instruccion de 0xCEF0
+D 0x4000 0x4380 formaciones Donde se pone cada uno en los 28 saques, 32 bytes por saque: cinco jugadores del equipo 1 y cinco del 2 (linea, dos bytes, y columna) y a quien se maneja en cada equipo. Los 14 primeros los saca el equipo 2: centro, puerta (2), corner (2), banda (4), penalti y falta (4). Los otros 14, los del equipo 1: lo mismo, con los corners antes que los de puerta
+D 0x4380 0x4649 mapa_campo El campo: 31 filas de 23 fichas de 16 x 16. Con el bit 7, la ficha se pinta de abajo arriba
+D 0x4649 0x4658 sonido_toque El golpeo flojo, el control y el poste. Dos bytes por paso: volumen, tono o ruido y tono; acaba en 0xFF
+D 0x4658 0x46b5 sonido_gol El rugido del gol
+D 0x46b5 0x46cc sonido_entrada La entrada al suelo
+D 0x46cc 0x46db sonido_saque Los saques de banda y del portero
+D 0x46db 0x4708 sonido_silbato El silbato: once veces la misma pareja
+D 0x4708 0x4719 sonido_pitido El de los menus
+D 0x4719 0x477e pantalla_portada Las piezas de la portada: pieza, linea, columna (de cuatro en cuatro puntos) y cuantas veces (bit 7: hacia abajo). Acaba en 255
+D 0x477e 0x480b pantalla_recuadro El recuadro de los menus con las ocho banderas (piezas 39 a 46, desde 0x47B6)
+D 0x480b 0x48a0 pantalla_partido El marco del partido, con las barras de fuerza y el marcador. Los colores y las banderas (0x488B-0x489A) los cambia 0x83DC
+D 0x48a0 0x49f5 pantalla_resultados Los cuatro partidos de la jornada
+D 0x49f5 0x4ad6 pantalla_clasificacion Los dos grupos
+D 0x4ad6 0x4bd7 pantalla_finales Las semifinales y la final
+D 0x4bd7 0x4be3 tabla_pantallas Donde empieza cada una, contado desde 0x4719
+D 0x4be3 0x4f23 fichas_campo 26 fichas de 16 x 16 puntos, dos bytes por linea
+D 0x4f23 0x4f8d tabla_piezas Donde empieza cada una de las 53 piezas, contado desde 0x4F8D
+D 0x4f8d 0x55e8 piezas Las piezas de las pantallas: lineas, bytes de ancho (bit 7: lleva colores), el dibujo y un atributo del Spectrum por caracter. De la 39 a la 46, las banderas; la 47, el rotulo de Dinamic de la portada
+D 0x55e8 0x5670 tabla_dibujos Donde empieza cada uno de los 68 dibujos del partido, contado desde 0x5670
+D 0x5670 0x6c30 dibujos Los jugadores, el balon, los porteros y las porterias: lineas y bytes por linea, y en cada linea la mitad es dibujo y la otra mitad mascara
+D 0x6c30 0x6d64 titulo El rotulo de la portada: lineas, bytes de ancho (bit 7: con colores), el dibujo y sus atributos
+D 0x6e5f 0x6e6c texto_6e5f Texto: "0 campeonato"
+D 0x6e79 0x6e8a texto_6e79 Texto: "1 amistoso 1 jug"
+D 0x6e97 0x6ea8 texto_6e97 Texto: "2 amistoso 2 jug"
+D 0x6eb5 0x6ec1 texto_6eb5 Texto: "3 Redefinir"
+D 0x6ece 0x6ed5 texto_6ece Texto: "4 demo"
+D 0x6ee2 0x6ef8 texto_6ee2 Texto: "programa: Pedro Sudon"
+D 0x6f05 0x6f1b texto_6f05 Texto: "Graficos:  J.Cubedo y"
+D 0x6f28 0x6f30 texto_6f28 Texto: "Snatcho"
+D 0x6f40 0x6f47 texto_6f40 Texto: "@ 1989"
+D 0x7058 0x706a texto_7058 Texto: "Elige  Dificultad"
+D 0x7142 0x7144 texto_7142 1 espacio, para borrar
+D 0x71d1 0x71db texto_71d1 Texto: "Redefinir"
+D 0x71eb 0x71ff texto_71eb Texto: "1:Definir teclado 1"
+D 0x720c 0x7220 texto_720c Texto: "2:Definir teclado 2"
+D 0x7230 0x7243 texto_7230 Texto: "0:Todas las teclas"
+D 0x7338 0x733a texto_7338 1 espacio, para borrar
+D 0x740c 0x7420 texto_740c Texto: "Numero de jugadores"
+D 0x749c 0x74ac texto_749c Texto: "Nombre jugador "
+D 0x74b5 0x74b7 texto_74b5 1 espacio, para borrar
+D 0x754d 0x755d texto_754d Texto: " Datos jugador "
+D 0x7566 0x7568 texto_7566 1 espacio, para borrar
+D 0x75f0 0x7601 texto_75f0 Texto: "Correcto ?  s/n "
+D 0x7721 0x7732 texto_7721 Texto: "Control jugador "
+D 0x796d 0x796f texto_796d Texto: ":"
+D 0x799d 0x79b1 texto_799d Texto: "Resultados jornada "
+D 0x79c7 0x79cf texto_79c7 Texto: "grupo 1"
+D 0x79dc 0x79e4 texto_79dc Texto: "grupo 2"
+D 0x7bf4 0x7c0f texto_7bf4 Texto: "Clasificacion  provisional"
+D 0x7c22 0x7c3b texto_7c22 Texto: "Clasificacion definitiva"
+D 0x7c4b 0x7c53 texto_7c4b Texto: "grupo 1"
+D 0x7c60 0x7c68 texto_7c60 Texto: "grupo 2"
+D 0x7ec4 0x7ec6 texto_7ec4 Texto: ":"
+D 0x7ee0 0x7ee2 texto_7ee0 1 espacio, para borrar
+D 0x7f04 0x7f06 texto_7f04 1 espacio, para borrar
+D 0x7f2f 0x7f31 texto_7f2f Texto: ":"
+D 0x7f4a 0x7f4c texto_7f4a Texto: ":"
+D 0x7f5f 0x7f6b texto_7f5f Texto: "Semifinal 1"
+D 0x7f78 0x7f84 texto_7f78 Texto: "Semifinal 2"
+D 0x7f91 0x7f97 texto_7f91 Texto: "Final"
+D 0x8085 0x8088 texto_8085 Texto: "a:"
+D 0x80d5 0x80d8 texto_80d5 Texto: "b:"
+D 0x8125 0x812a texto_8125 Texto: " a: "
+D 0x814c 0x8151 texto_814c Texto: " b: "
+D 0x817e 0x8192 texto_817e Texto: " Cambia  controles "
+D 0x819f 0x81b0 texto_819f Texto: "    DEMOSTRACION"
+D 0x81bb 0x81ce texto_81bb Texto: "S Comenzar partido"
+D 0x8293 0x82a7 texto_8293 Texto: "partido  automatico"
+D 0x82bb 0x82ce texto_82bb Texto: "ver partido ?  s/n"
+D 0x8432 0x8444 texto_8432 Texto: " tiempo de juego "
+D 0x85b2 0x85c6 texto_85b2 Texto: "partido  finalizado"
+D 0x85da 0x85ea texto_85da Texto: "Pulsa una tecla"
+D 0x8613 0x8615 texto_8613 1 espacio, para borrar
+D 0x8631 0x8633 texto_8631 1 espacio, para borrar
+D 0x8bd0 0x8be3 texto_8bd0 18 espacios, para borrar
+D 0x8bfa 0x8c0d texto_8bfa 18 espacios, para borrar
+D 0x8c60 0x8c71 texto_8c60 Texto: "Selecciona pais "
+D 0x8df8 0x8dfa texto_8df8 1 espacio, para borrar
+D 0x8e9a 0x8ec6 relleno_1 Un salto a la entrada de desarrollo y ceros: el final del primer programa compilado. No pasa por el ningun camino
+D 0x90cc 0x90ce texto_90cc Texto: ":"
+D 0x9ea6 0x9eb3 texto_9ea6 Texto: " a abandonar"
+D 0x9ec0 0x9ece texto_9ec0 Texto: " c Continuar "
+D 0xb777 0xb798 relleno_2 Lo mismo, al final del segundo
+D 0xb7a1 0xb7a4 v_desarrollo Entrada de la tabla que no usa nadie: el arranque de desarrollo de 0xC8F9
+D 0xb7b0 0xb7b3 v_sin_uso_1 Otra que no se usa: no hace nada
+D 0xb7b9 0xb7bc v_azar_entre Otra que no se usa
+D 0xb7bf 0xb7c2 v_lee_numero Otra que no se usa
+D 0xb7d4 0xb7d7 v_sin_uso_2 Otra que no se usa: no hace nada
+D 0xb7da 0xb7dd v_escribe_numero Otra que no se usa
+D 0xb7e0 0xb7e3 v_escribe_letra Otra que no se usa
+D 0xb7e6 0xb7e9 v_tabula Otra que no se usa
+D 0xb7ec 0xb7ef v_sin_uso_3 Otra que no se usa: no hace nada
+D 0xb810 0xb813 v_sin_signo_8 Otra que no se usa
+D 0xb81d 0xb81f tecla_pulsada_ahora El numero de la tecla que hay pulsada (255, ninguna) y su letra
+D 0xb81f 0xb820 colores_de_letra Blanco sobre negro (0xF1)
+D 0xb820 0xb822 fila_y_columna Donde se escribe la proxima letra
+D 0xb822 0xb823 doble_altura 1: letras de 16 lineas
+D 0xb823 0xb824 como_se_escriben_numeros 0 con espacios, 1 con ceros, 5 sin las decenas si no las hay...
+D 0xb824 0xb826 teclas_de_partido De fabrica, H para la pausa y 9 para la velocidad
+D 0xb826 0xb83a controles Accion, arriba, abajo, izquierda y derecha. Teclado 1: espacio, Q, A, F y G. Teclado 2: cursor abajo, RETURN, SHIFT, cursor arriba y cursor derecha. Y los dos joysticks, que se leen como dos filas mas del teclado (la 9 y la 10)
+D 0xb83a 0xb844 controles_del_partido Los del equipo 1 y los del 2, copiados de arriba
+D 0xb844 0xb854 mandos_buenos A que mando equivale cada combinacion: las que llevan arriba y abajo, o izquierda y derecha, a la vez se quedan en ninguno
+D 0xb854 0xb864 mando_contrario El mando opuesto a cada uno
+D 0xb864 0xb874 giros_de_correr De cada mando, el dibujo que le toca (bit 7: del reves; 255, el de antes)
+D 0xb874 0xb884 giros_de_chutar Lo mismo para chutar y para entrar al suelo
+D 0xb884 0xb88f giros_de_banda Lo mismo para sacar de banda
+D 0xb88f 0xb89f giros_de_caido Lo mismo para el que esta en el suelo
+D 0xb89f 0xb8a7 pasos Cuatro pasos de la carrera y cuatro del salto: lo que se suma al dibujo
+D 0xb8a7 0xb8af vuelos Los cuatro vuelos del balon, segun la fuerza
+D 0xb8af 0xb8b7 velocidades_chut De cada fuerza, a cuantas lineas y pasos cae: 38 y 18, 98 y 48, 130 y 64, 214 y 106
+D 0xb8b7 0xb8c0 vuelo_raso Las alturas del balon, cuadro a cuadro, hasta un cero
+D 0xb8c0 0xb8cb vuelo_medio
+D 0xb8cb 0xb8d8 vuelo_alto
+D 0xb8d8 0xb8e7 vuelo_corto El de menos fuerza
+D 0xb8e7 0xb94b sitio_del_balon Donde va el balon respecto al que lo lleva: lado y largo, mas 16. Una fila por cuadro de la carrera, y la ultima para cuando entra al suelo
+D 0xb94b 0xb963 banderas_en_fila En que orden las recorre el cursor: pais, columna y linea
+D 0xb963 0xb96b pais_de_jugador El pais de cada uno de los ocho jugadores del campeonato
+D 0xb96b 0xb973 control_de_jugador Y su control
+D 0xb973 0xb97b jugador_de_pais Quien lleva cada pais; 0, el ordenador
+D 0xb97b 0xb983 puntos Los de los ocho equipos
+D 0xb983 0xb98b diferencia_goles Empieza en 100
+D 0xb98b 0xb993 clasificados Los equipos de los dos grupos, ordenados
+D 0xb993 0xb9ab calendario Los cuatro partidos de cada una de las tres jornadas
+D 0xb9ab 0xb9b3 goles_jornada Los resultados de los cuatro partidos
+D 0xb9b3 0xb9bb hueco_bandera_resultados De cada bandera, en que byte de la lista de piezas (0x480B + 400) va
+D 0xb9bb 0xb9c3 sitio_resultados Fila y columna de cada resultado
+D 0xb9c3 0xb9cb hueco_bandera_clasificacion Lo mismo en la lista de la clasificacion (0x480B + 600)
+D 0xb9cb 0xb9d3 sitio_clasificacion Fila y columna de los puntos
+D 0xb9d3 0xb9db hueco_bandera_finales Y en la de las finales (0x480B + 900)
+D 0xb9db 0xb9fb camisetas_paises De los ocho paises, camiseta y color de la barra; y luego, los que se pone si el rival lleva los mismos
+D 0xb9fb 0xbc6b nombres_jugadores Seis nombres por pais, de 13 letras: cinco jugadores y el portero
+D 0xbc6b 0xbcbb paises Los ocho paises, de 10 letras. El ; es la N con tilde
+D 0xbcbb 0xbd23 avisos Los ocho avisos, de 13 letras
+D 0xbd23 0xbd69 nombres_teclas Las siete cosas que se redefinen, de 10 letras
+D 0xbd69 0xbda0 nombres_controles Los cinco controles, de 11 letras
+D 0xbda0 0xbdab firma "Pedro Sudon": no se escribe nunca, y los nombres de los jugadores del campeonato van justo detras
+D 0xbdab 0xbe05 nombres_escritos El nombre del jugador 0, "-dinamic-", es el que lleva el ordenador; los otros ocho los teclean los jugadores
+D 0xbe05 0xbe08 reloj_del_partido Minutos, segundos y cuadros de un cincuentavo
+D 0xbe53 0xbe55 nombre_puesto El jugador y el pais que hay escritos abajo, para no repetirlos
+D 0xbeec 0xbef6 sin_signo_8 A sin signo, en p1. No la llama nadie
+D 0xbf17 0xbf22 filas_del_teclado Las nueve filas del teclado y los dos mandos: un bit a 0 es una tecla pulsada
+D 0xbf22 0xbf25 cuenta_cuadros Sube con cada interrupcion
+D 0xbf25 0xbf27 semilla_del_azar Tambien sube con cada una
+D 0xbf27 0xbf28 se_ha_pasado 0xFF si la multiplicacion no cabe
+D 0xbf28 0xbf2a resto_division
+D 0xbf2a 0xbf64 sin_uso_bf2a Aqui guardaria lee_numero lo tecleado
+D 0xbf64 0xbf6b repeticion Lo que gobierna la repeticion de teclas: esperas y cuentas
+D 0xbf6b 0xbf75 registros_vdp Los ocho registros del VDP: SCREEN 2
+D 0xbf75 0xbfca letra_de_tecla La letra de cada tecla
+D 0xbfca 0xbfd0 ranuras Las que se van probando al buscar la RAM
+D 0xbfd0 0xbfe3 texto_ram Insuficiente RAM!
+D 0xc10e 0xc14e atributos_a_colores De atributo del Spectrum (tinta y papel) a colores del MSX
+D 0xc14e 0xc18e atributos_con_brillo Lo mismo con el bit 6. Solo se lee la primera mitad: ese bit se quita antes (0xC0E2)
+D 0xc18e 0xc1c6 sin_llamar_1 Copiar a la VRAM y leer y escribir un byte suelto: no los llama nadie
+D 0xc224 0xc22f sin_llamar_2 Apuntar una direccion de la VRAM: no lo llama nadie
+D 0xc398 0xc3b7 sin_llamar_3 Cambiar el color del borde, de la tinta y del fondo: no lo llama nadie
+D 0xc4b2 0xc4e0 azar_entre Un numero al azar entre dos. No lo llama nadie
+D 0xc4e7 0xc54c lee_numero Leer un numero tecleado. No lo llama nadie
+D 0xc665 0xc670 negativo_16 El menos de los numeros de 16 bits. Solo lo usa la rutina de abajo
+D 0xc68a 0xc69c escribe_numero Los numeros de cinco cifras. No la llama nadie
+D 0xc6cf 0xc6d3 pita_letra Escribir el caracter 7. No se usa
+D 0xc6d7 0xc6d9 tabula Escribir el 9. No se usa
+D 0xc8de 0xc8f9 canales Tres canales de nueve bytes: en marcha, espera, datos (2), registros de tono y volumen, los dos del mezclador y cuadros por paso
+D 0xc8f9 0xc974 arranque_de_desarrollo El que usaban al programar: Q espera el programa de otro ordenador por los puertos 0 a 3, E o 4 lo arrancan. Nadie salta aqui
+D 0xc974 0xcaf4 letra Del espacio a la Z, ocho bytes cada una; las tildes, minusculas y demas no estan
+D 0xcaf4 0xcb1d sin_llamar_4 Llenar un trozo de linea en la pantalla. No lo llama nadie
+D 0xcb1d 0xcb1e nada_2 El ret al que van las entradas sin uso de la tabla
+D 0xceff 0xcf03 recuadro_visible Primera y ultima linea y primera y ultima columna de lo que se ve
+D 0xcf03 0xcf23 linea_preparada La linea del dibujo que se esta mezclando
+D 0xcf23 0xcf25 camara_linea
+D 0xcf25 0xcf27 camara_columna
+D 0xcf27 0xcf29 principio_visible Donde empieza en el bufer lo que se ve
+D 0xcf29 0xd069 sin_escribir Relleno
+D 0xd069 0xd195 lista_de_fichas Las cien fichas que se ven: de donde sale cada una (2) y si va hacia abajo o hacia arriba
+D 0xd195 0xd1c4 resto_dos Un trozo de los mensajes del MS-DOS ("Bad command or file name"), de lo que hubiera en la memoria del ordenador con el que lo hicieron
+D 0xd1c4 0xd41c enlace_desarrollo El enlace con ese otro ordenador: recibe memoria, la manda y para el programa en un punto. Se comunica por los puertos 0 a 3. Nada lo llama
+F 0x4000 15,15,2
+F 0x4380 23
+F 0x4649 2
+F 0x4658 16
+F 0x46b5 2
+F 0x46cc 2
+F 0x46db 4
+F 0x4708 2
+F 0x4719 4
+F 0x477e 4
+F 0x480b 4
+F 0x48a0 4
+F 0x49f5 4
+F 0x4ad6 4
+F 0x4bd7 w6
+F 0x4be3 16
+F 0x4f23 w8
+F 0x4f8d 16
+F 0x55e8 w8
+F 0x5670 16
+F 0x6c30 2,16
+F 0x8e9a 3,16
+F 0xb777 3,16
+F 0xb820 1
+F 0xb826 5
+F 0xb83a 5
+F 0xb844 16
+F 0xb854 16
+F 0xb864 16
+F 0xb874 16
+F 0xb884 11
+F 0xb88f 16
+F 0xb89f 4
+F 0xb8a7 w4
+F 0xb8af 2
+F 0xb8e7 20
+F 0xb94b 3
+F 0xb98b 4
+F 0xb993 8
+F 0xb9bb 2
+F 0xb9cb 2
+F 0xb9db 8
+F 0xb9fb 13
+F 0xbc6b 10
+F 0xbcbb 13
+F 0xbd23 10
+F 0xbd69 11
+F 0xbdab 10
+F 0xbf25 w1
+F 0xbf28 w1
+F 0xbf2a 16
+F 0xbf6b 1,8
+F 0xbf75 16
+F 0xc10e 16
+F 0xc14e 16
+F 0xc18e 16
+F 0xc398 16
+F 0xc4b2 16
+F 0xc4e7 16
+F 0xc8de 9
+F 0xc8f9 16
+F 0xc974 8
+F 0xcaf4 16
+F 0xcf03 16
+F 0xcf23 w1
+F 0xcf25 w1
+F 0xcf27 w1
+F 0xcf29 16
+F 0xd069 15
+F 0xd195 47
+F 0xd1c4 16
+F 0x6e5f 32
+F 0x6e79 32
+F 0x6e97 32
+F 0x6eb5 32
+F 0x6ece 32
+F 0x6ee2 32
+F 0x6f05 32
+F 0x6f28 32
+F 0x6f40 32
+F 0x740c 32
+F 0x749c 32
+F 0x74b5 32
+F 0x754d 32
+F 0x7566 32
+F 0x75f0 32
+F 0x8085 32
+F 0x80d5 32
+F 0x8125 32
+F 0x814c 32
+F 0x817e 32
+F 0x819f 32
+F 0x8432 32
+F 0x85b2 32
+F 0x85da 32
+F 0x8613 32
+F 0x8631 32
+F 0x90cc 32
+F 0x8bd0 32
+F 0x8bfa 32
+F 0x9ea6 32
+F 0x9ec0 32
+F 0x7142 32
+F 0x81bb 32
+F 0x8293 32
+F 0x82bb 32
+F 0x796d 32
+F 0x799d 32
+F 0x79c7 32
+F 0x79dc 32
+F 0x7bf4 32
+F 0x7c4b 32
+F 0x7c60 32
+F 0x7c22 32
+F 0x7ec4 32
+F 0x7ee0 32
+F 0x7f04 32
+F 0x7f2f 32
+F 0x7f4a 32
+F 0x7f5f 32
+F 0x7f78 32
+F 0x7f91 32
+F 0x7721 32
+F 0x8c60 32
+F 0x8df8 32
+F 0x7058 32
+F 0x71d1 32
+F 0x71eb 32
+F 0x720c 32
+F 0x7230 32
+F 0x7338 32

@@ -1,0 +1,15 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0xc800 muda_skil0
+B 0xc800 ===== MUDAR SKIL0 A LA PAGINA 1 =====
+B 0xc800 skil0 se carga en 0x8800 y arranca aqui: copia sus 16 KB a la RAM de 0x4000-0x7FFF, donde el BASIC tiene su ROM, y vuelve.
+C 0xc800 el BASIC no puede interrumpir sin su ROM
+C 0xc801 RAM en la pagina 1, lo que apunto slots
+C 0xc804 la ranura
+C 0xc806 y su ranura secundaria
+C 0xc80c donde se ha cargado
+C 0xc80f donde se ejecuta
+C 0xc812 16 KB
+C 0xc817 las ranuras del BASIC
+C 0xc81c ya puede interrumpir
+C 0xc81d y sigue el cargador
+D 0xc81e 0xc81f resto_c81e Un byte de mas

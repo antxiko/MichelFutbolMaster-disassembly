@@ -1,0 +1,7 @@
+0xD9DF  # traslado_2 salta aqui
+0xBC3C  # la interrupcion: 0xBB81 pone jp 0xBC3C en 0xFDFD, que es adonde lleva la tabla de IM 2 (0xFE00, llena de 0xFD)
+0xC15F  # el sonido de cada interrupcion: 0xC115 escribe esta direccion en el call de 0xBC54
+0xC67E  # 0xC557 escribe aqui o en 0xC682 el jp de 0xC67B: dibujo del derecho o del reves
+0xC686  # 0xC52F escribe aqui o en 0xC676 el jp de 0xC673: con el dibujo corrido 1, 2 o 3 puntos
+0xC699  # 0xC55A escribe aqui o en 0xC69D el jp de 0xC696
+0xC46D  # 0xC462 escribe 0 o 4 en el jr de 0xC46B: con 0 cae aqui

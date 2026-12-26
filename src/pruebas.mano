@@ -1,0 +1,661 @@
+# Las cinco pruebas (cara B). Escritas en ensamblador, no compiladas.
+4000 == ===== SUPER SKILLS: LAS CINCO PRUEBAS =====
+4000 == Regates, control de balon, pase largo, remates y penaltis, en ese orden y otra vez desde el principio con un nivel mas. La dificultad
+4000 == sube hasta el nivel 3 y ahi se queda. Las variables van metidas entre las rutinas (src/variables_b.txt).
+4000 == Estas direcciones son las de la pagina 1 (0x4000-0x7FFF) y las primeras de la 2; el resto, en src/programa.asm.
+4000 =pruebas
+4001 los ultimos dibujos, de donde los deja la cinta...
+4004 ...a despues del bufer del campo, que va a ocupar su sitio
+4007 3.992 bytes
+400c =de_nuevo
+4011 los sonidos
+4014 =titulo
+4015 sin pausa
+401a marca el mando que hay elegido
+4020 dos cuadros
+4023 el marco
+4026 =escribe_titulo
+402d la paciencia, 65.500 vueltas
+4033 =espera_en_titulo
+403c nadie toca nada: los records
+4042 la 0: a jugar
+4049 la 1: teclado
+4053 la 2: joystick
+405d la 3: redefinir
+4065 con el joystick, el boton tambien empieza
+4078 =empieza
+4079 cuatro vidas
+407e y ni un punto
+4084 nivel 1
+408c =primera_prueba
+4091 =siguiente_prueba Dice cual toca y salta a ella metiendo su direccion en la pila
+409b la tabla de las pruebas
+40a3 ya vale la pausa
+40a8 a la prueba
+40a9 =prueba_acabada Aqui vuelven todas: cuenta los puntos y, si quedan vidas, a por la siguiente
+40b2 los puntos
+40b8 sin vidas?
+40c4 cinco pruebas
+40c8 y otra vuelta, un nivel mas
+40cf la dificultad no pasa de 3
+40db =se_acabo GAME OVER, y los records si toca
+40eb =cambia_mando
+40f4 =marca_mando El elegido, en azul celeste; y pone su tecla de pausa en la interrupcion
+40f4 magenta y dos espacios
+40f7 los dos sin marcar
+4102 las teclas del teclado
+4105 su texto
+410e o las del joystick
+4116 la sexta es la de la pausa
+411e su letra
+4123 al cp de 0xBD47
+4127 celeste
+4129 y una coma, que es una flecha
+419d =mira_record El primero que tenga menos puntos deja su sitio
+41a2 diez puestos
+41b0 tiene menos?
+41b4 diez bytes por puesto
+41bc no entra
+41bf espera una tecla
+41c6 =entra_en_la_lista
+41c7 que puesto
+41d3 NUEVO RECORD
+41e5 el ultimo no mueve a nadie
+41ec los de debajo, un puesto mas abajo
+41fd sus puntos
+4208 y ocho puntos donde ira el nombre
+4215 la lista
+421b dos filas por puesto
+4227 ocho letras
+422d que lo escriba
+423e solo las letras y los signos de siempre
+424c espera una tecla
+4256 =fin_y_puntos GAME OVER, FINAL SCORE y los puntos
+4263 =presenta_prueba NIVEL, SKILL y el nombre, con las dos flechas encendidas a ratos. Cualquier tecla empieza; escribir FAFULIN FAFULON la da por superada
+4267 =espera_que_suelte
+4272 =flechas_encendidas
+427f la de la derecha
+4288 alguna tecla?
+428d =flechas_apagadas
+42a8 =mira_la_palabra
+42ab la primera letra
+42ad la que toca
+42bd =primera_letra La F
+42c6 =letra_buena
+42d6 la palabra entera
+42d8 =suelta_la_letra
+42df =a_la_prueba
+42f1 =palabra_entera Vuelve sin jugarla: cuatro vidas y 20 aciertos
+42f1 no vuelve a la prueba
+42f7 20 aciertos
+42ff =cabecera_de_prueba
+431e el nombre de la prueba
+432e =escribe_marcador SCORE e HISCORE
+43d9 =pantalla_records Sale sola si nadie toca nada en el titulo
+43df 4.000 vueltas
+43e5 =espera_en_records
+43fc =escribe_records
+4406 desde la fila 4, columna 9
+4410 diez
+4412 =un_record
+4424 ocho letras
+4426 =una_letra
+442d dos espacios
+4459 =cuenta_puntos Los aciertos, de uno en uno, por lo que vale cada prueba en cada dificultad
+4459 sin aciertos, nada
+4461 PUNTUACION
+446a lo que vale en la dificultad 1
+4474 en la 2
+4479 y en la 3
+448e =suma_un_acierto
+44a2 y sube el record
+44e0 =angulo_a_vector Los grados van al reves que un reloj, con el 0 a la derecha. Saca hacia donde mira el jugador, el coseno (de lado), el seno (de largo) y sus signos
+44e6 90 grados
+44fb de 270 a 360
+450c =entre_180_y_270
+451d =entre_90_y_180
+452f =menos_de_90
+453e =guarda_vector
+454f =busca_coseno DE = el coseno y HL = el seno: la tabla del coseno, de 0 a 89 grados, y la misma al reves
+4551 0 grados: 256 y 0
+4554 0xB6EA, un byte por grado
+456a =coseno_1
+456c =el_complementario
+4575 =seno_1
+4577 =fin_coseno
+457a =en_los_ejes
+458d =enciende_aviso El dibujo A de arriba a la izquierda, y sus colores
+4590 =enciende_dibujo
+4593 lo pinta
+4599 y sus colores
+45a0 =apaga_aviso
+45a3 =apaga_dibujo
+45a6 el hueco, en negro
+45b3 =prepara_dibujo Sus colores, su tamanio y donde esta
+45cb la tabla de los seis dibujos
+45de a caracteres
+4642 =ajustes_remates Aciertos que hacen falta, tiempo que se ve el camino, parpadeos y ritmo, segun la dificultad
+4645 dificultad 3: 8 (y uno mas, 0x6007)
+4647 un cuarto de lo que se ve en la 1
+464a sin parpadear
+4654 dificultad 2
+4663 dificultad 1
+466e =pone_ajustes_remates
+4684 =ajustes_pase Lo mismo para el pase largo
+4687 dificultad 3: 5 de 6
+4696 dificultad 2: 4
+46a5 dificultad 1: 4
+46b0 =pone_ajustes_pase
+46c6 =suena_silbato
+46d6 =suena_superada El rugido
+46e6 =suena_apuntar
+46ef =suena_golpe
+46f6 =suena A = cuadros de mas que dura cada paso, HL = el sonido. En D le pasan otro numero que no se usa
+47c9 =redefinir
+47d2 las seis teclas
+47d6 REDEFINICION
+47dc arriba, abajo, izquierda, derecha, accion y pausa
+47df =pide_una_tecla
+47f4 su nombre
+47fd =espera_tecla_libre
+4806 la letra que tenia
+4819 la que se pulsa
+481e ninguna
+4831 =mira_si_repite
+4835 ya esta: otra
+483b =tecla_aceptada
+484a la nueva
+4859 de vuelta al teclado
+485d y espera un poco
+4869 =suena_tecla
+487c =escribe_nombre_de_tecla Las que no tienen letra, con un espacio
+4885 =sin_letra
+4887 =escribe_y_vuelve
+4913 == ===== PRUEBA 1: REGATES =====
+4913 == Dieciocho conos en zigzag. Se corre hacia arriba con el balon por delante y hay que tocarlo con el boton cada pocos pasos. Cuenta
+4913 == cada cono que se pasa por su lado; con 15 de los 18, superada.
+4913 =regates
+4916 hacen falta 15
+491e =otra_vuelta_de_regates
+4922 el campo de los regates
+4928 sus fichas
+492e 23 de ancho
+493b los dibujos del jugador
+494d y los de los conos
+4959 el jugador y el balon, en su sitio
+4964 la columna de la camara
+4982 el bufer
+4985 los conos
+4988 y sus sombras
+4994 parado
+49af el contador
+49b5 cuantas vidas quedan, parpadeando
+49b8 =reanuda
+49c9 el silbato
+49cc =bucle_regates
+49cc los mandos y el movimiento
+49cf el balon y los conos
+49d2 el campo
+49d5 y todo encima
+49d8 a la pantalla
+49db ha tocado el balon?
+49e2 ha tirado un cono?
+49f2 cuenta los conos pasados
+49f5 el balon y el jugador, a la vista?
+49fb o se le ha ido?
+4a02 la pausa de prueba
+4a05 al final del campo
+4a0b catorce cuadros mas y acaba
+4a13 y si los lleva, el rugido
+4a24 =sube_la_camara Cuanto mas arriba va el jugador, mas deprisa: de una a cuatro lineas
+4a4b =acaba_regates
+4a4b le faltan conos: una vida
+4a5d y otra vuelta entera
+4a63 =regates_superados
+4a69 =pierde_el_balon Vuelve al ultimo cono que no habia pasado, que ya no cuenta
+4a7f =cono_de_antes
+4a8d los tirados, no
+4a91 ni los pasados
+4a97 ni los quitados
+4a9d desde un poco antes de el
+4ab0 quitado
+4abd parado, de frente
+4acf parpadea ocho veces
+4ad1 =parpadea_jugador
+4afc y a seguir
+4aff =ninguno_vale Vuelve al principio
+4b0f =pone_jugador_y_balon En el centro de lo que se ve, con el balon 32 lineas por delante
+4b2e =pinta_regates Marcas, sombras, conos, balon y jugador
+4b3e =mueve_regates
+4b4e =mueve_balon_de_regates
+4b55 en los pies?
+4b61 los pasos desde el ultimo toque
+4b65 el tope, 18, 15 o 13, lo escribe 0x53C7
+4b6d cuando avisa: 11, 9 u 8, lo escribe 0x53CC
+4b78 =sigue_rodando
+4b8c =mira_el_boton
+4b93 =toca_el_balon Sale hacia donde anda
+4ba9 desde los pies
+4bcf con el impulso del toque
+4bde =pone_velocidad_balon Dos palabras por direccion
+4bf7 =balon_a_los_pies
+4c01 delante, segun hacia donde anda
+4c29 =balon_libre
+4c30 mas lejos de 8: rueda
+4c34 =rueda_el_balon
+4c47 el tercer paso ya va mas despacio
+4c4e =suma_velocidad
+4c66 =lo_alcanza
+4c73 =se_le_va
+4c7b =gira_balon
+4c92 =distancia_al_balon Raiz cuadrada de la suma de los cuadrados. 255 si esta lejos
+4c9e el largo
+4cae =largo_bien
+4cd0 =los_dos_bien
+4cda =demasiado_lejos
+4ce0 =raiz_de_la_suma
+4ce7 =cuadrado HL = A x A
+4cfc =conos_que_toca El balon y el jugador
+4d00 el balon
+4d07 y el jugador
+4d0b =conos_que_toca_uno
+4d11 =un_cono
+4d24 a menos de 12: al suelo
+4d31 =otro_cono
+4d3a =distancia_entre_fichas Entre IX e IY: el mayor mas la mitad del menor
+4d59 =largo_sin_signo
+4d7e =lado_sin_signo
+4d8e =el_mayor
+4d90 =mas_la_mitad
+4d96 =marca_pasados Se pasa por fuera: a la derecha de los de la derecha y a la izquierda de los otros
+4da9 el tirado no cuenta
+4dc3 a su altura, 16 lineas
+4dd2 el eje del campo
+4dd9 =cono_de_la_derecha
+4de4 =cono_de_la_izquierda
+4dee =cono_pasado
+4df2 =guarda_la_diferencia
+4e01 =cono_sin_pasar
+4e07 =pinta_conos_del_lado El aviso del toque y los 18 cuadros de la derecha: rojo tirado, verde pasado, celeste por pasar
+4e14 =quita_el_aviso
+4e1b =cuadros_de_los_conos
+4e2b =pareja_de_cuadros
+4e9b lleva la cuenta de los pasados
+4ea5 =byte_a_vram A en la VRAM HL
+4eb9 =escribe Un texto con sus ordenes dentro: 1 y 2, letra normal y doble; 16, tinta; 17, papel; 18, brillo; 20, el color entero; 21, el de siempre; 31, fila y columna; 0, el final
+4ef0 =pon_en_su_sitio
+4efa =letra_normal
+4f00 =letra_grande
+4f07 =pon_papel
+4f1a =pon_tinta
+4f35 =pon_brillo
+4f48 =pon_parpadeo
+4f5d =pon_color
+4f65 =color_normal
+4f6e =color_del_spectrum De 0-7 a la paleta del MSX
+4f8b =apaga_el_del_toque
+4fa0 =a_la_vista Z si el jugador o el balon se salen de lo que se ve, o de los lados
+4ff3 =se_sale_por_abajo
+4ff7 =se_sale_por_un_lado
+4ffb =mueve_jugador_de_regates
+5000 en las 240 lineas ultimas anda solo
+5007 si queda algun cono por delante
+5015 =anda_solo
+5021 hacia arriba y tocando
+502b y al final chuta
+5036 =lo_lleva_el
+503c =segun_los_mandos
+504f a la derecha
+5056 =de_arriba_abajo
+506f =apunta_direccion De los mandos al numero de direccion
+5092 =pinta_jugador Anda con cuatro dibujos; el bit 7 de la tabla lo pone del reves
+5099 =pinta_uno_que_anda
+50b2 =pinta_quieto
+50c4 =con_su_reves
+50ed en los regates, un paso mas a la izquierda
+50fc la tabla de dibujos la cambia cada prueba
+5103 y los dibujos tambien
+512b =pinta_el_balon
+5137 =pinta_sombras
+5142 =pinta_marcas_del_suelo
+5156 =pinta_conos
+515c =pinta_fichas_ix B fichas desde IX, si estan a la vista
+5163 =una_ficha
+518a la tabla la cambia cada prueba
+5191 y los dibujos
+51a5 lo que mide cada ficha
+51ae =conos_a_la_vista
+51c4 =marcas_a_la_vista
+51cc =sombras_a_la_vista
+51d2 =marca_visibles Pone el bit 7 a las que caen en lo que se ve, y apunta la ultima
+51f1 =comprueba_una
+5213 =pasa_a_otra
+521f =lee_mandos Los seis de HL, un bit cada uno. Arriba y abajo a la vez, o izquierda y derecha, se anulan
+5238 =lee_ocho_teclas
+524f =no_esta_pulsada
+5259 =pone_sombras De cada cono, la suya, 11 lineas mas arriba y 8 pasos a un lado
+527b =sombra_del_lado
+52c5 =guarda_campo El campo recien montado, para no tener que montarlo entero en cada cuadro
+52d1 =compone_campo Copia el campo guardado corriendolo las lineas que toque: el dibujo se repite cada 64
+52e8 =con_dos_trozos
+52fa =trozo_entero
+5314 =ultimo_trozo
+5322 =primer_trozo
+5337 =linea_por_21
+5353 =copia_1344
+5359 =copia_deprisa BC bytes, de 21 en 21
+5387 =raiz Raiz cuadrada de HL
+53b3 =pone_conos Segun la dificultad: cada cuanto van, cuanto se apartan y los pasos que aguanta el balon
+53c5 dificultad 1: el balon se va a los 18 pasos
+53ca y avisa a los 11
+53cf un cono cada 60 lineas
+53d8 los de un lado
+53db y los del otro
+53de =reparte_conos
+53e7 =pareja_de_conos
+543a la salida, detras del ultimo
+5446 =conos_dificultad_2 15 y 9 pasos, 50 lineas
+5462 =conos_dificultad_3 13 y 8 pasos, 42 lineas
+547e =espera_200
+5481 =espera_hl HL por 1,3 milisegundos
+548c =ensenia_vidas El numero de vidas y una flecha, cinco veces
+5492 =parpadea_vidas
+54dc =ensenia_intentos El de intentos que quedan, tres veces
+54e2 =parpadea_intentos
+5504 =con_dos_cifras
+552b == ===== PRUEBA 3: PASE LARGO =====
+552b == Un companiero hace una carrera por un camino que se ensenia antes. Hay que dejar el balon donde acaba: se apunta con izquierda y
+552b == derecha y la fuerza se carga con el boton.
+552b =pase_largo
+5532 cuantos hacen falta
+5538 =otra_tanda_de_pases
+5538 seis intentos
+553d por cual de los ocho caminos se empieza
+5549 el campo
+554c las vidas
+554f =otro_pase
+5571 el camino que toca
+557e lo ensenia
+5581 los intentos
+558c =se_mueve_o_apunta
+558c se puede andar hasta que se aprieta el boton
+55ad cuanto le queda al companiero
+55b3 el boton: a apuntar
+55bb o ha llegado al final
+55c4 =a_apuntar
+55cc =suelta_el_boton
+55e7 =apunta
+560b si ha cambiado, suena
+5626 =carga_la_fuerza
+562e =sube_la_fuerza De 0 a 32, y otra vez
+563b mas agudo cuanto mas fuerte
+564e un poco mas despacio
+565a =espera_y_mira
+5669 =sale_el_balon
+5677 donde cae y si es donde hay que
+5691 =cuadro_de_vuelo
+56c7 ha llegado?
+56ce si
+56d4 =con_el_companero_de_lejos
+56e2 =controla_y_tira El companiero la baja y corre a la porteria
+56f1 =hacia_la_porteria
+5736 =acerca_la_porteria
+574c =corre_el_campo
+5762 un acierto mas
+5773 =pinta_raya
+5787 =pase_malo
+578e =pase_siguiente
+5798 =fin_de_los_pases
+57b0 =pases_superados
+57b6 =ensenia_el_fallo Ocho veces, donde tenia que haber caido
+57bc =parpadeo_del_fallo
+5806 =baja_el_campo B veces DE lineas
+5816 =baja_una_ficha
+5851 =anda_libre Mueve al jugador con los mandos y le deja el angulo de hacia donde mira
+586f =de_lado
+5881 =de_largo
+5897 =angulo_del_paso
+58d6 =gira_la_flecha De 5 en 5 grados
+58f9 =pasa_de_360
+58fe =gira_al_otro_lado
+5904 =pasa_de_0
+5907 =guarda_angulo
+590e =no_sale_de_su_zona
+5912 =no_sale_ix Si se sale, vuelve adonde estaba
+5942 =lo_devuelve
+595c =escribe_angulo
+598f =escribe_fuerza El numero y la barra de la derecha
+59ba =trozo_de_barra
+59c9 =pinta_trozo_de_barra
+59e3 =sitio_en_la_barra
+5a04 =pinta_escena
+5a11 =pinta_escena_apuntando
+5a2b =pinta_escena_en_vuelo
+5a3b =pinta_marca Donde hay que dejarla
+5a4c =pinta_flecha
+5a6e =pinta_balon_y_sombra
+5a94 =pinta_companero
+5a9e =pinta_porteria
+5ac0 =pone_flecha
+5ae6 =balon_en_su_mano
+5b0f =vector_por El angulo por BC: HL de lado y DE de largo
+5b26 =y_de_lado_tambien
+5b3e =fin_vector
+5b3f =vuela_el_pase
+5b54 =la_mitad_del_vuelo
+5b82 =avanza_dos
+5b8c =sombra_y_companero
+5bcb =ya_ha_llegado
+5bd8 =sigue_el_camino
+5be4 =balon_al_pie
+5bfe =cae_en_su_sitio
+5c04 =donde_cae La fuerza por dos mas cinco, en la direccion de la flecha
+5c2e =cae_en_el_que_juega
+5c34 =cae_en_la_marca
+5c38 =mide_la_caida A menos de 8, vale
+5c52 =acerca_al_companero
+5c68 =pasos_hacia De IY a IX en pasos_que_quedan pasos: lo que hay que andar cada vez, y hacia donde mira
+5c8d =hacia_arriba
+5caa =hacia_abajo
+5cba =y_de_lado
+5cd7 =a_la_izquierda
+5cf4 =a_la_derecha
+5d04 =si_no_anda
+5d1c =portero_sigue Se mueve de lado con el que tiene el balon, entre las columnas 33 y 44
+5d28 =portero_a_la_derecha
+5d3a =portero_a_la_izquierda
+5d4d =anda_el_camino Un paso del que corre por el camino
+5d7d =tramo_nuevo
+5dcb =fin_del_camino
+5dd2 =ensenia_camino Punto a punto; luego se queda un rato y parpadea, menos cuanto mas dificil
+5dfb el tiempo que se ve lo escribe 0x466E o 0x46B0
+5e05 los parpadeos los escribe 0x4672 o 0x46B4
+5e0a =parpadea_camino
+5e34 =sin_el_ultimo
+5e44 =pinta_camino
+5e45 =un_punto
+5e65 un punto
+5e6e =pinta_el_punto
+5e8c =pasa_punto
+5e97 =primero_o_ultimo El de la salida no lleva punto; el del final, la marca
+5ed6 =escribe_lo_que_queda
+5eff =elige_camino El siguiente de los ocho
+5f3d =prepara_campo_grande El campo de los pases, los remates y los penaltis
+5fbb la raya de abajo del marco
+5fc0 ANGULO y FUERZA
+5fca =escribe_aciertos
+5fd2 =escribe_dos_cifras
+5fe6 =ya_tiene_dos
+5fef =pausa_de_prueba Con la 6 se para y con la 9 sigue: solo mientras se juega. Un resto de cuando lo hacian
+5ff5 =espera_la_9
+5ffd == ===== PRUEBA 4: REMATES =====
+5ffd == Al reves que en la anterior: el que pasa es el otro. Se lleva al delantero adonde va a caer el balon y se remata con el boton.
+5ffd =remates
+6007 uno mas
+6011 =otra_tanda_de_remates
+6011 diez intentos
+6028 =otro_remate
+604a que jugada
+6057 el delantero sale siempre del mismo sitio
+6070 ensenia el camino del que pasa
+6079 =bucle_remates
+60a5 =llega_el_balon
+60af =remate_fallado
+60b7 =remate_siguiente
+60d9 =remates_superados
+60df =a_rematar
+60f9 cincuenta vueltas para apretar el boton
+60fc =espera_el_boton
+611a =rematada
+6127 =mueve_delantero
+6145 =delantero_de_lado
+6157 =delantero_de_largo
+616e =mueve_al_que_pasa
+6178 =corre_o_pasa
+61b0 =siguiente_tramo
+61e8 al llegar al final, pasa
+61f8 =da_el_pase
+6227 =balon_del_pase
+623a =sigue_el_pase
+624f =altura_del_pase
+6278 =avanza_el_pase
+6282 =y_lo_pone
+6286 =pase_llega
+628c =aun_no_pasa
+628f =pone_el_balon
+62b8 =angulo_del_que_pasa
+62d6 =delantero_en_su_zona
+62df =elige_jugada
+6326 == ===== PRUEBA 2: CONTROL DE BALON =====
+6326 == Dar toques sin que se caiga. Al tocarlo se enciende la flecha del lado al que va; hay que ponerse a tiempo con el mando de esa parte.
+6326 =control_de_balon
+632f =otra_vez_control
+633c las vueltas entre cuadro y cuadro
+6342 empieza en la cabeza
+6359 =toque_siguiente Cada vez mas deprisa
+636f =ritmo_minimo
+6372 =pone_ritmo
+637f =sube_y_baja
+638e =cuadro_de_toques
+63c0 con lo que lleve
+63c3 =cae_el_balon
+63c8 la pose que pide ese sitio
+63d2 bien: un toque
+63e1 adonde va ahora
+63f7 =al_azar_de_lado
+63fb =sera_ahi
+6406 =en_un_extremo
+640d =se_cae
+6416 al suelo
+643f =cuanto_tarda
+644c =cuadro_de_caida
+6468 bota
+6497 una vida
+64a4 =cuenta_toque
+64b3 ya los lleva
+64d6 =elige_lado Al azar: a un lado u otro
+64d7 =sin_ceros
+64f1 =otra_vez_al_azar
+64fe =fin_elige_lado
+6504 =mira_la_pose
+6511 =lee_mando_de_toque Hay que soltar para cambiar
+6535 =pose_del_mando
+6555 =pose_segun_lado
+655b =si_es_la_7
+6567 =si_es_la_3
+6574 =ponla
+6580 =la_aguanta
+6586 =ninguna_pose
+6593 =fin_pose
+659d =balon_de_toques Su sitio en cada cuadro, de la lista del recorrido
+65ac =gira_el_balon
+65af =busca_recorrido
+65d5 =punto_del_recorrido
+660c =con_lado
+6618 =pon_el_punto
+6631 =del_otro_lado
+6640 =fin_del_recorrido
+664f =ahora_baja
+665f =ahora_al_reves
+6667 =desde_el_principio
+6677 =pinta_flechas Izquierda, derecha o las dos apagadas
+6697 =una_flecha
+66a3 =pinta_michel El jugador, a trozos, segun la pose
+66c5 =pinta_balon_de_toques
+66f5 =pinta_trozos
+674e =prepara_control
+67ab =ajustes_control Toques que hacen falta, ritmo de salida y cuadros que dura cada pose
+67ae dificultad 3: 35, y mas deprisa
+67b9 dificultad 2: 30
+67c4 dificultad 1: 25
+67cb =pone_ajustes_control
+67d7 == ===== PRUEBA 5: PENALTIS =====
+67d7 == Visto desde detras del que tira. Se elige uno de cinco sitios de la porteria con izquierda y derecha y la potencia con una aguja que
+67d7 == va y viene; el portero se balancea.
+67d7 =penaltis
+67e7 =otra_tanda_de_penaltis
+67eb diez penaltis
+6811 =otro_penalti
+6825 =bucle_penaltis
+6846 el boton
+6859 el tiempo, de diez en diez cuadros
+6872 =se_acabo_el_tiempo Tira solo
+6879 =tira_el_penalti
+688c =penalti_siguiente
+689f =fin_de_los_penaltis
+68b7 =penaltis_superados
+68c0 =tira_el_companero El remate de las otras pruebas: la potencia al azar y el sitio segun donde este el portero
+68fd =adonde_va_el_portero
+6901 al centro: una de cada dos veces, se queda quieto
+6910 =segun_se_balancea
+6910 se tira hacia donde se estaba moviendo
+6925 =si_iba_a_la_izquierda
+692b =ya_se_donde
+6931 =sin_llamar_adivina
+6937 =vuela_el_tiro
+6941 =cuadro_del_tiro
+696f gol?
+6984 el balon, en la red
+698f y el rugido
+6996 =portero_en_pie
+69a7 =portero_y_tiro
+69b7 =suena_la_parada
+69cc =estirada_del_portero 0x9A25: por potencia, por lado y cuadro a cuadro: linea, columna, dibujo y si para
+69cf la potencia de cuatro en cuatro, por palabras
+69dd 48 bytes por cada uno de los cinco lados
+69e7 =busca_su_lado
+69ec cuatro por cuadro
+6a17 0; 1, el balon pasa; 2, lo toca si va a su lado
+6a2a =tiro_sin_parar
+6a36 =puede_pararlo
+6a39 si se ha tirado al lado del tiro, lo para
+6a5c =sigue_el_tiro
+6a6e =detras_de_la_red
+6a78 =apunta_penalti La camara y el sitio al que se tira van juntos
+6a8f a la izquierda
+6a9d =apunta_al_otro
+6aaa =al_soltar El mando de lado vuelve solo al centro... arriba o abajo
+6ab7 =suma_lado
+6ad1 =guarda_lado
+6ada =mueve_penalti
+6ae4 =balon_del_penalti De 0x998E, la columna; de 0x99BB, la linea segun la potencia
+6b1c =balancea_portero Cada pocos cuadros elige lado
+6b37 =elige_balanceo
+6b49 =pone_balanceo
+6b58 =pose_del_portero
+6b68 =portero_quieto
+6b6f =mueve_aguja La potencia va y viene
+6b83 =rebota_la_aguja
+6b8a =pinta_penalti
+6b98 la porteria
+6bd2 =pinta_portero_y_balon
+6c28 =marcador_penalti
+6c32 =escribe_tiempo
+6c40 =pinta_aguja
+6c4d =pinta_marca_de_aguja
+6c6d =prepara_penalti
+6ce7 =ajustes_penaltis Goles que hacen falta, tiempo, velocidad de la aguja y ritmo del portero
+6cea dificultad 3: 9 de 10
+6cf6 dificultad 2: 8
+6d02 dificultad 1: 6
+6d0a =pone_ajustes_penaltis

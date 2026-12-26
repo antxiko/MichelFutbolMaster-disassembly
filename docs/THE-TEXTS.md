@@ -1,0 +1,46 @@
+# The texts
+
+Who signs it: **the match is by Pedro Sudon, with graphics by J. Cubedo and Snatcho; Super Skills, by Javier Fafula, with graphics by Snatcho**. Dinamic, 1989.
+
+## The squads
+
+| | |
+|---|---|
+| Italy | VIALLI, MALDINI, ALTOBELLI, DE NAPOLI, GIANNINI, ZENGA |
+| Denmark | ELKJAER, LAUDRUP, OLSEN, POVLSEN, LERBY, RASMUSSEN |
+| Germany | MATHAUS, BERTHOLD, KLINSMAN, ROLFF, LITTBARSKI, IMMEL |
+| Spain | MICHEL, GORDILLO, BAKERO, CAMACHO, SANCHIS, ZUBI |
+| USSR | BELANOV, PROTASSOV, RATZ, DEMJANENKO, ZAVAROV, DASAEV |
+| Netherlands | VAN BASTEN, GULLIT, VANENBURG, KOEMAN, RIJKAARD, VAN BREUKELEN |
+| England | LINEKER, ROBSON, STEVENS, WADDLE, HODDLE, SHILTON |
+| Ireland | MC CARTHY, MORAN, ALDRIDGE, SHEEDY, WHELAN, BONNER |
+
+*Just as they are on the tape. The last one is the keeper.*
+
+## The records of Super Skills
+
+![the records](imagenes/records.png)
+
+## The texts
+
+| On screen | In English |
+|---|---|
+| CAMPEONATO, AMISTOSO, REDEFINIR, DEMO | TOURNAMENT, FRIENDLY, REDEFINE, DEMO |
+| SELECCIONA PAIS, CONTROL JUGADOR | SELECT COUNTRY, PLAYER'S CONTROL |
+| ELIGE DIFICULTAD, TIEMPO DE JUEGO | CHOOSE DIFFICULTY, PLAYING TIME |
+| NUMERO DE JUGADORES, NOMBRE JUGADOR | NUMBER OF PLAYERS, PLAYER'S NAME |
+| RESULTADOS JORNADA, CLASIFICACION | RESULTS OF THE ROUND, TABLE |
+| VER PARTIDO ? S/N | WATCH THE MATCH? Y/N |
+| COMENZAR PARTIDO, CAMBIA CONTROLES | START MATCH, CHANGE CONTROLS |
+| TIEMPO, FUERA, GOOOL, FALTA, PENALTY, CORNER, PRORROGA | TIME, OUT, GOAL, FOUL, PENALTY, CORNER, EXTRA TIME |
+| ABANDONAR, CONTINUAR | QUIT, CONTINUE |
+| PARTIDO FINALIZADO, PULSA UNA TECLA | MATCH OVER, PRESS A KEY |
+| DRIBBLING, CONTROL DE BALON, PASE LARGO, REMATES, PENALTIES | DRIBBLING, BALL CONTROL, LONG PASS, SHOTS AT GOAL, PENALTIES |
+| NIVEL, SKILL, PUNTUACION, NUEVO RECORD | LEVEL, SKILL, SCORE, NEW RECORD |
+| POTENCIA, CLASIF, LLEVAS | POWER, TO PASS, YOU HAVE |
+
+## The other editions
+
+- **The English one** only changes the texts, and keeps the bugs of Super Skills.
+- **Mega Calcio** (Edigamma, 1990) is the match in Italian, with France in Germany's place.
+- **The mended copy** that goes round among fans brings the 48 missing bytes.

@@ -1,0 +1,18 @@
+# El final de skil1 (cara B)
+8fd0 == ===== MUDAR SKIL1 DEBAJO DE LA BIOS =====
+8fd0 == skil1 son 2.000 bytes de dibujos que tienen que acabar en 0x8000-0x87CF, donde esta el programa en BASIC. Mientras se carga el
+8fd0 == ultimo fichero esperan en la RAM de 0x0000, debajo de la BIOS; de alli los trae src/traslado_2.asm.
+8fd0 == Aqui esta la falta de la cinta: el programa de esta mudanza ocupa el sitio de los 48 bytes de dibujo que seguian (0x87D0-0x87FF).
+8fd0 == Ni se graban ni se copian. La copia arreglada que circula los trae: su skil1 acaba en 0x901F y mueve 2.047 bytes.
+D 8fd0 8fd1 resto_8fd0 Un byte entre los dibujos y el programa
+8fd1 =muda_skil1
+8fd1 el BASIC no puede interrumpir sin la BIOS
+8fd2 RAM en la pagina 0, lo que apunto slots
+8fd8 la ranura primaria
+8fdd donde se ha cargado
+8fe0 debajo de la BIOS
+8fe3 2.000 bytes: faltan 48
+8fe8 la BIOS y el BASIC, a su sitio
+8fed ya puede interrumpir
+8fee y sigue el cargador
+D 8fef 8ff0 resto_8fef Un byte de mas

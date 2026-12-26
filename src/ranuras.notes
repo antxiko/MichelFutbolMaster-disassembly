@@ -1,0 +1,51 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0x9000 busca_ram
+L 0x9011 pagina_0
+L 0x901e pagina_0_secundaria
+L 0x9043 pagina_1
+L 0x9048 pagina_1_ranura
+L 0x9056 pagina_1_secundaria
+L 0x907f ram_encontrada
+B 0x9000 ===== BUSCAR LA RAM =====
+B 0x9000 Prueba las ranuras de una en una: da la vuelta a los bits de un byte y mira si se queda asi. Deja en 0xFA75-0xFA78 lo que hay que sacar
+B 0x9000 por el puerto 0xA8 y poner en 0xFFFF para ver RAM en las paginas 0 y 1. Solo lo trae la cara B; la A busca la suya con src/arranque.asm.
+C 0x9001 las ranuras de ahora
+C 0x9004 guardadas para el final
+C 0x9006 la de la pagina 2, donde se esta ejecutando esto
+C 0x900b sin la pagina 0
+C 0x900d una menos: el bucle empieza sumando
+C 0x900e se prueba en la direccion 0
+C 0x9012 otra ranura primaria en la pagina 0
+C 0x9015 cambia el byte
+C 0x9018 y mira si ha cambiado
+C 0x901a es RAM
+C 0x901c si no, las cuatro secundarias
+C 0x901e esa misma ranura en la pagina 3, para llegar a su registro 0xFFFF
+C 0x9026 se lee al reves
+C 0x902a sin la pagina 0
+C 0x902d la secundaria E en la pagina 0
+C 0x9031 y otra vez a probar
+C 0x9038 es RAM
+C 0x903c las cuatro
+C 0x9041 la primaria siguiente. Si no hay RAM en ninguna, no acaba nunca
+C 0x9043 una menos: el bucle empieza sumando
+C 0x9045 ahora en la 0x4000
+C 0x904a otra ranura en la pagina 1
+C 0x904d la misma prueba
+C 0x9052 es RAM
+C 0x9056 a la pagina 3, para su registro 0xFFFF
+C 0x9060 se lee al reves
+C 0x9064 sin la pagina 1
+C 0x9067 la secundaria, en los bits 2 y 3
+C 0x906b y otra vez a probar
+C 0x9072 es RAM
+C 0x9078 las cuatro
+C 0x907d la primaria siguiente
+C 0x9080 las de antes, para volver
+C 0x9083 y las repone
+C 0x9086 con RAM en las paginas 0 y 1
+C 0x9089 la secundaria, como hay que escribirla
+C 0x9090 y otra combinacion: la RAM de la pagina 2 en la 1
+C 0x9093 dos bits a la derecha: de la pagina 2 a la 1
+C 0x909a para copiar a 0x4000 sin quitar la BIOS
+D 0x909f 0x90a0 resto_909f Un byte suelto
